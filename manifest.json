@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-18T20:12:18.300Z",
+  "generatedAt": "2026-12-18T20:32:24.475Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -11,9 +11,9 @@
     "maxRamMb": 12288
   },
   "totalFiles": 780,
-  "totalBytes": 490070694,
+  "totalBytes": 489633255,
   "hostedFiles": 510,
-  "hostedBytes": 11806684,
+  "hostedBytes": 11801604,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -593,8 +593,8 @@
     },
     {
       "path": "config/crash_assistant/config.toml",
-      "size": 7359,
-      "sha256": "f88f52621b38532225bb47e08d58f0cd427d7eb5e385de712bb34033f0f1a1f6",
+      "size": 1316,
+      "sha256": "9a97f882cf0b15b7452ba11b9830ae646c8e6ae9382ead53d6f903bc0f9ae7ec",
       "policy": "sync"
     },
     {
@@ -3062,11 +3062,11 @@
       "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
     },
     {
-      "path": "mods/ars_nouveau-1.21.1-5.11.2.jar",
-      "size": 20673525,
-      "sha256": "8c477585842765612ba93d7f3a5f0a739d7fd4e5a814d3ae4ddb987009d7fc4f",
+      "path": "mods/ars_nouveau-1.21.1-5.10.5.jar",
+      "size": 20241166,
+      "sha256": "2f48a96a09085a9e5acc93a49c31fee327f29c8f3d1b7f32afaa7bc3851cb93d",
       "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/jQHRV6Y0/ars_nouveau-1.21.1-5.11.2.jar"
+      "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/DwPYVJRe/ars_nouveau-1.21.1-5.10.5.jar"
     },
     {
       "path": "mods/artifacts-neoforge-13.2.5.jar",
@@ -3257,8 +3257,8 @@
     },
     {
       "path": "mods/citadellecore-1.0.0.jar",
-      "size": 97714,
-      "sha256": "34f6f867e2d2d24919fef25d160952766a45d9a5dad2a046c20fe9525ee08264",
+      "size": 98677,
+      "sha256": "fc8dbf058f1ed26d5ceef89baf7cd0bbc63aeb6a9bff1b372df5b8133374afe7",
       "policy": "sync"
     },
     {

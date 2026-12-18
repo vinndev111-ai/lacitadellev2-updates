@@ -1,0 +1,17 @@
+# Garde-fou strict : bloque tout fichier sensible ou prive dans le depot public
+# (les dossiers /world/, /server/, /logs/ sont ancres a la racine pour ne pas bloquer pack/config/jei/world/)
+/.env
+/.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.tmp
+*directauth*
+/logs/
+/world/
+/server/
+/crash-reports/

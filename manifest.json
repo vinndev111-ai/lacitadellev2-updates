@@ -1,0 +1,4807 @@
+{
+  "packId": "lacitadellev2",
+  "packName": "La Citadelle v2",
+  "packVersion": "1.0.0",
+  "generatedAt": "2026-12-18T18:33:55.362Z",
+  "minecraftVersion": "1.21.1",
+  "neoforgeVersion": "21.1.197",
+  "launcherDefaults": {
+    "defaultRamMb": 6144,
+    "minRamMb": 4096,
+    "maxRamMb": 12288
+  },
+  "totalFiles": 754,
+  "totalBytes": 444514503,
+  "hostedFiles": 490,
+  "hostedBytes": 37150038,
+  "files": [
+    {
+      "path": "config/accessories.json5",
+      "size": 958,
+      "sha256": "3d846f2d6c3a62e331f6471ed6846f5381039452445e06a402ccaf749ae3399d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-client-1.toml.bak",
+      "size": 828,
+      "sha256": "61dd75de32ea5273c8fc7bf01a7e48971767355079dc2cd6f58cf496f3181f43",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-client-2.toml.bak",
+      "size": 799,
+      "sha256": "c8ff5eca7adc9ad5247dce947c55c2d5fe774662e3d71a8fedc5e3492d9edf66",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-client-3.toml.bak",
+      "size": 829,
+      "sha256": "69ee064ec46bb89e63ab5853aa4102f1d44eccb7684762a62fd49ebb665968ff",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-client-4.toml.bak",
+      "size": 799,
+      "sha256": "c8ff5eca7adc9ad5247dce947c55c2d5fe774662e3d71a8fedc5e3492d9edf66",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-client.toml",
+      "size": 875,
+      "sha256": "3b3075869a4ec2004301578077e703708b0369a3b1012c40b902b47adb6f00a8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-common-1.toml.bak",
+      "size": 217,
+      "sha256": "ab0a9635a2cb2b912f3a1de285a0684be5054c2b14e9ed4c6dd090927d9662e6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-common-2.toml.bak",
+      "size": 244,
+      "sha256": "30f7cb4ed74bdaf2c022e8e712b80a2181bacfed44f761fe9b204164b2cb504e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-common.toml",
+      "size": 268,
+      "sha256": "6d5184dd88e076062b005140abaaad98a8648819dfeea98298e3dacb62bf8daf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/accessorify-server.toml",
+      "size": 134,
+      "sha256": "bd39fa7aa1d64907d732c101fa1c91c5c6696f2ef8a7dee2779c582cd24a1066",
+      "policy": "sync"
+    },
+    {
+      "path": "config/advancednetherite-client.toml",
+      "size": 436,
+      "sha256": "f8c07c75bb06a3cca5c10a7bca924e96c2aa273b679f9cc1fa961ac50001977b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/advancednetherite-common.toml",
+      "size": 506,
+      "sha256": "7454eed18647f22e37799e631a24cf2da1b1bde5d88d957f34a9be09ab3b8c1a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/advancednetherite-server.toml",
+      "size": 3338,
+      "sha256": "69ad5463a614a5e6a400f938515ac04ada47b52c6795b82ca7f8aefd3765e44f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aeroblender-common.toml",
+      "size": 198,
+      "sha256": "c34c0ac1f978b1c80b99fe3b78b8fb29a633392c33b05495e8804d04be6d5449",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether-client-1.toml.bak",
+      "size": 3708,
+      "sha256": "e81a8de40e035a894e278a23be6fbbb9fe77a0517ec9a2130731a510211b0cb4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether-client-2.toml.bak",
+      "size": 3611,
+      "sha256": "59d522836b1b0414d05cde35816bb909660046fe064a13722bc423a86e1a032a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether-client.toml",
+      "size": 3611,
+      "sha256": "59d522836b1b0414d05cde35816bb909660046fe064a13722bc423a86e1a032a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether-common.toml",
+      "size": 1229,
+      "sha256": "1de96449c6654d5128c22d78ce595cc0e3669f9677e5a2c86022e5b9ca40189e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether-server.toml",
+      "size": 3793,
+      "sha256": "fbbe09a0c0902deefdc5883e832acad1c7f5754529b3a7a86b9175017e62c2ad",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether-startup.toml",
+      "size": 105,
+      "sha256": "d73589c763bf76634a796a80a71a315e00e18366211c402f857f1374cab27faf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether/aether_customizations.txt",
+      "size": 89,
+      "sha256": "ea1fa1cd06a0c092552541b31d960236355ee7944396b9fe8f9222840f74f540",
+      "policy": "sync"
+    },
+    {
+      "path": "config/aether/sun_altar_whitelist.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "policy": "sync"
+    },
+    {
+      "path": "config/alltheleaks.json",
+      "size": 62,
+      "sha256": "2bd83f6251e836ad7be5ad4edf5f96d8d7d2966bed69988351c0bc8277408216",
+      "policy": "sync"
+    },
+    {
+      "path": "config/amendments-client.toml",
+      "size": 3443,
+      "sha256": "c595c20a1203c081dc9423d4f9f0e87d6e104c6329001117ab12d282614e9205",
+      "policy": "sync"
+    },
+    {
+      "path": "config/amendments-common.toml",
+      "size": 4001,
+      "sha256": "58077520dd8ca4cc525f5d48d5261262280fdf591659de3e378999bbe277f0f8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/azurelib.json",
+      "size": 30,
+      "sha256": "2ddb3f3fe83b47319e939af2f4f6d993806feb62b63a2851f15b66317ba8cfff",
+      "policy": "sync"
+    },
+    {
+      "path": "config/backpacked.client.toml",
+      "size": 239,
+      "sha256": "27a9065cea03e3af6b3340102cd37d137a3ef3c5630f6df3cc394a9ec36e1126",
+      "policy": "sync"
+    },
+    {
+      "path": "config/backpacked.server.toml",
+      "size": 5937,
+      "sha256": "d97dfb8b05b789b1e521460d93f4beb532fb3379730d81c9fe3f2f1f922daa27",
+      "policy": "sync"
+    },
+    {
+      "path": "config/badoptimizations.txt",
+      "size": 3077,
+      "sha256": "2f573189cfbc7f8c209251b1411099a92eba9776ae9d0c1d7c3d54d715119110",
+      "policy": "sync"
+    },
+    {
+      "path": "config/balm-client.toml",
+      "size": 795,
+      "sha256": "9923b77b07293c6ae5363fde993daa3597423ded51756528d2830c01a5f716ea",
+      "policy": "sync"
+    },
+    {
+      "path": "config/balm-common-1.toml.bak",
+      "size": 1041,
+      "sha256": "e2a22c8f410a57c3b3b00509d36385c7cc3933a4c24e43926997bfd98362e686",
+      "policy": "sync"
+    },
+    {
+      "path": "config/balm-common.toml",
+      "size": 795,
+      "sha256": "75efd327987bf49fcd82a925e9811fea2c7167831a9a784bfbabd1dbd9be94dc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/barteringstation-client.toml",
+      "size": 161,
+      "sha256": "f6347c36d55a134632332efef798285c254e559b2f79a9555846af2150671d23",
+      "policy": "sync"
+    },
+    {
+      "path": "config/barteringstation-server.toml",
+      "size": 638,
+      "sha256": "efcd18a83d77771a034a70fe19436578e489bb7d891434e0832091b14e6e910a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bcc-common-1.toml.bak",
+      "size": 392,
+      "sha256": "2d4bf4bac9a80eeac2b6a394a63c80650fa1c71528066641452bd8f8d940c44d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bcc-common-2.toml.bak",
+      "size": 410,
+      "sha256": "64596ba49173bfca798db42f9f612df81b0e48c7a8f24fef93a7408ffafe0aca",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bcc-common.toml",
+      "size": 410,
+      "sha256": "64596ba49173bfca798db42f9f612df81b0e48c7a8f24fef93a7408ffafe0aca",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bedrockoid-config.toml",
+      "size": 711,
+      "sha256": "259177aaaba50f2ae0160d1a11912c140cc30b4c6933539c77c9d6e9b27c9ae1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betteradvancements-client.toml",
+      "size": 939,
+      "sha256": "38e88509078026a5a660e00947e5a6db74a3c374c8c7978ef64c360167f84db9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterdungeons-neoforge-1_21.toml",
+      "size": 3486,
+      "sha256": "b03069c030f940550b4436d2f7c3dab582efa2fcc32b221ac30dbcb0617eab7f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterendisland-neoforge-1_21-1.toml.bak",
+      "size": 325,
+      "sha256": "14868519e7f16794a042d604e1c8c33116e34ac4203cf9b4041bc3ea6860ed06",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterendisland-neoforge-1_21-2.toml.bak",
+      "size": 943,
+      "sha256": "ffe069fd52a22a7967f4d012382dca670f585635cb721c2190f0595969b662af",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterendisland-neoforge-1_21.toml",
+      "size": 943,
+      "sha256": "ffe069fd52a22a7967f4d012382dca670f585635cb721c2190f0595969b662af",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterfortresses-neoforge-1_21.toml",
+      "size": 425,
+      "sha256": "0bef433c8253f63704694528c33dc854f2b28da084d420a61c43fd62d6e5301b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterfortresses/neoforge-1_21/itemframes.json",
+      "size": 1208,
+      "sha256": "9dfffe8caac9fb95e9e740cb68b52eb351eb4b1c21e42b9095d4abbb27a8fc23",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterfortresses/neoforge-1_21/README.txt",
+      "size": 1365,
+      "sha256": "050cf34b7d9f1568c55c250b23b1b233d5525a69ed6719ef6782ac64d6ee6be7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterfortresses/README.txt",
+      "size": 874,
+      "sha256": "c4fb461d8edd63aee398207fe964e49ffb2dee3011fe2b8222312b32bf37894b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterfpsdist.json",
+      "size": 714,
+      "sha256": "e5d13752823b999e4f28342446232b608b7fe97fc8d542e89317d8bfd1a7776f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bettergrass.json5",
+      "size": 984,
+      "sha256": "a36cfc913e4796747e45b54232b0b48f5c6b07a1411a76e1db04205c293597e6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterjungletemples-neoforge-1_21.toml",
+      "size": 86,
+      "sha256": "77ef014bd34c9f66bf40b3e6ae7a67bf7ec2a618b76eafff9f0921577d3ab1b9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bettermineshafts-neoforge-1_21.toml",
+      "size": 4151,
+      "sha256": "37ee9275b9680c2d07d395cf41769c456c9b93adbf85ddf6514ee601977fa099",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bettermodsbutton-client.toml",
+      "size": 1130,
+      "sha256": "990a0f5f6e936416ed2516b7c46daeea14175a8dd9ec2111a787f4cd05fd2c41",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betteroceanmonuments-neoforge-1_21.toml",
+      "size": 419,
+      "sha256": "6c09d2a75810e76c719b355c3480d1dc14b135f944f4a85d2118a395efc916c5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds-neoforge-1_21-1.toml.bak",
+      "size": 471,
+      "sha256": "6d07999480c7cf86183dd9cb6c0b14ffd449bf0bae2ad10a971283d904b4b3bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds-neoforge-1_21-2.toml.bak",
+      "size": 621,
+      "sha256": "3f2ae4edfb2c45137f14dc6a1a4f02958735b9831c0762d19d9e57fe4ff72346",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds-neoforge-1_21.toml",
+      "size": 621,
+      "sha256": "3f2ae4edfb2c45137f14dc6a1a4f02958735b9831c0762d19d9e57fe4ff72346",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/armorstands.json",
+      "size": 1450,
+      "sha256": "1ae3f9d99d55611176ff1786f6275b96a0dc977ca48005dc5bebc3f1481f621b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/itemframes.json",
+      "size": 953,
+      "sha256": "eaa1cc12f7b196c15843e3ce5427cfee1dc3ac561c4c61d4923c3e5b778498cc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/ores.json",
+      "size": 359,
+      "sha256": "382b7365bfbe037f793ac5ebf09c09cd18717416c1768050d40e22b8fd001735",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/rareblocks.json",
+      "size": 248,
+      "sha256": "26cb5ee46d84e009bc29f42b73b552610edafc7665035455a1ae7566a431d6f4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/README.txt",
+      "size": 2892,
+      "sha256": "8600df0b106b20965f27bb66458eaee47a8ca7b495430e335913fa0bf67d35d8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterstrongholds/README.txt",
+      "size": 726,
+      "sha256": "068caa8f02b36023342e051ccfcf30d79283123f9694392ac6201293f77e452b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/betterwitchhuts-neoforge-1_21.toml",
+      "size": 404,
+      "sha256": "0fa4f192f54dc1fc4f7ac7ab8be7cba88e324fe21571777cb8a6d404f6ce49a9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/bhmenu-client.toml",
+      "size": 2089,
+      "sha256": "1d0093d419679e4604e4704f950a1723b85dfcc683409aa863e8d4549bafcd7f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/biomemusic.json",
+      "size": 2160,
+      "sha256": "2137c6e515b99bed5928b08faff698895fe2dd6c3ef775efd6d54caa1f34a7a7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/biomeswevegone/mob_spawn.json",
+      "size": 62,
+      "sha256": "b84dc298e495d19eb4b4c19482fac644aee55414b7e6e4bb1ea238de989e7970",
+      "policy": "sync"
+    },
+    {
+      "path": "config/biomeswevegone/trades.json",
+      "size": 639,
+      "sha256": "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710",
+      "policy": "sync"
+    },
+    {
+      "path": "config/biomeswevegone/world_generation.json5",
+      "size": 2859,
+      "sha256": "1bdc0c949b767ca264868292809d4665e3d6f941920067e358c1d380d77b45ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/boatiview-client-1.toml.bak",
+      "size": 400,
+      "sha256": "d45af4bac4a8cd85ccbe6007c17c202a9043e9fe2f99442ce221afb21f8a8cb0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/boatiview-client.toml",
+      "size": 384,
+      "sha256": "0f77a8f879355f4115a894acb56161a164d826ce8af335f0522cdd0f8d0d9a52",
+      "policy": "sync"
+    },
+    {
+      "path": "config/carryon-client.toml",
+      "size": 588,
+      "sha256": "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/carryon-common.toml",
+      "size": 6828,
+      "sha256": "08186597e80c758556d97ada974506a597e2f8cec22bf036b32b4bd9da8898ce",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cataclysm-1.toml.bak",
+      "size": 20496,
+      "sha256": "7c9dd29443d5b971862afa1c3a203d0052f642a4bbad49c28fe01d1c175df44f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cataclysm-2.toml.bak",
+      "size": 20951,
+      "sha256": "03544db35aa70fe95ca0b1b090873f09d02e274ab2c072362c4a4d4d3e325ac6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cataclysm-3.toml.bak",
+      "size": 20951,
+      "sha256": "04065f3280a30f8961b60b28fb619bd8004b6a206073bb6dbdb66cb7d6156f45",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cataclysm.toml",
+      "size": 20951,
+      "sha256": "1f9e80eb4bad612018ba24917e4123a6d3767fe6433e7bd17fd12024d3165615",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cclayer.json5",
+      "size": 33,
+      "sha256": "50b9f8b3cc21d3daeee0558bef56049b0915c0bdd29799c5ab9609e60ed6bb3c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cerulean-client.toml",
+      "size": 166,
+      "sha256": "7c60bd4181287c189bfb246f5b37b572f58b639834ac8f88bba3249f921762f8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cerulean-common.toml",
+      "size": 49,
+      "sha256": "639766eaa937847ed1c2d44f4a3a3bf5038ca986e2773fb318fb2af3affc81c8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cerulean-server.toml",
+      "size": 44,
+      "sha256": "023b994dceb56b540c3c7228ee0a3a0bcf008114f292a0e17e7cf35d64d90424",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cerulean.yml",
+      "size": 2475,
+      "sha256": "d9b33f8022bfa4b9818b3abcc197414c1e88272d21b0df4a01db016c7887d5d2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/charmofundying-server.toml",
+      "size": 373,
+      "sha256": "4a4687d0d8eb4ef48c97044bf1e7dc0c69475a9d95331ceb0d1fde3495d17ba4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/chat_heads.json5",
+      "size": 186,
+      "sha256": "744e6977b53f264ff47a1925451f7bd7083eb6bd7bff2505980cc3e9ca4ca0e2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/chunkactivitytracker-server.toml",
+      "size": 148,
+      "sha256": "5403ac75f56aab9d41827a8b354a91f9db03073b771adeea5428df6ba5a46f3c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/chunksending.json",
+      "size": 310,
+      "sha256": "06848d3c33e99751fccd7681cd772d78c74922971808e029ccefdfdb68eed115",
+      "policy": "sync"
+    },
+    {
+      "path": "config/clientsort.json",
+      "size": 782,
+      "sha256": "c4a3db22a3f5ff940632e58768d89cbb3437263ded96543c459d6ffccdc0bfb9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/collective.json5",
+      "size": 838,
+      "sha256": "7c3c08045b3a7b145c95f9d187a71350a2d2655cfe156beb3b5cfd09ca074528",
+      "policy": "sync"
+    },
+    {
+      "path": "config/collective/entity_names.json",
+      "size": 82240,
+      "sha256": "669c9e64df8317079fc67a0fef996b9d9fbb716b55ba76bf38d052d710f7ad26",
+      "policy": "sync"
+    },
+    {
+      "path": "config/comforts-common.toml",
+      "size": 189,
+      "sha256": "1f21c10bfce9cd25aea641046a79df88867f68ba8ba3838a5e1662521f9f06a2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/comforts-server.toml",
+      "size": 1852,
+      "sha256": "f6df47d3f1002fde8d9e59c8068acbc39e976b3392e8fd528dc9b38b2856c5a0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/configured-client.properties",
+      "size": 967,
+      "sha256": "37d29c55acf4f71553c9f2ae237d12fe657085047c1eee7c6d23d14367e61226",
+      "policy": "sync"
+    },
+    {
+      "path": "config/connectivity.json",
+      "size": 1460,
+      "sha256": "aa4cba7ed9d3a156ad3a1610df75783f84a5e8c45d14ecb172d33e597a09f079",
+      "policy": "sync"
+    },
+    {
+      "path": "config/connector.json",
+      "size": 151,
+      "sha256": "333880a6715f20f3799a25ad4d0702c36baeedfb2ca8841c314debdad8ecc17a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/connectorextras_energy_bridge-common.toml",
+      "size": 375,
+      "sha256": "2960bccd52230cb571c760ba9122ec1f4b21b5079f977700d4ac03f1518aef6d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/continuity.json",
+      "size": 122,
+      "sha256": "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/CoroUtil/General.toml",
+      "size": 129,
+      "sha256": "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/config.toml",
+      "size": 7359,
+      "sha256": "f88f52621b38532225bb47e08d58f0cd427d7eb5e385de712bb34033f0f1a1f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/lang/en_us.json",
+      "size": 7728,
+      "sha256": "0b56932322e8c085f46000224987e6b569b8edf760a726e7a52051b30aef1b67",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/lang/es_es.json",
+      "size": 7728,
+      "sha256": "0b56932322e8c085f46000224987e6b569b8edf760a726e7a52051b30aef1b67",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/lang/README.md",
+      "size": 715,
+      "sha256": "92deb5c02f7625e07c4e477c1d8cf3b1fb920e27aea38b45ed0c06c4c0e420fc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/lang/ru_ru.json",
+      "size": 7728,
+      "sha256": "0b56932322e8c085f46000224987e6b569b8edf760a726e7a52051b30aef1b67",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/lang/zh_cn.json",
+      "size": 7728,
+      "sha256": "0b56932322e8c085f46000224987e6b569b8edf760a726e7a52051b30aef1b67",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/modlist.json",
+      "size": 30399,
+      "sha256": "23aa331ba54004ecf971bd721021e8788b66be86a8b5c74d6d897eb360669447",
+      "policy": "sync"
+    },
+    {
+      "path": "config/crash_assistant/problematic_mods_config.json",
+      "size": 4258,
+      "sha256": "c81890c4555a0a004a64347eb0be688ab8137df0b144bca991a058d17fb5e0c4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cristellib/minecraftED.json5",
+      "size": 1550,
+      "sha256": "9f901af696422dd78660343796c0f50dab0941f3cc0ea85a3f68e2422b4612bc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cristellib/minecraftP.json5",
+      "size": 1847,
+      "sha256": "23917b640cac2ebb147742c53fc592d2b0517c5ba5486a55d6555144f902baf9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cuisinedelight-client.toml",
+      "size": 35,
+      "sha256": "5d7a4e41e2af206556236cfcfdbd04c9de8049ef1eb076613bcbfb029b1a9fd9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cuisinedelight-server.toml",
+      "size": 240,
+      "sha256": "dd387c789716e1296475dd658697327b38d3613863fb95a7c81766cb14558b64",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cumulus_menus-client.toml",
+      "size": 753,
+      "sha256": "b82f5aef193bd64d86e58ac5a0b5b6b9b4976a137584d783a86798b574231664",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cupboard.json",
+      "size": 1111,
+      "sha256": "90c412ffa17d4506270a9f926e662f65779bc977adb0b25f943f45c3a023bebb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/curios-client.toml",
+      "size": 766,
+      "sha256": "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/curios-common.toml",
+      "size": 159,
+      "sha256": "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/curios-server.toml",
+      "size": 483,
+      "sha256": "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add",
+      "policy": "sync"
+    },
+    {
+      "path": "config/cutthrough-client.toml",
+      "size": 247,
+      "sha256": "0f1e7df65dc4fcff84594a708ebed689598dd05dec4cfca38e9f807ca817c5c0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/deep_aether-client.toml",
+      "size": 550,
+      "sha256": "01e33dc4e16dcdfcc6f7ed4231a57bcf38d1c268c219585af1c75480acc67a33",
+      "policy": "sync"
+    },
+    {
+      "path": "config/deep_aether-common.toml",
+      "size": 2215,
+      "sha256": "6c09ee40e239099967f76cdafbba461dedeeec6462b6ae3b795606a235b0f1b3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/deep_aether-server.toml",
+      "size": 454,
+      "sha256": "6863697a9b7c6e47acffd1fb36674cf57520473399889d1133d84e415f0a50f7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/deeperdarker-common.toml",
+      "size": 854,
+      "sha256": "216cba34f4b7bb6f75ac414c98bea3ec02765adaa369f3d681c3b01ee62faaf5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/despawntweaks-common.toml",
+      "size": 575,
+      "sha256": "e031348aeb851c4f83c8601e7db0643974930d2b9c9b9850f270c79ffc46fe8c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/distraction_free_recipes-client.toml",
+      "size": 364,
+      "sha256": "1ac3e06b909d5fdcfb07405da21a1c546df068af8f910dd2c78bbb77a04b16e0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dmr-client-1.toml.bak",
+      "size": 597,
+      "sha256": "490698b561b0ab5015d9cc4407ebcbb1005b822d02921afa026af6736731c5e9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dmr-client-2.toml.bak",
+      "size": 655,
+      "sha256": "d5d94bf5b602112a606a081a312d1f1c4b73fac8019fee5baf7b1a08bffcb07c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dmr-client.toml",
+      "size": 700,
+      "sha256": "5136a7ad3dc5352bf8dd667ef4a8f7f1588876d06611e107d8b728ba4ddeece2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dmr-common.toml",
+      "size": 132,
+      "sha256": "7a3deec6ddfeee71aebe0e9f889daaa9b1e07133b375b77d311744de50af762e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dmr-server-1.toml.bak",
+      "size": 1871,
+      "sha256": "97e99118fc16268d0118e0a938ce81356bc5f68577e99dd5b510b1e780d52291",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dmr-server-2.toml.bak",
+      "size": 1778,
+      "sha256": "95a39427c3fbb63b42a55584a857d65ed6902ef6fb06f6ae290690333155bab5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dmr-server.toml",
+      "size": 2090,
+      "sha256": "721101da09b0cc4b4127d967fd7f520799862778aef4e8769cb6a34ac5a923b7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/does_it_tick-common-1.toml.bak",
+      "size": 4071,
+      "sha256": "180d556b16e31502cfa10accc6c492d607aa98a1109ab0c3e6e3ca0f624066d2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/does_it_tick-common-2.toml.bak",
+      "size": 4096,
+      "sha256": "3d9b8d60c5ed1a8fa1398e04a6c5abd20f0d58613979e1062ec048f4d58f5570",
+      "policy": "sync"
+    },
+    {
+      "path": "config/does_it_tick-common-3.toml.bak",
+      "size": 4071,
+      "sha256": "180d556b16e31502cfa10accc6c492d607aa98a1109ab0c3e6e3ca0f624066d2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/does_it_tick-common.toml",
+      "size": 4096,
+      "sha256": "3d9b8d60c5ed1a8fa1398e04a6c5abd20f0d58613979e1062ec048f4d58f5570",
+      "policy": "sync"
+    },
+    {
+      "path": "config/doubledoors.json5",
+      "size": 993,
+      "sha256": "b1bcf5aef44e25fdb83ce068e45ebd7f413c285a37457948bfa07eff7912d43c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/drippyloadingscreen/options.txt",
+      "size": 162,
+      "sha256": "80ed128a0e856c1d2cf85164d65366dc0c3d14813009401f030ed29143be48e5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dummmmmmy-client.toml",
+      "size": 1626,
+      "sha256": "3fff764d23dd7d644d2888c0fc58619fcffd43b76651479f31aaf08120536023",
+      "policy": "sync"
+    },
+    {
+      "path": "config/dummmmmmy-common.toml",
+      "size": 1361,
+      "sha256": "9507a75143689ab6f0da55929059652c6cab8dcd7d5e5b14697836232274e6d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/earlybedtime-common.toml",
+      "size": 138,
+      "sha256": "2ca844447b5084c70ea43c5665b0aa6f7629875f0f62bfa0dd046f18dc9f7da5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/easyanvils-client.toml",
+      "size": 221,
+      "sha256": "e7f75aee2a53eee492917c12e6ee3f7f69808877e59e6b2e8024408e961d8754",
+      "policy": "sync"
+    },
+    {
+      "path": "config/easyanvils-common.toml",
+      "size": 423,
+      "sha256": "f447750708cb0c1773477734490a287ec21161610edac38cf7551ce486702b83",
+      "policy": "sync"
+    },
+    {
+      "path": "config/easyanvils-server.toml",
+      "size": 3977,
+      "sha256": "a5ccc7c1080a0f8a33d45ebb941b38dc607597ade1d128cba504a9cc1a873766",
+      "policy": "sync"
+    },
+    {
+      "path": "config/easydisenchanting-common.toml",
+      "size": 652,
+      "sha256": "5b5bef9f016a86580319c8ea13348adcdf8a7c41b6996570b37e280ee0dfda82",
+      "policy": "sync"
+    },
+    {
+      "path": "config/easymagic-client.toml",
+      "size": 1171,
+      "sha256": "2ad457c78882a34057f2fb5748398e9614a7fb5e491e8a868534de40cd2c1c6d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/easymagic-common.toml",
+      "size": 368,
+      "sha256": "7a98b95d82e470d071fd0f51d97f4fceb59f7de4af3129e9447f7241f8cac700",
+      "policy": "sync"
+    },
+    {
+      "path": "config/easymagic-server.toml",
+      "size": 2315,
+      "sha256": "b2860a71cdc35a6f3cee847622a7085c35d3691f26ca7b4c84098e14bc4369dc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/embeddium-options.json",
+      "size": 789,
+      "sha256": "684b185eb4f55d5d79a5e61c0de83ae7088f84de7310199be92e8737acaf55ff",
+      "policy": "sync"
+    },
+    {
+      "path": "config/emi_loot_config.toml",
+      "size": 793,
+      "sha256": "41632cea0f0a942afd7a3f2cd6a468bb8ac40e562d5bf655546441734bd3bfc7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/emi.css",
+      "size": 10362,
+      "sha256": "d23c6cfd05bcb9e8db1eca71fe4cc9c21e61f0fd16b8d9da7774447fa066cad8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/enchdesc.json",
+      "size": 2059,
+      "sha256": "7116b95a9b6797af8db84e410a2ca2fdf6f813461e37cd04bff5af933f31567b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/endersdelight-common.toml",
+      "size": 330,
+      "sha256": "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953",
+      "policy": "sync"
+    },
+    {
+      "path": "config/entity_model_features.json",
+      "size": 1080,
+      "sha256": "49c31f039ecaa30817ce0d89b98fa602dac4ad5b3972e7e2e0b5bfefe04615a8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/entity_texture_features.json",
+      "size": 1420,
+      "sha256": "0554c0e7816266477c65c18d2ada9fdddf1c6750787efd329056223ca4a073b2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/entityculling.json",
+      "size": 1631,
+      "sha256": "b35222cf9df31a989ae4ab8d23116a36c2e35d655d6e0702e489b70ff5621c60",
+      "policy": "sync"
+    },
+    {
+      "path": "config/etf_warnings.json",
+      "size": 28,
+      "sha256": "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/euphoria_patcher.properties",
+      "size": 1123,
+      "sha256": "49ad2480195c1abe384bfc0f756fff026ba14a1beb33f0f567af7fbcad477a2e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/explorations.json",
+      "size": 1381,
+      "sha256": "8bd4e05749716716665c3cb527ad46fe8a3c6dbaf90ffef94f5af58392ae2fc4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/explorify/structure_settings.json5",
+      "size": 1828,
+      "sha256": "66684863c95e7b621321e252f66dd8f45069cd3acb5391856d69a056a5816216",
+      "policy": "sync"
+    },
+    {
+      "path": "config/explorify/structure_toggles.json5",
+      "size": 915,
+      "sha256": "948257c2337eb3d565e0efb28b5c84e9999a1aed3286ae87a539d4f28c731c40",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fabric/indigo-renderer.properties",
+      "size": 290,
+      "sha256": "b78dd7c0f1d1083154cfe6f4fc15f1a508d25221dc8405cad07e7eac75944bc2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fallingleaves-client.toml",
+      "size": 4670,
+      "sha256": "60fac16e60655cfd560746b9e7bbddc6ee2d47cc017388d68e6f39994dbe63b3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fallingtree.json",
+      "size": 1243,
+      "sha256": "6ff7f3a58fd024f649da0b6db00ece36b00cdf0700dcc4be4af43d51583ae398",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/16x16.png",
+      "size": 1197,
+      "sha256": "107d8ccb014813d7d389d9b881e250b5557e122748803e937a3c138c4523c393",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/32x32.png",
+      "size": 3105,
+      "sha256": "342471349c295c462ffcad22e554f8df6c7a07ab54f814a236e36ed55c3a11d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/betterm.png",
+      "size": 397685,
+      "sha256": "9e4cd7a5dec75c2d88d1ac5d23e83dbc364aafc37b0873d3ec69c4355b4d5f8d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/bettermc.png",
+      "size": 488786,
+      "sha256": "1994d3e80ad7acea8bf3f061cde2f420f685bcf6927d1c35c832a625ad8467dd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/blank.png",
+      "size": 4583,
+      "sha256": "5dec167595094a75feba45754991fd30049d5c51fc3956982fcfaaa13791c071",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/discord.png",
+      "size": 1629,
+      "sha256": "50588f898d90a1905235c9b4846a889495a37a86910bde6b9129621f9a68c9db",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/forge.png",
+      "size": 240,
+      "sha256": "33a9e9c73dc307d749e942f90fd85e61d6224f75e59c90f12b9bc0a6387f03d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/info.png",
+      "size": 21881,
+      "sha256": "af815d8f6e0f26bd80e88028759d9304dbdc8695fd5fdfcaa9d31df664094384",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/loading.png",
+      "size": 4433503,
+      "sha256": "237408d7816d003a28a263c14e0d1641699c66bf4116e7cec0a75918bb352816",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/logo.png",
+      "size": 1492,
+      "sha256": "a802cc397efb3f0dd891748d26e025984633f82bf05e6469cae924281a2c4896",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/lunapixel.png",
+      "size": 351420,
+      "sha256": "67ea9f2228d5918dc2c2b381c20766b5ecfa536f5709b51617b8a1c2fd1df9b9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/mac.icns",
+      "size": 4123,
+      "sha256": "72cee0f723be57b01cbe90422cf9b20213bf00689fa518d09c824ebe4f4194d9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/minimal_logo.png",
+      "size": 292269,
+      "sha256": "68da9818b5c7e92e6509f8265f389bac9e351a71516be3ce2ab00ba2a8acb071",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/missing_background.png",
+      "size": 320,
+      "sha256": "02f3e584aa507efc8e82ff2372d36063377200028699a17474bf0ebd63ae24bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/mojang.png",
+      "size": 31012,
+      "sha256": "ca4ff6f2f7e75ad5e0afeefbd81e989355f686214ef37af940a7c6f926b2750b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/moon.png",
+      "size": 164229,
+      "sha256": "38094395125d966981085e289c8932fe041e648928009b4cfcaef572383ad941",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/assets/performance.png",
+      "size": 42309,
+      "sha256": "59976b2901021afd423fee14fa828edeb943925f92ee826fc4c3e103ad91dec7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/config.txt",
+      "size": 1731,
+      "sha256": "fdf0cb3a0545b43ae8897a930245295946e63653d98619c9c6783f3a2039aaea",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/custom_gui_screens.txt",
+      "size": 51,
+      "sha256": "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "size": 1544,
+      "sha256": "bdf7e8e2c598cd7111642bf37e1c338dba4dcbd7f31b0ef2a296011d91e2cd01",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/error.txt",
+      "size": 25490,
+      "sha256": "d45d5ecada35a2a05d8afd6156511cb2897d47367cdf845e7970aa852476da5c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/loading.txt",
+      "size": 4110,
+      "sha256": "d71a8065bf42b884fc29f0da4008e356003b9a459552445c7441143978edca7d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/luna_screen.txt",
+      "size": 11221,
+      "sha256": "8c60b8ae99c99e8c0fe4109d06f7f2ea46a63be36cc28f1872c445922f740d13",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/mpuc.txt",
+      "size": 1896,
+      "sha256": "9a0e48ab4393e8643a08a38a8c9a2983d67b1160b8fc90e9f5c19a9763056511",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/multi.txt",
+      "size": 14345,
+      "sha256": "5148f65e5bdd68f1beac9987610737cf6cef4bc20a5c72e581ce6ff3b35dcb8b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/multiplayer.txt",
+      "size": 1965,
+      "sha256": "cc34e7abf08dcaf7956d552993ad24fc75f68893dcab3ffbea84a8a2d4c3965e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/noftbquests.txt",
+      "size": 54602,
+      "sha256": "41fc4de6957b92664bef3e077f481fd1113c59f680d402db1f5a91b4f85c6829",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/options_screen_layout.txt",
+      "size": 16119,
+      "sha256": "b8bc44929bd83ea36dc345cecd2d7913003bc79bea5e328750b3045275d6fe72",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_layout.txt",
+      "size": 48927,
+      "sha256": "f8049877ad93ce65483264ecc9301331dabe21d31884cd4fe00e7eead9a77dd0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+      "size": 198,
+      "sha256": "249e6fc8fe6a3cffcdb747781e22ee61525bc6d5a7309987f1cc92788653a041",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/legacy_checklist.txt",
+      "size": 42,
+      "sha256": "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/locals/de_de.local",
+      "size": 27773,
+      "sha256": "5a6e49aa18f4e113a96832b2d386046c199a86293aa573200d9df67c2d938b58",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/locals/en_us.local",
+      "size": 115802,
+      "sha256": "497f3c504868896e4a3834c6435d241982704b46088dfb83f304e91c01aee348",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/locals/pl_pl.local",
+      "size": 14094,
+      "sha256": "de116f0404dfba5a2ac1f61d15d7aae198ab8e0cf7402148d0018b3ab3e08e45",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/locals/pt_br.local",
+      "size": 14527,
+      "sha256": "afd40caa6c2681f9aa0efca3d05dc68d9415d206a052d33fb31dceae9765ebfd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/locals/ru_ru.local",
+      "size": 156834,
+      "sha256": "b4a0f2174342fa8fc4674da839c12a0aee58e2307875b6e07127dc42f6f823a5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/locals/uk_ua.local",
+      "size": 149243,
+      "sha256": "e54452de757a368a45aed884cc6efdb6e57612ed4704e1dcd7a168e4a535f1fd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/locals/zh_cn.local",
+      "size": 52889,
+      "sha256": "0fe06b353073577fe10811f5d01b4ef1e677a02386a5e46e6f3e27da48777f47",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/menu_identifiers.db",
+      "size": 10497,
+      "sha256": "003a1c89846741e0eb9475089d4ed653896fd08e0b994667fae452b4ad894a72",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/minecraftwindow/icons/icon16x16.png",
+      "size": 2613,
+      "sha256": "044b6e09f6fb66ce876ce5476c55ce9445479c099af7d844584bbcea93598d5b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/minecraftwindow/icons/icon32x32.png",
+      "size": 4802,
+      "sha256": "576794a582acb68f6ea80d70b4ff72effb50c473ff5ac471561bcfef6b9f2a32",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "size": 2134,
+      "sha256": "4a4bf8d11b8785b10c46c2a4ebe73d97372c916faa86c171f5042918d70ccdfb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/dark.json",
+      "size": 4133,
+      "sha256": "45541e5c5019585b9c4ff114aed530826129e8a7ac6866b5d5fe41dd278abae4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/ui_themes/light.json",
+      "size": 4135,
+      "sha256": "6954379d658fdf496f162792a3244f0f08635858ed4b0553a718a7ef63b8a620",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fancymenu/user_variables.db",
+      "size": 23,
+      "sha256": "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823",
+      "policy": "sync"
+    },
+    {
+      "path": "config/farmersdelight-client.toml",
+      "size": 365,
+      "sha256": "0aef81f57e2afd3906cf175407fa0725c3186eae76f0708a87454eaa57c9d72c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "size": 4713,
+      "sha256": "c834c382b3f43f6cc98e1bdcd9d96ed8a83984653215c4e4c45a44098a4a738e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/farsight.json",
+      "size": 125,
+      "sha256": "b1c2408f2a87c73b80cf437b8d2e465a22f622842ba7814c17c03c8a71740c3b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fastpaintings-common.toml",
+      "size": 129,
+      "sha256": "d0b4c0e85822735c3cc9800108204225e1f8e4fd17a17fff9ecfd4ab045e5f03",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "size": 1514,
+      "sha256": "7724615b78b3aada388fe595c05f6a3b9807e069f1aaf70c332e991434c45e57",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fml.toml",
+      "size": 1009,
+      "sha256": "22f5267ac0017d3b6c0d56d28dd5a25f4c686cb29071430de4ceb311a1cc0d16",
+      "policy": "sync"
+    },
+    {
+      "path": "config/friendsandfoes.json",
+      "size": 2202,
+      "sha256": "5378186838edcf828c352a47b0ea7e5f87efcadc7230eef08dc7d2c9ed6d27c7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftblibrary-client.snbt",
+      "size": 1443,
+      "sha256": "fa3dce4220936b46e31475ca89760708661f74484d11a0e91dbcf0d844bb5552",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests-client.snbt",
+      "size": 626,
+      "sha256": "bb2f80fcfdb7ea32a04791c8e0b9bf7551f8caff497675254986d410141f3909",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "size": 90,
+      "sha256": "193bbdd188ee0060fa685f7d1241ef13abf26615b6353787a57c3048a679499b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/7dragons.snbt",
+      "size": 6442,
+      "sha256": "c47ecd60e600351d287c8280c824769a6149dd498f9fe2228e833b8cf6ad41b7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/decoration.snbt",
+      "size": 5509,
+      "sha256": "e790452e8c25eea67f78831ec436bdbdd14409558a4b022532d47b23ce682898",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/deeper_and_darker.snbt",
+      "size": 3718,
+      "sha256": "b32deabc1692d096a6959aab410cbee93b9b8b2212c3c907dfc35484a875ad9d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/oddities.snbt",
+      "size": 14543,
+      "sha256": "1fce69a375013d782cceb562ed0473b568e3407ae7ef5ecb93909eee25cd9167",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/overworld.snbt",
+      "size": 4568,
+      "sha256": "f4fd416ec208098e67ab55c2e62851e3e1f3502ed4f589d7bbbdbb15439fe572",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/storage.snbt",
+      "size": 3698,
+      "sha256": "93088e9292deacdc9279fcf4979462826ced0ebee91926143ead9f463a13fd44",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/the_aether.snbt",
+      "size": 5608,
+      "sha256": "d241797a836f45828737342ef2c16ee5112c43d651aca5f588c4aff43a908f00",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/the_end.snbt",
+      "size": 2004,
+      "sha256": "9fd373b38347b4da79f539924c6b06c44f71f2d73cb8172ab11733fbe354f526",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/the_nether.snbt",
+      "size": 2595,
+      "sha256": "dc2a34b31361333e387a747be9045f3f4a983ec429b82c9d61ae4e6fca45ad2c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/the_twilight_forest.snbt",
+      "size": 5498,
+      "sha256": "fe450a1912dd1f03c316dfce14ec56272c54a06614b00b642d51b068ddf84293",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/welcome_to_bmc_forge_1192.snbt",
+      "size": 3254,
+      "sha256": "1b212d1508fdf0e932890f5005bb13e2586d59b7ca7a483b2a222e7300845a66",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/data.snbt",
+      "size": 500,
+      "sha256": "2f1a0b7d81df42fb4ec0474270fe587ee415440a84a51f698a80ef6008029922",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/lang/en_us.snbt",
+      "size": 36366,
+      "sha256": "f53773184e80173f29bc04c32b90f8e483a552d25518be049df6975bfb565e00",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/12EEA057C51B1D44.snbt",
+      "size": 380,
+      "sha256": "78af794dd7e0304b02f7420d10102c9858723c1edf2cb8a01ca232366d5a8fe6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/57D8BE65BCFB571B.snbt",
+      "size": 560,
+      "sha256": "f4d7378a1c9709cea54fb1490642734a0aa310164264fb6b18cf24c63d8fb71a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbquests/quests/reward_tables/end_quest.snbt",
+      "size": 309,
+      "sha256": "0e1d2115849c76687c73066d8b83d041d1ad1f73fad5a2117647c9b6e0d1e37a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ftbxmodcompat.snbt",
+      "size": 626,
+      "sha256": "ed4b456a630b577b331627f14c444771afd0905417a52fa01a05ca8b4e565a6d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/fzzy_config/keybinds.toml",
+      "size": 6403,
+      "sha256": "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/global_data_and_resourcepacks.toml",
+      "size": 1052,
+      "sha256": "d49c40d5f74d1bc8533cca1e6e1867489d528ccc3348874382d3163b3cc20192",
+      "policy": "sync"
+    },
+    {
+      "path": "config/goblintraders-entities.toml",
+      "size": 7019,
+      "sha256": "4e2a2b7fcc344b3ac10f1f96b0d951fa2c429b5685c1f572af33bb7226ddeefe",
+      "policy": "sync"
+    },
+    {
+      "path": "config/highlighter.toml",
+      "size": 716,
+      "sha256": "8fe25a06991fb387c08663b895898691e0bdbadf4139f6d81748a20372ff32c8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/illagerinvasion-server.toml",
+      "size": 1683,
+      "sha256": "4a90e754beef1111b18a894ba924159de21720534b93fa55f78dc4ccded478a9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immediatelyfast.json",
+      "size": 1060,
+      "sha256": "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immersivearmorhud-client.toml",
+      "size": 265,
+      "sha256": "840390cbba6d8755e7c0600031497f62d471d1f5aa645d2037ffad8d95a8eac6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immersivelanterns-client.toml",
+      "size": 501,
+      "sha256": "1a2a564890db1595ce7dc41040581bfe3a5a2e573c3411d5cf52f936097f4faf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immersivemessages-client.toml",
+      "size": 277,
+      "sha256": "d75ffb7718f43a06179d503ffc13f00f51ef61ddf4f3a782a261b8f6bd8c2945",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immersivetips-client-1.toml.bak",
+      "size": 151,
+      "sha256": "9ef37e6f5763acec51f317cefc5897d2dad8d8b87cf351c2d8856c23f9dc53f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immersivetips-client-2.toml.bak",
+      "size": 726,
+      "sha256": "5886fcce3d28eaabd26753b219097562e5e6631a12ddeb7558b7316ab35cb9d1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immersivetips-client-3.toml.bak",
+      "size": 151,
+      "sha256": "9ef37e6f5763acec51f317cefc5897d2dad8d8b87cf351c2d8856c23f9dc53f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/immersivetips-client.toml",
+      "size": 726,
+      "sha256": "5886fcce3d28eaabd26753b219097562e5e6631a12ddeb7558b7316ab35cb9d1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/inventoryhud-client.toml",
+      "size": 5995,
+      "sha256": "6ee37b18643a2f499061d51b487b272d01facc2383cc455f067e4fe0b21fab42",
+      "policy": "sync"
+    },
+    {
+      "path": "config/inventoryhud.json",
+      "size": 1772,
+      "sha256": "a223dac04213689848837cdf9fff7a6218e831a359c717c79d623590f67c7b9d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/InventoryHUD/curios.json",
+      "size": 2455,
+      "sha256": "29769a3fdd42ea1947c2020278c63d5f9f0096acc5e145fc773b615e6f59914c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/InventoryHUD/trinkets.json",
+      "size": 857,
+      "sha256": "a12c50861941bfb8a44dc550c43e82dac71f3962a79e2f6c675756c9efaef8f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/iris-excluded.json",
+      "size": 31,
+      "sha256": "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/iris.properties",
+      "size": 280,
+      "sha256": "2939a0e851de575e304c3277c7995800a57485a14eddbc92b0a0c255cc35dbc4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jade/hide-blocks.json",
+      "size": 149,
+      "sha256": "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "size": 243,
+      "sha256": "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "size": 1089,
+      "sha256": "75d40b740354ce9477437e51396860bc5f7e1a410c40c9694b2f725a873185ff",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "size": 2278,
+      "sha256": "accc1bdee7dc001a3a1b8b884490ff4ff3847f4664e282ece7a152713bfb5141",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "size": 2351,
+      "sha256": "13fd88a549f020e4e79118787ad049527d5bdc14f2769611f8d578a77700639c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jamlib/known_suspicious_jars.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei-server.toml",
+      "size": 324,
+      "sha256": "702acd04d99445bce659d04fcc488e1a98c8a803983c31ae262b0f3a47fdc8d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/blacklist.json",
+      "size": 21,
+      "sha256": "251c94baa161629fa43a0d3ca07dee97b64886589fb4a64c747a93378d19cb74",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/ingredient-list-mod-sort-order.ini",
+      "size": 834,
+      "sha256": "1861d149f5712796b3b3205e7c00342951d1301146532b6547c6c33e9e5f50af",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/ingredient-list-type-sort-order.ini",
+      "size": 162,
+      "sha256": "dbe59536c485906f085a216661baffcd9dcb0c704e0c2c210da6c32910fb8f7b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/jei-client.ini",
+      "size": 9749,
+      "sha256": "0721632c79aa20adb5d593e68d193031a5d61c2b1d321b158c33bd3308bcff99",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/jei-colors.ini",
+      "size": 1362,
+      "sha256": "755f199a3868224bdccb2a8ffd8f1a4eb2d96140757f444ba31f8d677a66034f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/jei-debug.ini",
+      "size": 1091,
+      "sha256": "9e445273b8868aae630a7ec5b20ce5212aa813d855be81bcc874bd4aa43e16a4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/jei-mod-id-format.ini",
+      "size": 489,
+      "sha256": "6a91c09d1cabc1980d90ab102a03ec58c0551213ab16a459b599d768b334d054",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/recipe-category-sort-order.ini",
+      "size": 1072,
+      "sha256": "c097e869fa3d29b1e4e5c6f5cfa71949b682a1edae42488f2104827b70d2d679",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/world/local/New_World__1/bookmarks.json",
+      "size": 19,
+      "sha256": "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648",
+      "policy": "sync"
+    },
+    {
+      "path": "config/jei/world/local/New_World__15/bookmarks.json",
+      "size": 19,
+      "sha256": "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648",
+      "policy": "sync"
+    },
+    {
+      "path": "config/justzoom/config.txt",
+      "size": 474,
+      "sha256": "d0dcbc7c9c28a398ad2b81c1f6779f34beffbf45560c8c02c063077ab32ded45",
+      "policy": "sync"
+    },
+    {
+      "path": "config/kiwi-client.yaml",
+      "size": 459,
+      "sha256": "67b883ab481a8acbfc05e9fb16826b6f0477c8ddefd5d9aef8882d7fcfc77b7f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/kiwi-common.yaml",
+      "size": 135,
+      "sha256": "202b5a7ab19c1cfff344bd6546be24f8c10a3e92632551ca83ab636016e9d72f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/kleeslabs-common.toml",
+      "size": 386,
+      "sha256": "5bb9e052441aca3b72d7f49adc40f40d222bb3404e0f7114c48e998195c73c3a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/konkrete/locals/de_de.local",
+      "size": 369,
+      "sha256": "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef",
+      "policy": "sync"
+    },
+    {
+      "path": "config/konkrete/locals/en_us.local",
+      "size": 426,
+      "sha256": "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/konkrete/locals/pl_pl.local",
+      "size": 313,
+      "sha256": "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/konkrete/locals/pt_br.local",
+      "size": 322,
+      "sha256": "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/l2configs/l2core-client.toml",
+      "size": 148,
+      "sha256": "58a37c4b6c7f3bbfe8320afec4792e324fb81985ae4ba763752e1841cccde538",
+      "policy": "sync"
+    },
+    {
+      "path": "config/leavemybarsalone-client.toml",
+      "size": 178,
+      "sha256": "9116cc2fe8ae47e634bfdff08d73b91eec08c2bd29762d4bcf8e95a43fc03af5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/leavesbegone-server.toml",
+      "size": 442,
+      "sha256": "24ff0a6e8d2d18678868edbb77056c1818dc0a02990e626f0d91c6d683c5b632",
+      "policy": "sync"
+    },
+    {
+      "path": "config/letmedespawn.json",
+      "size": 22,
+      "sha256": "4e84f1984c625fbebe688e6e3d16af491b7cecaa881bf18233f251d27e73c550",
+      "policy": "sync"
+    },
+    {
+      "path": "config/lithium.properties",
+      "size": 356,
+      "sha256": "51c13073a88f5ecdd36980ef403d0171775c57d1f0521d20d9de30d2942afefe",
+      "policy": "sync"
+    },
+    {
+      "path": "config/lithostitched.json",
+      "size": 284,
+      "sha256": "d8a63933ec4757186a594debea59dd35724a0a895fe601b324f96217c28312df",
+      "policy": "sync"
+    },
+    {
+      "path": "config/lmft.json",
+      "size": 34,
+      "sha256": "9c6d50ee15da7ed165a4e4df8c4d9e1f30d5a22610ebb6193a6713b27f257cc7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/logbegone.json",
+      "size": 967,
+      "sha256": "011b06360e04a15c93305b993c249eae9795a330a283b4ed69e0dbcf5b473879",
+      "policy": "sync"
+    },
+    {
+      "path": "config/longnbtkiller-common.toml",
+      "size": 63,
+      "sha256": "b427525cd67235d00c3caf99c9da19321694ee97125bd28d8a6e5d981eae65ce",
+      "policy": "sync"
+    },
+    {
+      "path": "config/lootintegrations.json",
+      "size": 929,
+      "sha256": "898873bac11398a75f7faddeb31410246d43be578868ba58d390b58667b44d31",
+      "policy": "sync"
+    },
+    {
+      "path": "config/LunaPixelStudios",
+      "size": 164,
+      "sha256": "a672c3b7c4cebcf67250197d20679885e0beb0b5b9ffad170e684fda9ee58f3c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/magnumtorch-server.toml",
+      "size": 9556,
+      "sha256": "875e213c33c118b1b2edb924c1a770991bb8b9fd94c7280f8a74f5622c39a67f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/memorysettings.json",
+      "size": 2567,
+      "sha256": "d31a8c936d6124ce8808bbdf2976d96e87d4191619ada0a1ae7bb64a53b2e6b2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/midnightlib.json",
+      "size": 37,
+      "sha256": "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444",
+      "policy": "sync"
+    },
+    {
+      "path": "config/misctweaks-client.toml",
+      "size": 52,
+      "sha256": "df9d70d3e377c5fe65f46e8c67fd5c0cb121ac9f3cc878f997a09a8b83320665",
+      "policy": "sync"
+    },
+    {
+      "path": "config/misctweaks-server.toml",
+      "size": 411,
+      "sha256": "484c269bf162c6edde10567665a2119de456b9198cbade93b9f2dc9bd530a0ef",
+      "policy": "sync"
+    },
+    {
+      "path": "config/modernfix-common.toml",
+      "size": 105,
+      "sha256": "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "size": 4644,
+      "sha256": "958970f9bb8af634ab80aa5d5484754017e2991fdf89c4fc4c91873fa40f3261",
+      "policy": "sync"
+    },
+    {
+      "path": "config/MODPACK_LICENSE.txt",
+      "size": 275,
+      "sha256": "189113e11d3ec24aa1a2369a361ca603ef9baafd15b86a7c04e27573b4b5ccc2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/modpack-update-checker-info.txt",
+      "size": 654,
+      "sha256": "ef3bd5824d92746bfe8832cc3ab3ee160a63bca841380b84ee8f151e50b52416",
+      "policy": "sync"
+    },
+    {
+      "path": "config/modpack-update-checker/config.json",
+      "size": 432,
+      "sha256": "2969f36e3a2405a81655e22af1b89245683914ae37ed9c370f4da191c4c985a5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/modpack-update-checker/modpack-info.txt",
+      "size": 654,
+      "sha256": "ef3bd5824d92746bfe8832cc3ab3ee160a63bca841380b84ee8f151e50b52416",
+      "policy": "sync"
+    },
+    {
+      "path": "config/moonlight-client.toml",
+      "size": 1030,
+      "sha256": "6504dc07b5028b68d3e7a2680b0c188f12b794fc6eee8053d572e9640dd13472",
+      "policy": "sync"
+    },
+    {
+      "path": "config/moonlight-common.toml",
+      "size": 226,
+      "sha256": "6ae9ec9348bd85d9d67c401536fc13dd0ae72760438ec915a0c18c0627dcae07",
+      "policy": "sync"
+    },
+    {
+      "path": "config/moreculling.toml",
+      "size": 539,
+      "sha256": "d1848e39baf6140387ab60efc6db37d7ad689a6871b1faff52e06ea34b8c3f4a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/morevillagers-common.toml",
+      "size": 1050,
+      "sha256": "d7b75916b6ede0e97f383c97d464254b4fcab2ece874d846d7671a0c87a746c9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "size": 143,
+      "sha256": "611b9c06b577cb3cdc72c8b74a78b16b9a7b42832e1380a85107d086a8854fa8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/nanny-server.toml",
+      "size": 392,
+      "sha256": "784d1aeb9489aa1b3e44ecd1a6e9e17aed9a20e2362a762fff6edb61eef3f1e1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/naturescompass-client.toml",
+      "size": 444,
+      "sha256": "a5d664ed8aeecd77bd09611cba93d5f8e3194da8140666d3e97a0c4973dd0981",
+      "policy": "sync"
+    },
+    {
+      "path": "config/naturescompass-common.toml",
+      "size": 1194,
+      "sha256": "a48da137411293b525a07b42e4f355484c990f7f7e29cf7dff3e3deebf5af051",
+      "policy": "sync"
+    },
+    {
+      "path": "config/necronomicon.json5",
+      "size": 282,
+      "sha256": "c30e6610e97f02cef3ddaf0095a53524a7156732de70674da8759a74fb83edee",
+      "policy": "sync"
+    },
+    {
+      "path": "config/neoforge-client.toml",
+      "size": 578,
+      "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/neoforge-common.toml",
+      "size": 772,
+      "sha256": "fe878a2717a145cd890621eac5b3be1e1fd656f7ff9abc6e8d53f670d37474c4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/neoforge-server.toml",
+      "size": 1177,
+      "sha256": "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/neruina.json",
+      "size": 349,
+      "sha256": "7d688384225fe6942529dabb7bd000666fba75d0df00c92b267f94222694ffd1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/netherchested-server.toml",
+      "size": 653,
+      "sha256": "3c1e5661663282850174a6ec6babbe715454de5b13a6184cd6ee895085b2fbd4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/NoChatReports/NCR-Client.json",
+      "size": 569,
+      "sha256": "1c0e36f3124939575589c950dbdeed152cd3541e125562199aa6783af482aa50",
+      "policy": "sync"
+    },
+    {
+      "path": "config/NoChatReports/NCR-Common.json",
+      "size": 230,
+      "sha256": "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/NoChatReports/NCR-Encryption.json",
+      "size": 521,
+      "sha256": "545e1023486e9231ab8415bf1c25ee24f714746f575dc76666a1bf425db66a7d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/NoChatReports/NCR-ServerPreferences.json",
+      "size": 24,
+      "sha256": "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/NoChatReports/README.md",
+      "size": 167,
+      "sha256": "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/notenoughanimations.json",
+      "size": 1437,
+      "sha256": "121f79a4352371104003fde2844a848cdf7cb61b48836811044a8e46199df3fd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/openpartiesandclaims-server.toml",
+      "size": 37320,
+      "sha256": "4d3a991d0f3b9c6dfde2c5c8ecf54968833f4e4a3cf728dc39af99634e3047e5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/otbwgdelight-common.toml",
+      "size": 330,
+      "sha256": "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953",
+      "policy": "sync"
+    },
+    {
+      "path": "config/overflowingbars-client.toml",
+      "size": 3867,
+      "sha256": "f32cb54a99b0f143fe0db5b5664a8df7bff668c8d4291267f2ce8873da7f4439",
+      "policy": "sync"
+    },
+    {
+      "path": "config/packanalytics-common.toml",
+      "size": 262,
+      "sha256": "8265b5c3f66f01a59112c6314058bfd424d289814465567c2dfd0e84b2eee315",
+      "policy": "sync"
+    },
+    {
+      "path": "config/packetfixer.properties",
+      "size": 443,
+      "sha256": "6654fe87761a9172779380eb12cc45271f027c09f1b4cd0ae4b7b2bc59b875bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/particle_core_config.toml",
+      "size": 201,
+      "sha256": "b241a76a0aa325bbbf79c634afa28a2faab3a154323ffc78e5a21fe0831cf0c4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/particle_core_disabled_optimizations.json",
+      "size": 728,
+      "sha256": "75fc5b71df6c207879fdf6c1ba2f2c63fb770295bea1055d3d505e775be33c88",
+      "policy": "sync"
+    },
+    {
+      "path": "config/patchouli-client.toml",
+      "size": 1089,
+      "sha256": "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi-neoforge-1_21.toml",
+      "size": 523,
+      "sha256": "1c060e845e29386597054765729f34b0933fa3d1ff75cdd686a4e925cfe973d8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapack_load_order.json",
+      "size": 23,
+      "sha256": "89a86742f6110ea11b461860ec4eda79e3adf059272f1e1a0f2e1e6690dfd736",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/BetterEndCities-Vanilla-1.21.zip",
+      "size": 1454098,
+      "sha256": "37577397d228e112eba127d1dace316b7da7e1348cb931b34958666305adfbee",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/comforts_ropenail_fix.zip",
+      "size": 1048,
+      "sha256": "e62bee06da90968cfe8d4c3e61d0f96aa21f3ee2d8e975d7028f80efaf49ded3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/Farmer's Delight Cutting Compat 1.0.zip",
+      "size": 16782,
+      "sha256": "e7444cde0a4df808545b1b89daab457516ff6d879ee969a98957c00c5f1923a3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/formationsoverworldconfig.zip",
+      "size": 1296,
+      "sha256": "56e19786aed6858fcb58ba370ffc3390901edbb9e11a92285e38956a1d6509fa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/LessStructures-SpacingTweaks-1.20.1-2.1.56.zip",
+      "size": 17787,
+      "sha256": "26e66358fc8de45c068e02fc5dd42b1ba555a0001ce763528f6cda13318a7be7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/Scarecrow_Obliterator.zip",
+      "size": 19622,
+      "sha256": "5ba8f63dc84da829249049813403b343c40557b643af9c4b7e95268b380de32a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/WDA-NoFlyingStructures-1.18.2-1.19.2.zip",
+      "size": 18424,
+      "sha256": "78bee139bb66deba62bb3671203556e8a03f306aac320030242e29ac4ead60bf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/WDA-VanillaLoot-1.18.2-1.19.2-0.0.1.zip",
+      "size": 107783,
+      "sha256": "3bbcaca8a773be45a2f3f7e04c344d418f797641311d8b9f312bce829858edcb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepack_load_order.json",
+      "size": 23,
+      "sha256": "89a86742f6110ea11b461860ec4eda79e3adf059272f1e1a0f2e1e6690dfd736",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/accessibility.png",
+      "size": 650,
+      "sha256": "2c9241e4f12c6c3aeef4298f828c80b8d1f93a2c5c89afdb86a2076562403c41",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/report_button.png",
+      "size": 826,
+      "sha256": "a0be9267e89e816aeb123105a5056c149b39d36aa3b503686a48061aa23ba1ee",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/slider.png",
+      "size": 924,
+      "sha256": "f07ea36293a7b61434fa9684a328791ab6fd9d46e82bf53f392c95f1c821e2da",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/title/background/panorama_0.png",
+      "size": 4026217,
+      "sha256": "5153cb153733a45f079b008a1bcf6890274708baee1e96d9d1d3bcc70aa4d9a6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/title/background/panorama_1.png",
+      "size": 4695098,
+      "sha256": "1920d3e1cf1c4db6303229451a78b488fd6c2ad60467cf809bfa3f8251cc0a6d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/title/background/panorama_2.png",
+      "size": 4467841,
+      "sha256": "310aa9876e331d37a57dc068ba9b0a80716c0914b7161d89c54f1d79641b2386",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/title/background/panorama_3.png",
+      "size": 3956899,
+      "sha256": "5a3acdc7f1a70b94bf08b148fdae36ec2abdfd57865fe1fe450343b68050d2ac",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/title/background/panorama_4.png",
+      "size": 3435033,
+      "sha256": "1a2adeda5bb317295478cdb8ba8eac130e6ab1e36a316a9b9fa6ec5dbd693988",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/title/background/panorama_5.png",
+      "size": 4874964,
+      "sha256": "631d096f5dc300c1274f5cebf960ce739eda4d265ffeecbd2eebd56bd350a69a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/toasts.png",
+      "size": 2342,
+      "sha256": "21ec1e5ceef56954fd360bf9b925973fc291f097597e1351db7989a6f15a213e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/assets/minecraft/textures/gui/widgets.png",
+      "size": 4905,
+      "sha256": "efbe6bcb99d48080031243780e5f64721ce2a24f2896af3c8faa1b06b1933a8e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/License.txt",
+      "size": 312,
+      "sha256": "66e7975138704eeebb13046824ed9f188c393caf193ef0a980918769631f3382",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/pack.mcmeta",
+      "size": 84,
+      "sha256": "c0409c1ed7c3a161b4f45da45fcd80f2c12118092bf360b084aacc6326c85e7e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Better_MC/pack.png",
+      "size": 50998,
+      "sha256": "9d3afe48f0f5d50ad1e63b46c1aa0a29020ad3661e8608ca7bdd15e169044b75",
+      "policy": "sync"
+    },
+    {
+      "path": "config/pickupnotifier/pickupnotifier-client.toml",
+      "size": 3614,
+      "sha256": "079be54b7b6059b2864b3ed140dc1e20219589f6afba32dc4ff203c981ea6a4e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/pickupnotifier/pickupnotifier-server.toml",
+      "size": 505,
+      "sha256": "f307605d2e9622fcb9290a02a28c37febfe87676faebe600899c339c1f9453e4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/piglinproliferation-client.toml",
+      "size": 453,
+      "sha256": "b6b1fa804671f3949ab7e6cf680508549be1ff1ffe7586f9a672550be88caa75",
+      "policy": "sync"
+    },
+    {
+      "path": "config/piglinproliferation-common.toml",
+      "size": 3639,
+      "sha256": "ac38ae56bcd6ad8022fb194995367234e59e3d8b1d785696248f96460a67f01a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ping-wheel.json",
+      "size": 375,
+      "sha256": "4cc0811f00df4042916409168877fc61d73a05f85f5a0689979b4c95d8cbc07f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/ping-wheel.server.json",
+      "size": 116,
+      "sha256": "b98452cf1a6199cf4c332a8e1f182aacf802bdd5b891110bd3c4a8ae7e5101bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/proplacer-client.toml",
+      "size": 1478,
+      "sha256": "4ffd0671333dba428b3e0c2047e78c6f3ecdafce4610696b2b796f4e8440c72d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/raided-common.toml",
+      "size": 814,
+      "sha256": "cf820899e347bdbc87c147feeed634351c6c609798af76043ef2becafb8fdda1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/randomenchantfix-common-1.toml.bak",
+      "size": 179,
+      "sha256": "61280276e07d2fddc49975d45bc6399d96afa67c3f51ce4971486722f1ea6109",
+      "policy": "sync"
+    },
+    {
+      "path": "config/randomenchantfix-common-2.toml.bak",
+      "size": 179,
+      "sha256": "61280276e07d2fddc49975d45bc6399d96afa67c3f51ce4971486722f1ea6109",
+      "policy": "sync"
+    },
+    {
+      "path": "config/randomenchantfix-common-3.toml.bak",
+      "size": 179,
+      "sha256": "61280276e07d2fddc49975d45bc6399d96afa67c3f51ce4971486722f1ea6109",
+      "policy": "sync"
+    },
+    {
+      "path": "config/randomenchantfix-common-4.toml.bak",
+      "size": 179,
+      "sha256": "61280276e07d2fddc49975d45bc6399d96afa67c3f51ce4971486722f1ea6109",
+      "policy": "sync"
+    },
+    {
+      "path": "config/randomenchantfix-common-5.toml.bak",
+      "size": 179,
+      "sha256": "61280276e07d2fddc49975d45bc6399d96afa67c3f51ce4971486722f1ea6109",
+      "policy": "sync"
+    },
+    {
+      "path": "config/randomenchantfix-common.toml",
+      "size": 179,
+      "sha256": "61280276e07d2fddc49975d45bc6399d96afa67c3f51ce4971486722f1ea6109",
+      "policy": "sync"
+    },
+    {
+      "path": "config/recipeessentials.json",
+      "size": 1130,
+      "sha256": "f8cb1ba8412401a2d8cf5ae05af85e13af1bbda8b3c71dfe087e680075b78440",
+      "policy": "sync"
+    },
+    {
+      "path": "config/repurposed_structures-neoforge/modded_loot.toml",
+      "size": 552,
+      "sha256": "7108d5e1936fc5e528bd3eff3b7f2176ad1180e41dfeafb6a17da0954d09d8a4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/resourceful-config-web.json",
+      "size": 207,
+      "sha256": "886a82af561a771af64cb00d9807e8dfdf9ec6872d4813823d990137ad4597a1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/resourcepackoverrides.json",
+      "size": 3826,
+      "sha256": "4ef74efa3a7b9a3d9e3b61f90297e2d5c90cfd220c4cefcbeb95d5f355856b1a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/revampedwolf-common.toml",
+      "size": 69,
+      "sha256": "d886dac7454074079e8818eb086de919acc396c2f475f79f339b0525709585f4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/rightclickharvest.json5",
+      "size": 581,
+      "sha256": "22321e7d9653cedec7bccc331aa4bcdf318ae15d7a43474e86dcf5f69376bb32",
+      "policy": "sync"
+    },
+    {
+      "path": "config/roughlyenoughitems/config.json5",
+      "size": 5795,
+      "sha256": "7e5ed139b788190a91cc266382b3cc4ef5b6d0d578ca12c80fb03ae84738acd0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sawmill-common_synced.toml",
+      "size": 2401,
+      "sha256": "e2dd20f09c193013561502c11cbd164a22bf75e713286080f088d75709b3ad53",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sawmill-common.toml",
+      "size": 2409,
+      "sha256": "d8e1426255686edb79385c41eeda8a77ba29bad6f5cb81bf5873dfe22fa8d788",
+      "policy": "sync"
+    },
+    {
+      "path": "config/scalablelux.properties",
+      "size": 84,
+      "sha256": "9d567f9aee71aa858f7814ec65c523a285b2988057de048b118504fedab7c594",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sdrp-common.json",
+      "size": 144,
+      "sha256": "1678703113a153784451115efee005856a88885d02d6dad10a8f28188446f83e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sereneseasons/fertility.toml",
+      "size": 481,
+      "sha256": "f63f94b985285add146c73a8747d278cec3d386807855b25de0e1db9962c153f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sereneseasons/seasons.toml",
+      "size": 13899,
+      "sha256": "6e01c081facf3d7e84afb0a79bbba253b27d30945deb7943d424a276c49ae642",
+      "policy": "sync"
+    },
+    {
+      "path": "config/serverbrowser.conf",
+      "size": 654,
+      "sha256": "b8519dc8036eb3f16a3d00d674c4f80afd5fd8d1aab3bf5e7f81c08d5c28179f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/simple_snowy_fix_common.json",
+      "size": 42,
+      "sha256": "017a059c3994d538129686a331a107714ba52c8852597da72f168780cb1c2f69",
+      "policy": "sync"
+    },
+    {
+      "path": "config/skinlayers.json",
+      "size": 416,
+      "sha256": "45b0868483a96eac16a4dd6503eacc1e3b30c7540b006131b533c40ebb87720d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/smarterfarmers-common.toml",
+      "size": 671,
+      "sha256": "efab33e9527939c2f77334c7f5cbbdc6283022f9c2299b21a5d873112f938d95",
+      "policy": "sync"
+    },
+    {
+      "path": "config/smoothchunk.json",
+      "size": 602,
+      "sha256": "90c61de8161a2015a671ce0621050832200f47a7c50b7a15d86c2bd95c9b8957",
+      "policy": "sync"
+    },
+    {
+      "path": "config/snowrealmagic-client.yaml",
+      "size": 96,
+      "sha256": "34909564dc66fb400f716437577c349965144e46febfb432a388aed3b0fe81e9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/snowrealmagic-common.yaml",
+      "size": 804,
+      "sha256": "874390554f1f2bd8ee30effbbb5fe1f2191dc8260d7fc0c8d5f297eaa4726ab1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/snowundertrees-common.toml",
+      "size": 472,
+      "sha256": "a2ae12b7afaa50dc684bca952bc81afef46cc83fa43579627a092ed0173b2064",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sodium-fingerprint.json",
+      "size": 427,
+      "sha256": "0bff329af3f30c23060fb8acc9b43c9628c932e792769d51087ecec2a6bd6bc0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "size": 271,
+      "sha256": "5e979266f3c675f4c8c59ee8f60389ca778a71219d3d5a5d0006c9fd4e118bef",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sodium-options.json",
+      "size": 721,
+      "sha256": "37c9c9129a277203ff274e7b6ad07f127e5940239d6d8f40e9c351d314efb207",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sodiumdynamiclights-client.toml",
+      "size": 650,
+      "sha256": "dd5477a40c73cc0afef9ce712eeeda64c412aac364ae458578c8648da9c62004",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sodiumextras-client.toml",
+      "size": 5087,
+      "sha256": "ddd8950d7d4c21a8bb2761a196ffb397a2d3b65fe293aa0938b7a381b196cdee",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sound_physics_remastered/allowed_sounds.properties",
+      "size": 113790,
+      "sha256": "7e81c470281ebbdc7b8208fd495af7362b3fce766e43f76db3a5ae24883d3bae",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sound_physics_remastered/occlusion.properties",
+      "size": 4831,
+      "sha256": "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sound_physics_remastered/reflectivity.properties",
+      "size": 4713,
+      "sha256": "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "size": 5105,
+      "sha256": "068ccd6b0985f7ba643fb7ccd6e8149378b4679891a90aa2c787f8ba278330c6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/spark/activity.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "policy": "sync"
+    },
+    {
+      "path": "config/spark/config.json",
+      "size": 120,
+      "sha256": "b071042d4a9730310e33e26d1d9a28f2012c52aa512b7c5110b496dcd8fd17aa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/spark/tmp-client/about.txt",
+      "size": 585,
+      "sha256": "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/spark/tmp/about.txt",
+      "size": 585,
+      "sha256": "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/sparsestructures.json5",
+      "size": 1417,
+      "sha256": "603f585bb17d9ffc212ebdf63e3e5b2b53cd47c63fe1d3182418351624ad8ca4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/spyglass-improvements/settings.json",
+      "size": 105,
+      "sha256": "d1e7c4549cf77bfa3b14e1224f16014a631f9851e1fc752116367807534989aa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/stoneworks-common.toml",
+      "size": 137,
+      "sha256": "82a5ceca05f3719f726c346c41ee6931df0be2f1cbc40b44e200b62e4832d3b4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/structure_layout_optimizer-common.toml",
+      "size": 970,
+      "sha256": "1a9401c702f6197572290c4ffee7d0c8e1803eef12251f616bd2a76de349c87f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/structure_layout_optimizer.jsonc",
+      "size": 1058,
+      "sha256": "5a9058652bc0b88b8810e0b94eba0e1a90cbff2472845c53a7e67442682a1579",
+      "policy": "sync"
+    },
+    {
+      "path": "config/structureessentials.json",
+      "size": 3787,
+      "sha256": "54826c1ce55156e6a3d19a22949d733668806c7ed4a77218cc1d26bb6c5fa7bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/stylisheffects-client.toml",
+      "size": 10542,
+      "sha256": "a4a0f8b0237e0f092b0d7c662b1c12a191c567000583a98ca246c89ce0f0a195",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-client-1.toml.bak",
+      "size": 9543,
+      "sha256": "2e672450530fcb63c1c3d2152260eec6ce2b4b2320e006fc948ed5015296b00d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-client-2.toml.bak",
+      "size": 9436,
+      "sha256": "a7b6a61a65516a8f3d14b3b873709489f2a835719467fbbfbdd9306607c662f2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-client-3.toml.bak",
+      "size": 9396,
+      "sha256": "28d4f28cf431f3b6e2a01debfa0207aeebf9e1e7491bde65b2b701e5edad22e0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-client-4.toml.bak",
+      "size": 9543,
+      "sha256": "a52fe6f5c79412d82d855c21e97a1b01b2df06c4371ffef86420345832241f82",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-client.toml",
+      "size": 9436,
+      "sha256": "a7b6a61a65516a8f3d14b3b873709489f2a835719467fbbfbdd9306607c662f2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-common-1.toml.bak",
+      "size": 24861,
+      "sha256": "033cfce0653f2beb87e0edfded717f48d4306e5fc6a92ab5f78b06d84e3c0b3e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-common-2.toml.bak",
+      "size": 24877,
+      "sha256": "a0a3e8d739b8064a3f89b540f9f66ea4329332cec82e08e69cd03a2fa02ee830",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-common-3.toml.bak",
+      "size": 24646,
+      "sha256": "27245d31b1703cea4a81af6735c03ece000dac3b32b0c8ddbc35e2eb09a98902",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-common-4.toml.bak",
+      "size": 24981,
+      "sha256": "84c3b047a2cae3b6f0090464c69c7ff314ef675797785bde3616b6b9b5a1736a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/supplementaries-common.toml",
+      "size": 24877,
+      "sha256": "a0a3e8d739b8064a3f89b540f9f66ea4329332cec82e08e69cd03a2fa02ee830",
+      "policy": "sync"
+    },
+    {
+      "path": "config/takesapillage.json",
+      "size": 184,
+      "sha256": "372dd3bd92935e4bcfa4d61b5fd0ac9edd0f42f83ec2c4c3bed640c9a03ba6cb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/terrablender.toml",
+      "size": 988,
+      "sha256": "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927",
+      "policy": "sync"
+    },
+    {
+      "path": "config/toms_storage-common.toml",
+      "size": 844,
+      "sha256": "a7ff87dbfa4587eda3e1aa9f8e05102bdf0e6f7961fde07a360e86c6cd69da1f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/toms_storage-server.toml",
+      "size": 1812,
+      "sha256": "8927d44c31f267698d3b47912be28fa25c5834d7c2780fdf1d83cccce9f7c95c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/tradingpost-server.toml",
+      "size": 621,
+      "sha256": "786927374dcd74929a3b069fd7b8774e165ac3eec900c99c23e755d1cc9a3b43",
+      "policy": "sync"
+    },
+    {
+      "path": "config/twilightdelight-client.toml",
+      "size": 54,
+      "sha256": "cc631d040c7c49df641883ddbfd215865eb6f2ec54b8b5e25b51a376caabc331",
+      "policy": "sync"
+    },
+    {
+      "path": "config/twilightdelight-server.toml",
+      "size": 100,
+      "sha256": "5cfdb2c50288b0d9c78555d0250cd25f198bf8e82d114a830fccb866eda6fb07",
+      "policy": "sync"
+    },
+    {
+      "path": "config/twilightforest-client.toml",
+      "size": 1999,
+      "sha256": "ffc2211914005f7dd791908435e35e305f70eb91a07094740a63a639b2a8489a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/twilightforest-common.toml",
+      "size": 9323,
+      "sha256": "fb23d373fee6bf585a536538fd486552bc8b24906b4c197fcbe9cd65a4460112",
+      "policy": "sync"
+    },
+    {
+      "path": "config/variantsandventures.json",
+      "size": 1075,
+      "sha256": "488075f69dc9f2e1853336785992293b6061b1d36c4971273b84bab97336650d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/variantsandventures/mod_mobs.json",
+      "size": 774,
+      "sha256": "f3bd7a034fcf76338692e7eb272248cd22d607fade79b9117708637bbdcd2bf2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/variantsandventures/vanilla_mobs.json",
+      "size": 462,
+      "sha256": "cfa5d3b894b29f5b2cafa565c714a7d550a62bdffe0b69194d4c2c950ae218a7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/veinmining-client.toml",
+      "size": 1034,
+      "sha256": "e36def8098147c8b424aab7b7eb17819ca399be1b08609c1a923b3ef3c434ec1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/veinmining-server.toml",
+      "size": 1783,
+      "sha256": "bdba2271e801cf25ad82d111bf67698900e1390eda5f0ebc8945e09ee3fa6d48",
+      "policy": "sync"
+    },
+    {
+      "path": "config/villagernames.json5",
+      "size": 1340,
+      "sha256": "50c9c0369b7d76b36311e50a35186f12e76d0081301d40a2e41a72e3d4b80f8a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/villagernames/customnames.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "policy": "sync"
+    },
+    {
+      "path": "config/visuality/config.toml",
+      "size": 280,
+      "sha256": "8eb00d7011fe645839281c68c3c67fb28cdc97e4541bc6b45d94426ffd3bfd50",
+      "policy": "sync"
+    },
+    {
+      "path": "config/visuality/particle_emitters/block_ambient.json",
+      "size": 1362,
+      "sha256": "5c004add040d69baed93605c7c26957eb002b5e3cb6da1fefa32f59fe8489b80",
+      "policy": "sync"
+    },
+    {
+      "path": "config/visuality/particle_emitters/block_step.json",
+      "size": 233,
+      "sha256": "ddb1951d7f23f1fdb5e364625fa28807e1fe8e35db0e7d1a041e55e8d4734d55",
+      "policy": "sync"
+    },
+    {
+      "path": "config/visuality/particle_emitters/entity_armor.json",
+      "size": 774,
+      "sha256": "afc31dc610752ec84beb07ea606ef66ac70e588857737c7b37e1fa31f50fcabc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/visuality/particle_emitters/entity_hit.json",
+      "size": 720,
+      "sha256": "6aac9628ff5b0424112cf53e9cfcda19096eb966b0a1a95ed64c99b165823276",
+      "policy": "sync"
+    },
+    {
+      "path": "config/visualworkbench-client.toml",
+      "size": 459,
+      "sha256": "d4618e607b629668b7f10e8641667c2104799627546173a142f45317f773b7d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/visualworkbench-common.toml",
+      "size": 350,
+      "sha256": "118dee28250b68612c3e4b4913a11f39a55ddf56be30b4eee6306bcf4d27713c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-client-1.toml.bak",
+      "size": 2316,
+      "sha256": "752d0ac238cfe92f30055ec8e417c98c309b07cd30467c22b16c90dc86cf228e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-client-2.toml.bak",
+      "size": 3444,
+      "sha256": "74dccaedabe8d47bb8ffbbb78d5ce28de6526650dfc8bdc6cd361a6448122c3d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-client-3.toml.bak",
+      "size": 3317,
+      "sha256": "54ed0dfb34e6836aedaebb1a94a1fab6586e0441714fe19d4b2fdb669490dbb0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-client-4.toml.bak",
+      "size": 2316,
+      "sha256": "752d0ac238cfe92f30055ec8e417c98c309b07cd30467c22b16c90dc86cf228e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-client.toml",
+      "size": 3444,
+      "sha256": "74dccaedabe8d47bb8ffbbb78d5ce28de6526650dfc8bdc6cd361a6448122c3d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-common.toml",
+      "size": 169,
+      "sha256": "93d4055b22552b80ae5f96d396b335910993ab7010b562a34291adade59df4f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-item-arm-adjustments.json",
+      "size": 3355,
+      "sha256": "c3f6428a4b3f952eb3fcd29dc370f270b97dc720bf0806d1e660d11ff2327051",
+      "policy": "sync"
+    },
+    {
+      "path": "config/watut-server.toml",
+      "size": 2945,
+      "sha256": "77c32650cc543180e5d03cf079956b631da769ef0c845cc75f34d95718be91f3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/waystones-common-1.toml.bak",
+      "size": 6013,
+      "sha256": "5bba3bd6d2acc917353e6c1bae05e1cc7589fadf1b98da982f98378889fb4eae",
+      "policy": "sync"
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "size": 5685,
+      "sha256": "7b09821ef1b5c95f32e7fc3824b9264cbc56400bc66063702429c0cd08824440",
+      "policy": "sync"
+    },
+    {
+      "path": "config/wetland_whimsy-common-1.toml.bak",
+      "size": 394,
+      "sha256": "8e21df77fedc477c2e292c3cf02d8c45e5c4744556dd06fb75d259996c4ecaa5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/wetland_whimsy-common.toml",
+      "size": 463,
+      "sha256": "f48e61f1be506340e747a2975b8defb3cc8ccd08846d5283e0669c5378c69ace",
+      "policy": "sync"
+    },
+    {
+      "path": "config/wetland_whimsy.json",
+      "size": 153,
+      "sha256": "f67759e4d3daee5a63656516f0db960bf84026c9c815c4e9f445f793f81350f5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xaerominimap_entities.json",
+      "size": 4715,
+      "sha256": "6b3d719b34806af7cdb84f207dc39de328de4d3f830b0552defc9e52d5b47391",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xaerominimap-common.txt",
+      "size": 145,
+      "sha256": "771a844d13ab6c2ff99f14b8fd912d02c55a1a4104361692b740c3e596084f6f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xaerominimap.txt",
+      "size": 3659,
+      "sha256": "68596adfd308cd1858e4668709cff24b43a8892e349e0a4a13bbee582e1b7962",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xaeropatreon.txt",
+      "size": 16,
+      "sha256": "36a890045fce4aa69f1c550d5a49a62b336cbb7911a7afa6956fcce5d4d9dcb8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xaeroplus.txt",
+      "size": 3432,
+      "sha256": "8ebe6fae00645f7c2f7f248a9fc164efb70452cb23f0e59ac9be55c4d5e4cc5a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xaeroworldmap-common.txt",
+      "size": 120,
+      "sha256": "f02ca95d7246bd4b9c7de895c46108fff42fd5fcf9d56816b7bdba821597b58f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xaeroworldmap.txt",
+      "size": 1221,
+      "sha256": "26dc3520bbc121b17ccc5cd2f39d31a47e2b4c1dfb9567e0728ef593991f4187",
+      "policy": "sync"
+    },
+    {
+      "path": "config/xptome.toml",
+      "size": 1963,
+      "sha256": "308c7ce7c6c19e00ba27919602663af528964d03ddcc7abf6efcbe45d4b17337",
+      "policy": "sync"
+    },
+    {
+      "path": "config/yacl.json5",
+      "size": 37,
+      "sha256": "1fa97dc3412ea64defd44952854637ba438bdd4a5a7c00728c9dd917e011d9f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/yigd.json",
+      "size": 5077,
+      "sha256": "222549b2e4bbb28dca0b0d6e15e7637765622823bf776efa1fcb81cd8d4fe6c8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/yungsmenutweaks-neoforge-1_21.toml",
+      "size": 833,
+      "sha256": "f03258dd68fab838e12affe9c56d7a558a808f0803458b657b77acdc84fd4915",
+      "policy": "sync"
+    },
+    {
+      "path": "configureddefaults/MODPACK_LICENSE.txt",
+      "size": 275,
+      "sha256": "189113e11d3ec24aa1a2369a361ca603ef9baafd15b86a7c04e27573b4b5ccc2",
+      "policy": "sync"
+    },
+    {
+      "path": "configureddefaults/options.txt",
+      "size": 13509,
+      "sha256": "dc6482755fd14a12996bdf3f1ca826c1cdf1233f2367adff2fa6f87f6bf6d563",
+      "policy": "sync"
+    },
+    {
+      "path": "configureddefaults/README.md",
+      "size": 957,
+      "sha256": "7d856d3f9655abc661ac67b450a0c956bbf80323786b407301fbdca02d2c5b8b",
+      "policy": "sync"
+    },
+    {
+      "path": "defaultconfigs/biolith/general.json",
+      "size": 128,
+      "sha256": "f32b4edac918ac942931bafd83dc2afd802662459899fe022984393337cf9617",
+      "policy": "sync"
+    },
+    {
+      "path": "defaultconfigs/ftbxmodcompat/ftbxmodcompat.snbt",
+      "size": 154,
+      "sha256": "9e5046ac0b9f6d27945b689657835bff24310aec7b11f7461c972b514d0e0658",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/.connector/continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar",
+      "size": 1020048,
+      "sha256": "281b58410378685a3cd8f231792297c0b0b0cd3dcde16f10f04666ef1e7e06db",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/.connector/continuity-3.0.0+1.21.neoforge_mapped_moj_1.21.1.jar.input",
+      "size": 91,
+      "sha256": "09ad594a799dfc5f3c58c6ef0d14c71e789c60a6f272ea43d57c57fafc1f2f77",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/.connector/patch_audit.txt",
+      "size": 169,
+      "sha256": "894031c9414569a71d4b44ca525c654d5d07f848afad79c2a3a57cbb025421e4",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/accessories_cclayer-9.3.1-beta.28+1.21.1-neoforge.jar",
+      "size": 468241,
+      "sha256": "055e4ca4474ed4730b5f0d1d30f0fa052655bc70e7a3e9a9af08c24a5bc7107a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/izkDUlrJ/versions/YNkFAIw4/accessories_cclayer-9.3.1-beta.28%2B1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/accessories-neoforge-1.1.0-beta.43+1.21.1.jar",
+      "size": 1060542,
+      "sha256": "26ba51a1ab76486ff5eeda81cc9b1545e51b706944d310b5fff4ed2fc243d48a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/e5CfExph/accessories-neoforge-1.1.0-beta.43%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/accessorify-1.4.4+1.21.1.jar",
+      "size": 215053,
+      "sha256": "9368c5cfe61f242d38ed5a2280748013626d8718726f79b34a2e6df8e8b2e3ff",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/CVRzrXGP/versions/1rjvWsWp/accessorify-1.4.4%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/adorabuild-structures-2.10.1-neoforge-1.21.3.jar",
+      "size": 612807,
+      "sha256": "894060a7f7f5d0f827d517bcfea55e41833f421c5b3d6b70df286a9d35ad8586",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/rYlnn25U/versions/9B5xYkkN/adorabuild-structures-2.10.1-neoforge-1.21.3.jar"
+    },
+    {
+      "path": "mods/advancednetherite-neoforge-2.2.1-1.21.1.jar",
+      "size": 518169,
+      "sha256": "90bac60fd13d37134e8999f36f4eb6e7a4ab078d66ceb54acb39d9627ac47eb8",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/CFX9ftUJ/versions/bMwjxpyK/advancednetherite-neoforge-2.2.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/adventuredungeons-neoforge-1.21-1.3.1.jar",
+      "size": 1518470,
+      "sha256": "a5ae9687c37ab5a383d1b3a5a6f46a0b8bdeb3aca643745323c3b78c6ca6c347",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ADHjiwby/versions/BOyaLHWk/adventuredungeons-neoforge-1.21-1.3.1.jar"
+    },
+    {
+      "path": "mods/aeroblender-1.21.1-1.0.0-neoforge.jar",
+      "size": 25451,
+      "sha256": "169212309cee2e543c9217d6f379f5f203bdf7237f156561ddaa166300489a28",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/1eaq94ok/versions/wSvpPEr3/aeroblender-1.21.1-1.0.0-neoforge.jar"
+    },
+    {
+      "path": "mods/aether_enhanced_extinguishing-1.21.1-1.0.0-neoforge.jar",
+      "size": 119818,
+      "sha256": "c50ad7bfac735602e14c430793a80eafbc9c7001f7382bb23c2980379c04760f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FDrEl7QY/versions/6O6CJTuj/aether_enhanced_extinguishing-1.21.1-1.0.0-neoforge.jar"
+    },
+    {
+      "path": "mods/aether_protect_your_moa-1.21.1-1.0.0-neoforge.jar",
+      "size": 1142472,
+      "sha256": "5a3020b759651377c9cfd7ef82d66bc6a3ebd6adde524d6c77ee61800ab6f13d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/6KeEgbxe/versions/Xwkxbf1A/aether_protect_your_moa-1.21.1-1.0.0-neoforge.jar"
+    },
+    {
+      "path": "mods/aether-1.21.1-1.5.8-neoforge.jar",
+      "size": 39941556,
+      "sha256": "fc42ae70f980a26cc35cf4b7ec6596555824699bfd275ac8721c64fb7328fbbc",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/IOyjRzWX/aether-1.21.1-1.5.8-neoforge.jar"
+    },
+    {
+      "path": "mods/AetherVillages-1.21.1-1.0.8-neoforge.jar",
+      "size": 647447,
+      "sha256": "9f9837ec289bdcd016b0386374e7507503a5a7d78fb4941ac74cb44cad15cc34",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/3P2XnNW6/versions/9l6te4eG/AetherVillages-1.21.1-1.0.8-neoforge.jar"
+    },
+    {
+      "path": "mods/almanac-1.21.x-neoforge-1.0.2.jar",
+      "size": 16024,
+      "sha256": "095648186c980aa8dc5e9fdbe9bff460fb60129e112e5b5b915ba05722578a17",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Gi02250Z/versions/1FKrJXAN/almanac-1.21.x-neoforge-1.0.2.jar"
+    },
+    {
+      "path": "mods/alternate_current-mc1.21-1.9.0.jar",
+      "size": 50425,
+      "sha256": "d23731fcb31cf561544fd7a97b0076b3abb42a0ece0631f86de9a1425fe046f5",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/PCNyL6v4/alternate_current-mc1.21-1.9.0.jar"
+    },
+    {
+      "path": "mods/amendments-1.21-1.2.24-neoforge.jar",
+      "size": 844009,
+      "sha256": "1cd3a309e1c950378e4cc244cfb8c3e65d552f26aabf3e182c06e933b1d99b1b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/p46g1ejG/amendments-1.21-1.2.24-neoforge.jar"
+    },
+    {
+      "path": "mods/another_furniture-neoforge-4.0.0.jar",
+      "size": 2403551,
+      "sha256": "01f88c1e453dc1fcd8c99e7983bddd01809779392b355766255dec32dd44948c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ulloLmqG/versions/QB6CceI5/another_furniture-neoforge-4.0.0.jar"
+    },
+    {
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "size": 584731,
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
+    },
+    {
+      "path": "mods/athena-neoforge-1.21-4.0.1.jar",
+      "size": 93703,
+      "sha256": "c77464e04c0a09e22197a3288ffd0fd2b3280378142ff9e141a74c8910ac265e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/zzovqkDA/athena-neoforge-1.21-4.0.1.jar"
+    },
+    {
+      "path": "mods/AureljPaintings-1.0.4-1.21.x-neoforge.jar",
+      "size": 88474,
+      "sha256": "88ea6f2380bad94a07d6f25645c8a4235fbfde5412d3325fa6d0895976beefdb",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/uiADepy3/versions/pikSJqmH/AureljPaintings-1.0.4-1.21.x-neoforge.jar"
+    },
+    {
+      "path": "mods/AutochefsDelight-1.21.1-NeoForge-2.0.2.jar",
+      "size": 16319,
+      "sha256": "93655ab2c291046c68ccbeeb2e60e6b2ebe686e2bcc30f3383f463fe68f0d185",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/HY0PMpa3/versions/sWOmklbu/AutochefsDelight-1.21.1-NeoForge-2.0.2.jar"
+    },
+    {
+      "path": "mods/azurelib-neo-1.21.1-3.0.20.jar",
+      "size": 1350678,
+      "sha256": "512e2735eee4871dfef61e594b5b86ed448d36818e63996a2dfacceb2cd17046",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/HaS7cDII/azurelib-neo-1.21.1-3.0.20.jar"
+    },
+    {
+      "path": "mods/BadOptimizations-2.2.2-1.21.1.jar",
+      "size": 110673,
+      "sha256": "bdfa73014aea4a065610ef26c642eb70b85dcb2fc44af5b88e8542b955ead7e4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/pXtg3eQL/BadOptimizations-2.2.2-1.21.1.jar"
+    },
+    {
+      "path": "mods/balm-neoforge-1.21.1-21.0.46.jar",
+      "size": 584593,
+      "sha256": "59336c8a651df0de8efec9a552c1bda638fc2ebb7dece352303c870b0e2d217d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/YgPFqhlP/balm-neoforge-1.21.1-21.0.46.jar"
+    },
+    {
+      "path": "mods/BarteringStation-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 98226,
+      "sha256": "1103e8ddca2223c89e62d793efffa4a25d0495ad6ec5a2b2fee0deefbc7fd91f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/EOig9U0j/versions/GOAgiH0l/BarteringStation-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/bcc-21.1.3+mc1.21.1.jar",
+      "size": 20197,
+      "sha256": "6e3c18ede65ae97bdad72ac4fe7552d3c69680dfb40b389bf5fcb18119e7b0c7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/KJhXPbHQ/versions/JmD5TALt/bcc-21.1.3%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/bedrockoid-0.1.3.jar",
+      "size": 355023,
+      "sha256": "f66123f3a037c6c20dbc50abb3b9a23078fdacabb4a8a38a0a83e805ca02e53e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/c7VSNCbf/versions/qN13MOIx/bedrockoid-0.1.3.jar"
+    },
+    {
+      "path": "mods/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
+      "size": 98641,
+      "sha256": "60b548bef04a2f0e1da686ee9035c2e3d4ed0459a17d7a4836fc26af6de6b60e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Q2OqKxDG/versions/FjTYILOi/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar"
+    },
+    {
+      "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "size": 1045389,
+      "sha256": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/VhIOvcXP/bettercombat-neoforge-2.4.0%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/BetterGrassify-1.6.1+neoforge.1.21.1.jar",
+      "size": 154308,
+      "sha256": "67e481f8ea761c351dcde0ad3ddab40dcfe24d709d3f0749421293eaca307dca",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/m5T5xmUy/versions/W5I2ncy1/BetterGrassify-1.6.1%2Bneoforge.1.21.1.jar"
+    },
+    {
+      "path": "mods/BetterModsButton-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 66440,
+      "sha256": "e7360a9a94e85d9173b93cf672192ccecec71b4ee3145a79bb71cfe37f2cbfb5",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/KUZAAwdD/versions/Yqmy3U2b/BetterModsButton-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/BHMenu-NeoForge-1.21-2.4.3.jar",
+      "size": 164384,
+      "sha256": "b30f314cb282d600d92be01c7749328c23b9c64802e2a90e245d9772376dcb52",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/yWSAtnfH/versions/GNNRZLa4/BHMenu-NeoForge-1.21-2.4.3.jar"
+    },
+    {
+      "path": "mods/biomemusic-1.21-3.5.jar",
+      "size": 33053,
+      "sha256": "eea13a4ca4c541166ea4f6e1a9a2d8cac8c83c714773497350bd177101333132",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/blended-compat-1.1.1.jar",
+      "size": 155922,
+      "sha256": "5df9454b81e959dbc759d5be12a754726381043d9edc6a88095ec98be98ef5bf",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/QENxoXyf/versions/dulSIFJs/blended-compat-1.1.1.jar"
+    },
+    {
+      "path": "mods/boatiview-neoforge-0.0.6-1.21.1.jar",
+      "size": 52795,
+      "sha256": "c08f1c2188ab79b4f4085a72d98796d3c59fc3f836c6ce1f3755ea5b8928c77c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/BdKIyOLe/versions/6EYLZUOH/boatiview-neoforge-0.0.6-1.21.1.jar"
+    },
+    {
+      "path": "mods/bookshelf-neoforge-1.21.1-21.1.64.jar",
+      "size": 332250,
+      "sha256": "c017d00485e616425ba74543d5b001c4144b66a10a9d18fcdc7c897c76549adf",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/wF1n4dit/bookshelf-neoforge-1.21.1-21.1.64.jar"
+    },
+    {
+      "path": "mods/caelus-neoforge-7.0.1+1.21.1.jar",
+      "size": 50235,
+      "sha256": "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/KsfI4QsR/caelus-neoforge-7.0.1%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/carryon-neoforge-1.21.1-2.2.2.11.jar",
+      "size": 347647,
+      "sha256": "b18c734fb574c05c78dd33c4cd4c152e55efc8aecc0b6de876cc21be3c147f7f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/79dpvD0M/carryon-neoforge-1.21.1-2.2.2.11.jar"
+    },
+    {
+      "path": "mods/cerulean-neoforge-1.0.0-1.21.1.jar",
+      "size": 340526,
+      "sha256": "932e88b73ad3ed4c5092b095c6da1cf416ea9d667096c5ed4e0685d7a6db1b9e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/dv57xmf9/versions/i5PXO3P7/cerulean-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/chat_heads-0.13.18-neoforge-1.21.jar",
+      "size": 83364,
+      "sha256": "9fd203ae774e1634f27f273647b2dd4782c30b36f016f7027a61a61132cad079",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/RVtAqF2n/chat_heads-0.13.18-neoforge-1.21.jar"
+    },
+    {
+      "path": "mods/cherishedworlds-neoforge-10.1.1+1.21.1.jar",
+      "size": 61728,
+      "sha256": "73a352263e4d21dc4eaa9d52b31f949b896c507aec373e4218b0942fff8f73a3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/3azQ6p0W/versions/o5lwJaRU/cherishedworlds-neoforge-10.1.1%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
+      "size": 15020578,
+      "sha256": "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar"
+    },
+    {
+      "path": "mods/chunkactivitytracker-neoforge-1.0.1-1.21.1.jar",
+      "size": 385815,
+      "sha256": "4b0dc7252b626c80be0fb9e3e72ea3b461f33cdc66d6c08bad320a4ed4b864e3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/BNuR43mM/versions/ezAcslcX/chunkactivitytracker-neoforge-1.0.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/chunksending-1.21-2.8.jar",
+      "size": 11753,
+      "sha256": "711f0f41cf4742a543a643fbc233df9497e577887f5b494c020e146cbd76bf9b",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/clientcrafting-1.21-1.8.jar",
+      "size": 6484,
+      "sha256": "7ea7f72a277c78ebe952d64d70908fd94b74213d84beecc016d25f67eac6ad39",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/clientsort-neoforge-1.3.3+1.21.jar",
+      "size": 112806,
+      "sha256": "6d8fcf51a433bf205420086da37161bf957b3e95dc5360ef5f8ca6427ed0cce1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/K0AkAin6/versions/K0mwNlol/clientsort-neoforge-1.3.3%2B1.21.jar"
+    },
+    {
+      "path": "mods/ClimateRivers-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 54574,
+      "sha256": "599d5fe74777e93eba53d9d06fad30660c8b420f009c659cc34f22b726b9f15d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/DzZWws4q/versions/Qb4zipHD/ClimateRivers-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "size": 1163890,
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar"
+    },
+    {
+      "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "size": 18382,
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+    },
+    {
+      "path": "mods/collective-1.21.1-8.3.jar",
+      "size": 934732,
+      "sha256": "611e6a1cb42cfd69097041b46c2febccf027182c0d792559e5ba4cb353ae1318",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/ao7rZsss/collective-1.21.1-8.3.jar"
+    },
+    {
+      "path": "mods/comforts-neoforge-9.0.4+1.21.1.jar",
+      "size": 422519,
+      "sha256": "44bd6844dbba3a2e2d9b1e382e9ad7e00fc2956bb36e065d634c9ba0bfde0e9a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/f0FgfKAZ/comforts-neoforge-9.0.4%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/ConfiguredDefaults-v21.1.3-1.21.1-NeoForge.jar",
+      "size": 43521,
+      "sha256": "48b97dada951826b4abf9b2dcab79c0e701bb2980c5bca4977bac7ca0c264ea7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/SISoSFPP/versions/HJxTPhTM/ConfiguredDefaults-v21.1.3-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/connectivity-1.21.1-7.1.jar",
+      "size": 106046,
+      "sha256": "bbc8c2a535aced3f4b86b30efcbcb6724961807a8c62b6e02955335c82fab3bf",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/connector-2.0.0-beta.8+1.21.1-full.jar",
+      "size": 4496468,
+      "sha256": "11b1137a2f7a394b5f9eb35f539b3083c4d766b53b1c260892ca5c33703cbafd",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/KrmWHpgS/connector-2.0.0-beta.8%2B1.21.1-full.jar"
+    },
+    {
+      "path": "mods/ConnectorExtras-1.12.1+1.21.1.jar",
+      "size": 86284,
+      "sha256": "ee89c3425b9a4bff766aaff02ccf8110c06f5da6ef5d71974556885cf25d4880",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FYpiwiBR/versions/dgLCqZyo/ConnectorExtras-1.12.1%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/continuity-3.0.0+1.21.neoforge.jar",
+      "size": 1014626,
+      "sha256": "4cc0a4a09ae09c64bb567e42381652b700f9cade5067a75e83115662cc475f0a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/eXGUs5sy/continuity-3.0.0%2B1.21.neoforge.jar"
+    },
+    {
+      "path": "mods/Controlling-neoforge-1.21.1-19.0.5.jar",
+      "size": 77555,
+      "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/FaNppCJJ/Controlling-neoforge-1.21.1-19.0.5.jar"
+    },
+    {
+      "path": "mods/Corgilib-NeoForge-1.21.1-5.0.0.4.jar",
+      "size": 351590,
+      "sha256": "b7d37c1757f4eb8af0f180e44cf73c278caf922d4c93e34c407349b9b94be2bd",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ziOp6EO8/versions/hIBHksrz/Corgilib-NeoForge-1.21.1-5.0.0.4.jar"
+    },
+    {
+      "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "size": 63981,
+      "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar"
+    },
+    {
+      "path": "mods/CrashAssistant-neoforge-1.21.1-1.9.2.jar",
+      "size": 1724402,
+      "sha256": "fc52a603e543a9d84078baf48d623291bf2ef09563552549b16eedadfb8a64ad",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/5e0SOZrJ/CrashAssistant-neoforge-1.21.1-1.9.2.jar"
+    },
+    {
+      "path": "mods/cristellib-neoforge-1.2.8.jar",
+      "size": 431656,
+      "sha256": "8efa2e012e9388ef37e79d2c36bacc83f0998f8615bbc87373368823c9c2e2e2",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/cl223EMc/versions/oLp2OCg3/cristellib-neoforge-1.2.8.jar"
+    },
+    {
+      "path": "mods/cupboard-1.21-2.9.jar",
+      "size": 23509,
+      "sha256": "0d7093deae83d223674e3bf0fc37943658f3f028e655df6f9e25209c32f41668",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/CutThrough-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 51371,
+      "sha256": "9b01eb578d8ba1e6fd463e7cc5fad33c484e5cef1ffd9ed77ef9c02424c40801",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Dk6su9JN/versions/5P5tLHSh/CutThrough-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/DeleteWorldsToTrash-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 59785,
+      "sha256": "4f1cec74c509f6fb2146797fa6300a297d6796674499883157927c67a4e6e550",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/7diJQfvM/versions/vJUUjK3C/DeleteWorldsToTrash-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/despawntweaks-neoforge-1.0.0-1.21.1.jar",
+      "size": 458075,
+      "sha256": "c3c65c7c58657b2b73db2a25d5c9acccb0115a2d64af40426db5d43c32028981",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ahQrpeXp/versions/tKu2fTKc/despawntweaks-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 171557,
+      "sha256": "361d1025a8a81f8e77d21da5332bd8390c80c316bae256f8513de97c9f6c9970",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/IKARgflD/versions/bgR1e0O5/DiagonalFences-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
+      "size": 167853,
+      "sha256": "9ea9e986a09f72c5a40b0ec571c64b802e16f0b4d15b0be452c1d71ceddd1726",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FQgc8dib/versions/2k3GCxEt/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/distraction_free_recipes-neoforge-1.2.1-1.21.1.jar",
+      "size": 58044,
+      "sha256": "006bd026ce6a89df1a111868c6cae57ff02ae2ed8362abb99f8d371413571f40",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/gbJLUhZP/versions/H0rFJIiC/distraction_free_recipes-neoforge-1.2.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/DnT-ancient-city-overhaul-v2 [NeoForge].jar",
+      "size": 945778,
+      "sha256": "890882ec1239fff1cd5cc5f1da1fe4be98a31e748d418220bee5f2b9f3d8fd91",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/DNuNq5bb/versions/sI52k2jg/dungeons-and-taverns-ancient-city-overhaul-v2.jar"
+    },
+    {
+      "path": "mods/DnT-swamp-hut-overhaul-v2 [NeoForge].jar",
+      "size": 112184,
+      "sha256": "995978ec1916450568b3639ffbc8ae5e674329b5c9734786896b98114913631b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/nWSeFpQt/versions/XJq4ei5a/dungeons-and-taverns-swamp-hut-overhaul-v2.jar"
+    },
+    {
+      "path": "mods/DnT-woodland-mansion-replacement-v1.2 [NeoForge].jar",
+      "size": 4687725,
+      "sha256": "27496934f832f92a1c4f099bb2fe54808ed7ab3d84316cd955cfebbe0eb24b3e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/3GfxWFCy/versions/LEkxbqdY/dungeons-and-taverns-woodland-mansion-replacement-v1.2.jar"
+    },
+    {
+      "path": "mods/does_it_tick-neoforge-1.1.4-1.21.1.jar",
+      "size": 93269,
+      "sha256": "414b3fb33c695d463f0ea138753457fc4d38cdd2d3788b457545bbda3dbf882b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/vmg6jaPW/versions/LxZKFbNR/does_it_tick-neoforge-1.1.4-1.21.1.jar"
+    },
+    {
+      "path": "mods/doubledoors-1.21.1-7.0.jar",
+      "size": 74248,
+      "sha256": "a01aa9de724b0bb3733ecb541848e667157b762a0bcc68514bca4618c6181b93",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/JrvR9OHr/versions/JdFryWlZ/doubledoors-1.21.1-7.0.jar"
+    },
+    {
+      "path": "mods/Dragon Mounts Remastered-1.21.1-1.7.9.jar",
+      "size": 1212546,
+      "sha256": "b92aa4f9a27ec0ca826583275a3f8a65ac68f26b4a5856f69cedea9a06c6d65d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/DUx05jFK/versions/fh43PcLo/Dragon%20Mounts%20Remastered-1.21.1-1.7.9.jar"
+    },
+    {
+      "path": "mods/drippyloadingscreen_neoforge_3.0.12_MC_1.21.1.jar",
+      "size": 78125,
+      "sha256": "a0d941bda35becbfbeaef02590cc2dd64228fa497a302292156192c2ee1e5c1e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/EPNdj6T1/drippyloadingscreen_neoforge_3.0.12_MC_1.21.1.jar"
+    },
+    {
+      "path": "mods/dummmmmmy-1.21-2.0.8-neoforge.jar",
+      "size": 216887,
+      "sha256": "3302451b0d821c1ba88d39cacee8f7689ba0bdd2e97cc9c4151bb0c54344a0ab",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Adega8YN/versions/J1XcbT7Q/dummmmmmy-1.21-2.0.8-neoforge.jar"
+    },
+    {
+      "path": "mods/DungeonsArise-1.21.x-2.1.64-release.jar",
+      "size": 10619887,
+      "sha256": "6c83f63d1703a2085f6ebc0547016eab62fdabd6c4502ffd29f3f47080aea2b9",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/R4qYx6o0/DungeonsArise-1.21.x-2.1.64-release.jar"
+    },
+    {
+      "path": "mods/DyedFlames-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 97354,
+      "sha256": "8f10d0673fe73dce0340f8bd8eca5010e15a2853c08c7d28b033e1b7ea55e0da",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/66H5fc9R/versions/HcqOZDaC/DyedFlames-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/earlybedtime-neoforge-1.0.0-1.21.1.jar",
+      "size": 405017,
+      "sha256": "580e71832bb1fdb8dd743fe0ce57907a18a80d14b444d41db7e286aefe95ac1a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/TjcYKx6s/versions/zwhdgtNy/earlybedtime-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 152297,
+      "sha256": "dcd0e562710a639b4fdd60a7500dc9404c6fbd1007215a088248ce1c57ccc6dc",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/fSQSKhdF/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/easydisenchanting-neoforge-1.0.0-1.21.1.jar",
+      "size": 381454,
+      "sha256": "a5a05138f98c96615ac99cee6c69cedd2c78d82a02aa03dddb194796e9ac9d7c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/oytHeCkq/versions/DusvW4Bw/easydisenchanting-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/EasyMagic-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 125679,
+      "sha256": "3d1cc1f1850325ca6b37e78de443fd6318fc43bfbeafb1946ea352405cc9b2f6",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/hQ2X894I/EasyMagic-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/enchdesc-neoforge-1.21.1-21.1.7.jar",
+      "size": 78694,
+      "sha256": "05d351aae33f9bf1dc3ef9aa80b6fcf85c9fd3b125df79dca13e27a2ec205169",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/pNpo2TdS/enchdesc-neoforge-1.21.1-21.1.7.jar"
+    },
+    {
+      "path": "mods/endersdelight-neoforge-1.21.1-1.1.0.jar",
+      "size": 174766,
+      "sha256": "0a4167429acf3740e48a699f186bdcad808c0081a8157b466fffa10716d1b50c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/2uEhdGKt/versions/eCFhgqVV/endersdelight-neoforge-1.21.1-1.1.0.jar"
+    },
+    {
+      "path": "mods/entity_model_features_neoforge_1.21.1-2.4.1.jar",
+      "size": 445983,
+      "sha256": "412309ebb3a141c3242da6bc6e7ee2e7c2f13023238d6f400d9d2ef9bf0b693d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/Z0UKemxw/entity_model_features_neoforge_1.21.1-2.4.1.jar"
+    },
+    {
+      "path": "mods/entity_texture_features_neoforge_1.21.1-6.2.9.jar",
+      "size": 672734,
+      "sha256": "2877b19bc2eedfd961bb47a0e68e7d992183ea360100cdfe8ca352dd4d93c9ed",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/jmfAD9oz/entity_texture_features_neoforge_1.21.1-6.2.9.jar"
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.7.4-mc1.21.jar",
+      "size": 72110,
+      "sha256": "570cb9bd1030816e8192cf31b7feba64747768008d2f90796fd758801294c1c7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/jNAhVci4/entityculling-neoforge-1.7.4-mc1.21.jar"
+    },
+    {
+      "path": "mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+      "size": 746265,
+      "sha256": "6780825619cdf9b9c9cd650735d15ca8f504329f4e0bf05d6926af942ada2315",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/DIIgdJzf/versions/irMqtqYp/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar"
+    },
+    {
+      "path": "mods/EternalNether-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 7397383,
+      "sha256": "e8d476317092af79b79cc77005ca746481c30d71d123bcf5e21158a5036275fe",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/s6R4jmL8/versions/5T4HbjOc/EternalNether-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/EuphoriaPatcher-1.6.4-r5.5.1-neoforge.jar",
+      "size": 2001028,
+      "sha256": "84820ac86a82831fe95643b17411c0a24e83d682e8b2e70cebc76edb8bac5381",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/An9QcDQp/EuphoriaPatcher-1.6.4-r5.5.1-neoforge.jar"
+    },
+    {
+      "path": "mods/explorations-neoforge-1.21.1-1.6.2.jar",
+      "size": 219665,
+      "sha256": "420d0373711877a5e1a86b7f9b4f54848f3debb2f116c2509a5cc4eb496c979e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/pcGnjJ39/versions/LXWlvQLv/explorations-neoforge-1.21.1-1.6.2.jar"
+    },
+    {
+      "path": "mods/Explorify v1.6.2 f10-48.jar",
+      "size": 974818,
+      "sha256": "8280dd4b3fa9a25a34dd663c3e0dc6342ba792ae31ab97d75c3c20e44bcc2df5",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/HSfsxuTo/versions/yRSH0sWM/Explorify%20v1.6.2%20f10-48.jar"
+    },
+    {
+      "path": "mods/FallingTree-1.21.1-1.21.1.8.jar",
+      "size": 477670,
+      "sha256": "9a329fa81b3f55f0e118ff29822a4f291a8b9dff5b8c36db8fa272a60aa19d7c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/pLoQCXwM/FallingTree-1.21.1-1.21.1.8.jar"
+    },
+    {
+      "path": "mods/fancymenu_neoforge_3.5.0_MC_1.21.1.jar",
+      "size": 3092018,
+      "sha256": "43166b3f8b1a0712f4349b2cbeff5749655a627da8413ca19f4dfb8661e96576",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/dCWTZVQT/fancymenu_neoforge_3.5.0_MC_1.21.1.jar"
+    },
+    {
+      "path": "mods/farmers-cutting-oh-the-biomes-weve-gone-1.21.1-2.1-neoforge.jar",
+      "size": 100636,
+      "sha256": "f4eb4a48b26c633ef5d3198d6a981564e971e52dbf1a553f4d81817f025ed9a2",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ickBpNUE/versions/HxjFzjdy/farmers-cutting-oh-the-biomes-weve-gone-1.21.1-2.1-neoforge.jar"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.2.8.jar",
+      "size": 2949275,
+      "sha256": "801d2ed14e0364b575573dcbff88004e043a002b1717e6207717c2b1036879d1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/yCkges3O/FarmersDelight-1.21.1-1.2.8.jar"
+    },
+    {
+      "path": "mods/farsight-1.21-3.8.jar",
+      "size": 437939,
+      "sha256": "8bd938f401f8807f7426bcee0ff0c94d63f1c4c5936a892674188fd1a2076fae",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/fast-ip-ping-v1.0.5-mc1.21.1-neoforge.jar",
+      "size": 10328,
+      "sha256": "e51c85856c7b4ba91aeb0bc0617d4f20224238188b9263e984c83e74da5a9bba",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/kiXzQdpL/fast-ip-ping-v1.0.5-mc1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/fastasyncworldsave-1.21-2.4.jar",
+      "size": 10748,
+      "sha256": "015d37e06945daf4feaa3ffc14da0382f8bf85a031bd615abbd4d4d27931c624",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/FastItemFrames-v21.1.3-1.21.1-NeoForge.jar",
+      "size": 97247,
+      "sha256": "d4cc6a5986b1ed39b669d35eb2d7e15fef8a0fde56c22b32e94ca9b3df882001",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FsoeTIV0/versions/goNJHSx2/FastItemFrames-v21.1.3-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/fastpaintings-1.21-1.2.15-neoforge.jar",
+      "size": 153253,
+      "sha256": "d278e8f86628e709a1c6086016f69188728f269652bff131201ef13b5d495f93",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/z3TzcquW/versions/fln5Hr04/fastpaintings-1.21-1.2.15-neoforge.jar"
+    },
+    {
+      "path": "mods/Feature-Recycler-neoforge-2.0.0.jar",
+      "size": 144306,
+      "sha256": "edf55b1da56b8d72522912b51ee5fe59ec64bed4b67a48cafe8c9473907867cd",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/IAzu52kG/versions/TsMXDaL7/Feature-Recycler-neoforge-2.0.0.jar"
+    },
+    {
+      "path": "mods/ferritecore-7.0.2-neoforge.jar",
+      "size": 118911,
+      "sha256": "235e2081dfe050d7642b0d432a786668f079168505ba5d6bf0ec70c962a36539",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/CnpoQxCx/ferritecore-7.0.2-neoforge.jar"
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.3-1.21.1-NeoForge.jar",
+      "size": 104469,
+      "sha256": "686de8cd2e69002650394f8e10d154b4b2066dad369e41c7f11b3fa0154a7139",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/iigguueA/ForgeConfigAPIPort-v21.1.3-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar",
+      "size": 5572489,
+      "sha256": "d4e4b91698b8f2e6f9f5de052b2360a227a6329d543d7be1bc1a3efeac6750b1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/BOq0raqo/forgified-fabric-api-0.115.6%2B2.1.0%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/formations-1.0.3-neoforge-mc1.21.jar",
+      "size": 284730,
+      "sha256": "c8a69b2da10d82456e081b5026e6cb0faa80dab184ab75118eae9cd6abda4bd2",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/tPe4xnPd/versions/sfje5A2Q/formations-1.0.3-neoforge-mc1.21.jar"
+    },
+    {
+      "path": "mods/formationsnether-1.0.5-mc1.21+.jar",
+      "size": 942046,
+      "sha256": "5a2072de5d94ebf6230803c73af2f2de7374263efc068ce50e8fb6fc93336505",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/cGvQGRls/versions/6DBJbZXK/formationsnether-1.0.5-mc1.21%2B.jar"
+    },
+    {
+      "path": "mods/formationsoverworld-1.0.4-mc1.21+.jar",
+      "size": 817987,
+      "sha256": "8944bd8603884aba31c455fae70ce96607f3814cb719ff4f80361484b8b32e99",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/KX1XC0Oo/versions/wBfHURmx/formationsoverworld-1.0.4-mc1.21%2B.jar"
+    },
+    {
+      "path": "mods/friendsandfoes-neoforge-4.0.5+mc1.21.1.jar",
+      "size": 4762735,
+      "sha256": "475c4405eec2339e6f81c70841ecf433dd171757ffae92c38a8bb102f910b12b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/GrssH563/friendsandfoes-neoforge-4.0.5%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/fzzy_config-0.7.0+1.21+neoforge.jar",
+      "size": 2203119,
+      "sha256": "cfbb0b72adf60b1205a89aca92003dacdc0c88a41cf6e09253f400cbcf68432e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/ivCvlsDg/fzzy_config-0.7.0%2B1.21%2Bneoforge.jar"
+    },
+    {
+      "path": "mods/gardens-of-the-dead-neoforge-5.0.1.jar",
+      "size": 11885070,
+      "sha256": "a51255c177a81c41656ebf7f2dac0e8ea50643c172abc831de95dc7365088342",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/lg1TPRFm/versions/q8gqrPYp/gardens-of-the-dead-neoforge-5.0.1.jar"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.7.5.1.jar",
+      "size": 592730,
+      "sha256": "18ed56f73327525fa96bf90c5e98c044641d2287447215810a464a77468b5e0a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/QEqpUJ1G/geckolib-neoforge-1.21.1-4.7.5.1.jar"
+    },
+    {
+      "path": "mods/Geophilic v3.4.1 f15-71.mod.jar",
+      "size": 753719,
+      "sha256": "6bbc7a36513c32bef47ce9e2cdb372e31cd8eda2a87ad32674f19366343e1623",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/hl5OLM95/versions/P4R9W6RV/Geophilic%20v3.4.1%20f15-71.mod.jar"
+    },
+    {
+      "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.0.jar",
+      "size": 90918,
+      "sha256": "31589ffc136ac031319db88fa7ce2599ba789ae5d18bd5125e1857e20a834993",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/8wmCpbQ2/GlitchCore-neoforge-1.21.1-2.1.0.0.jar"
+    },
+    {
+      "path": "mods/golem_spawn_fix-1.0.2-neoforge-1.21.1.jar",
+      "size": 152847,
+      "sha256": "bbb4e5c89d85b1191a917098afc32e2b668aaa2eca72b81db902c9e11585935b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/dYvFPEKH/versions/kBKmnGE2/golem_spawn_fix-1.0.2-neoforge-1.21.1.jar"
+    },
+    {
+      "path": "mods/gpumemleakfix-1.21-1.8.jar",
+      "size": 6574,
+      "sha256": "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "size": 7132842,
+      "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/JfqnpP2Z/handcrafted-neoforge-1.21.1-4.0.3.jar"
+    },
+    {
+      "path": "mods/Hearths v1.0.3 f12-71.jar",
+      "size": 161412,
+      "sha256": "eb6768468e164a3f678928454ea34de6c8568ebf45b8fe9e2068be21c348350a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/XCIMrYn0/versions/3PlqEnzz/Hearths%20v1.0.3%20f12-71.jar"
+    },
+    {
+      "path": "mods/Highlighter-1.21-neoforge-1.1.11.jar",
+      "size": 30417,
+      "sha256": "cc9480a383a8f9bcf2c6c3bfc913aa7e3b1b9ad1062c5180c4d0d281000c9f8b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/AsQ0Y2G9/Highlighter-1.21-neoforge-1.1.11.jar"
+    },
+    {
+      "path": "mods/Iceberg-1.21.1-neoforge-1.3.2.jar",
+      "size": 213853,
+      "sha256": "0d620c975619b04110b94a73d5b42d252563ff59c1eae9d21ab2ee7e38460a3c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/IMssx9du/Iceberg-1.21.1-neoforge-1.3.2.jar"
+    },
+    {
+      "path": "mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+      "size": 2361701,
+      "sha256": "5adfdd0df0c5dbe81e4458da50442b58863f9db9f22abc182f81e487eef0e6db",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/jSV9w0J5/versions/9bEpNrvK/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.5+1.21.1.jar",
+      "size": 256473,
+      "sha256": "5ad6c69140f04d802b206ccc95c3ce5ffa69c18f4562669cb86161372964feec",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/paIuk6sO/ImmediatelyFast-NeoForge-1.6.5%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/immersivearmorhud-neoforge-1.0.1-1.21.1.jar",
+      "size": 400090,
+      "sha256": "f8bd0b562ae39336cb21df600f2ccf3d7be55fccd1740575175539c998cd19ac",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/EyJFr6Vw/versions/mRwKN5DQ/immersivearmorhud-neoforge-1.0.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/immersivelanterns-neoforge-1.0.6-1.21.1.jar",
+      "size": 207004,
+      "sha256": "e045f2447b8dec9229931269172a7e4291ed798e2b87c374ba744c3d232898b9",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/vskzdsyT/versions/CaxJ3tAY/immersivelanterns-neoforge-1.0.6-1.21.1.jar"
+    },
+    {
+      "path": "mods/immersivemessages-neoforge-1.0.18-1.21.1.jar",
+      "size": 1278637,
+      "sha256": "5623387decbc35a61cece8fd58f39c5b956d341f0c5f3688f7e0fdf25255248a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/6xvrmbjn/versions/VMWHOnc1/immersivemessages-neoforge-1.0.18-1.21.1.jar"
+    },
+    {
+      "path": "mods/immersivetips-neoforge-1.0.2-1.21.1.jar",
+      "size": 278714,
+      "sha256": "6388b9a74d54eca00b87d8cf6572735101225cefb73fd49d21709e048eed04a5",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FyiLzCSu/versions/ete9BBbP/immersivetips-neoforge-1.0.2-1.21.1.jar"
+    },
+    {
+      "path": "mods/improved_village_placement_1.0.0.jar",
+      "size": 30631,
+      "sha256": "9131343e1a2892cb35390fc899c0344f12ef9849a779f25b4a12b796dace909e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/KA0MllEw/versions/GdEeeKSO/improved_village_placement_1.0.0.jar"
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.8+mc1.21.1.jar",
+      "size": 2437216,
+      "sha256": "f4c48768fe0ec754c896702a5aa553dc717839e3fb49d62a78641ee7fcdfec37",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/oXIoDcGE/iris-neoforge-1.8.8%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/Jade-1.21.1-NeoForge-15.10.0.jar",
+      "size": 726119,
+      "sha256": "803003bd24d3ecc67ebfd5cea0a3f591804d9e118ebf6755347bd3f42d43d985",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/jBPaSUDN/Jade-1.21.1-NeoForge-15.10.0.jar"
+    },
+    {
+      "path": "mods/jamlib-neoforge-1.3.5+1.21.1.jar",
+      "size": 188341,
+      "sha256": "3f9653e6e771cd70a73c7e706f87ed80a797baa6a17c6e7698fd2d4d15e404b4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/8Ph8BKRh/jamlib-neoforge-1.3.5%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.21.2.313.jar",
+      "size": 1450209,
+      "sha256": "10438f30ed6701f5757316ffb0bb1b3af45c46f2ba95795af0254101ad8ae1e1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/zRGLFYRx/jei-1.21.1-neoforge-19.21.2.313.jar"
+    },
+    {
+      "path": "mods/justenoughbreeding-neoforge-1.21-1.21.1-1.6.0.jar",
+      "size": 136883,
+      "sha256": "c9805e79b653f1156c438ddff5d22c09e9592e0bbd8df99be8c8d9bc6f36d0d0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9Pk89J3g/versions/N3UdVCxT/justenoughbreeding-neoforge-1.21-1.21.1-1.6.0.jar"
+    },
+    {
+      "path": "mods/JustEnoughProfessions-neoforge-1.21.1-4.0.4.jar",
+      "size": 24449,
+      "sha256": "5c398d29797fea30f43b195c0e74e9fcab5b028291400f5ce54871d7c3c7dcda",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/kB56GtWA/versions/jkUvORyF/JustEnoughProfessions-neoforge-1.21.1-4.0.4.jar"
+    },
+    {
+      "path": "mods/justzoom_neoforge_2.1.0_MC_1.21.1.jar",
+      "size": 43798,
+      "sha256": "83f1701f7802d4355e57f73c2751b29e4b760a4e2a18427504bbd9ce7090a0c1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/iAiqcykM/versions/mnCUZfmm/justzoom_neoforge_2.1.0_MC_1.21.1.jar"
+    },
+    {
+      "path": "mods/Kiwi-1.21.1-NeoForge-15.5.2.jar",
+      "size": 1499429,
+      "sha256": "dc03cfe613729b88ccd029e9521bfd5339fd2565172b20910d8776210e62ac40",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ufdDoWPd/versions/ZvGKDVT9/Kiwi-1.21.1-NeoForge-15.5.2.jar"
+    },
+    {
+      "path": "mods/kleeslabs-neoforge-1.21.1-21.1.3.jar",
+      "size": 297694,
+      "sha256": "cec0caf6e684005d5f4fab8ac405708aa03c83f30d0bacac2616485f8ff833aa",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/7uh75ruZ/versions/EGYINnqo/kleeslabs-neoforge-1.21.1-21.1.3.jar"
+    },
+    {
+      "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "size": 618842,
+      "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar"
+    },
+    {
+      "path": "mods/kotlinforforge-5.8.0-all.jar",
+      "size": 6449666,
+      "sha256": "ad4a09ffc6d965b69bfe586457e587521a1468ff3ff54f730a0bf174a907b85d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/NOhXtkYk/kotlinforforge-5.8.0-all.jar"
+    },
+    {
+      "path": "mods/L_Ender's Cataclysm-2.66-1.21.1.jar",
+      "size": 72189421,
+      "sha256": "d63a2e2c1dfb00b04cd7357a1489afd6737782010483e91807e511a9d62f3733",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/46KJle7n/versions/5Jdv2V6q/L_Ender%27s%20Cataclysm-2.66-1.21.1.jar"
+    },
+    {
+      "path": "mods/LeaveMyBarsAlone-v21.1.2-1.21.1-NeoForge.jar",
+      "size": 51042,
+      "sha256": "77585e47cb30c13b8c6766c0d9ab43c77d16a2f63cea6fb44882dc310876131a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/gK9mebQg/versions/27kYf7JI/LeaveMyBarsAlone-v21.1.2-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/LeavesBeGone-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 56168,
+      "sha256": "5a0488eaf13106588c46697c85d6ca8bc313f6dde448e21b95a229bb0c19b845",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/TOHEOE2X/LeavesBeGone-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/lionfishapi-2.6.jar",
+      "size": 92312,
+      "sha256": "7e56b7f00e8351bba0a513dd9bcf59d82a0ccde82f1f0fe4ce378ccaad10025f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FoVacERa/versions/RdsxgL41/lionfishapi-2.6.jar"
+    },
+    {
+      "path": "mods/lithium-neoforge-0.15.0+mc1.21.1.jar",
+      "size": 747405,
+      "sha256": "8b671fa5486487c03d13543560a4909bc57c8933e200f62a7d79947aa48a8e41",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/xYxpXTIt/lithium-neoforge-0.15.0%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/lithostitched-neoforge-1.21.1-1.4.8.jar",
+      "size": 452131,
+      "sha256": "8b1d2cf5197ad37d20f90b415db50b90b82314fd9b906089cc9306fe43e6cb79",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/tqkhEU8J/lithostitched-neoforge-1.21.1-1.4.8.jar"
+    },
+    {
+      "path": "mods/lmft-1.0.4+1.21-neoforge.jar",
+      "size": 178494,
+      "sha256": "0dbf29b3b18cfdc1bb5a23deeb2ef2e2d17064b9ad0b51ae1581d36212320b8d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/67kVxsaO/versions/8bpAnmFd/lmft-1.0.4%2B1.21-neoforge.jar"
+    },
+    {
+      "path": "mods/logbegone-neoforge-1.21.1-1.0.3.jar",
+      "size": 73237,
+      "sha256": "0ee3005ffa553aed37a313ad43dd5947080c45bcbaa8ed8cd4e00342321ff6a9",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9ON3zv6e/versions/1OrkaiPD/logbegone-neoforge-1.21.1-1.0.3.jar"
+    },
+    {
+      "path": "mods/lootintegration_wda-1.6.jar",
+      "size": 7690,
+      "sha256": "6a0dd6b6216c7629950531129c5bbdd37ce170cb4a6c0e40422e790124ef1598",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/lootintegrations_formations-1.3.jar",
+      "size": 5950,
+      "sha256": "2619b9195a2448ef83107273be159e21ce6476511e09948c3d69e1b85f797fc7",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/lootintegrations_lootintegrations_bygonepillage-1.2.jar",
+      "size": 5036,
+      "sha256": "e95a32103813cf91c1c500d587059f973a217b7031788d75cee7e59c9418b100",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/lootintegrations_moog-1.5.jar",
+      "size": 5466,
+      "sha256": "c0ae3d3a9430ab1805dadb2cdcf0abbed92d8c2fcb92cb7c76d982a2fb98f78d",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/lootintegrations_yungs-1.4.jar",
+      "size": 5946,
+      "sha256": "f6995b8c9824287df7dc65cdde8fe50badea509d2d6811d61ed3901404112aa9",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/lootintegrations-1.21.1-4.6.jar",
+      "size": 36798,
+      "sha256": "03182b5c98d4c469285c2d8a3ca794fbaccce8be67223697f455bf7fb703a870",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/lukis-crazy-chambers-1.0.jar",
+      "size": 2177203,
+      "sha256": "eb7cadad0779192f8722594087a0dd8044f6c665dbde3db10bdec1468ccc8b3d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/JeZoobNU/versions/dD8WF2lt/lukis-crazy-chambers-1.0.jar"
+    },
+    {
+      "path": "mods/luna_minecraft-neoforge-5.3.1.jar",
+      "size": 623561,
+      "sha256": "a652ba5b8481c15c995d6be980285d314aefe26f5015a10eab85dad4b51996eb",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/T3yEYSUT/versions/PueyP1Ml/luna_minecraft-neoforge-5.3.1.jar"
+    },
+    {
+      "path": "mods/MagnumTorch-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 87930,
+      "sha256": "12d776816bc7b756a336df1b8a8523afbf4932b311d05704656ec57fc7fd442b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/jorDmSKv/versions/wuc5gqR2/MagnumTorch-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+      "size": 36096,
+      "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar"
+    },
+    {
+      "path": "mods/memorysettings-1.21-5.9.jar",
+      "size": 22328,
+      "sha256": "42d9b25092572b6859fd8f5a9e9bbddacf7a6bd8d78ef0675cd862ad95df1b92",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/mes-1.3.5-1.21.jar",
+      "size": 1161207,
+      "sha256": "7e30f4bda5cdf2d1f1d824434cb0587e79928f9c2e0a5c777364e7e52ddb430b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/JibtQYn5/mes-1.3.5-1.21.jar"
+    },
+    {
+      "path": "mods/miningspeedtooltips-neoforge-1.0.0-1.21.1.jar",
+      "size": 450128,
+      "sha256": "4b2688ce540cb09eabba0420ff956155b1c1f69159302aeb3b96f7a656d3e6ab",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/aMctJ87u/versions/P3hegEWT/miningspeedtooltips-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/misctweaks-1.1.2+1.21.1.jar",
+      "size": 144006,
+      "sha256": "5ff192b5af76a29e1f72705caf890f1d865ba74fc94531309520a5ef257e5bc5",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9sMkzzYU/versions/yggbB0Pz/misctweaks-1.1.2%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/mixintracereforged-neoforge-1.0.0-1.21.1.jar",
+      "size": 91404,
+      "sha256": "49aff73595a4bfea8bd4f586657330a223e1c820fe86d5c67d3871aad60ff403",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/MdyrQYHR/versions/q5i120SG/mixintracereforged-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/mns-1.0.8-1.21.jar",
+      "size": 911545,
+      "sha256": "7d70db2353ab6630bb8f74fb9874af5e14df26f02d58b69e4f9e5e4113101256",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/yvdm0ME6/mns-1.0.8-1.21.jar"
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.23.1+mc1.21.1.jar",
+      "size": 546880,
+      "sha256": "09168f4e898f580e089417d555b009faeec99b357b6a531acc8e9f93d5fbb970",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/gADERDwI/modernfix-neoforge-5.23.1%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/moonlight-1.21-2.18.18-neoforge.jar",
+      "size": 1146759,
+      "sha256": "a2cf8b75f43c7a6b44218124df6b096718e6ff692452fe08c30f0da85c441287",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/Gbc2YsER/moonlight-1.21-2.18.18-neoforge.jar"
+    },
+    {
+      "path": "mods/morevillagers-re-1.21.1-neoforge-5.1.2.jar",
+      "size": 192820,
+      "sha256": "daa4ed5ddd03331e8488d0bcfaaca711cf9f952c392c05eedf64a667bdb96fa3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/1fOqTPRO/versions/wasR21YM/morevillagers-re-1.21.1-neoforge-5.1.2.jar"
+    },
+    {
+      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "size": 73938,
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+    },
+    {
+      "path": "mods/mvs-4.3.0-1.21.jar",
+      "size": 2831537,
+      "sha256": "3ee8495fb640d67cecd79501013313964deea80f537b159a20c67d80e8eb70c4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/oIngqxxH/mvs-4.3.0-1.21.jar"
+    },
+    {
+      "path": "mods/MyNethersDelight-1.21.1-1.8.jar",
+      "size": 757789,
+      "sha256": "cd89ed7f6ed7db6c1789868a173719106495c5ccc7e15617632201847859bed2",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/O53VhQoZ/versions/XZlkMc8h/MyNethersDelight-1.21.1-1.8.jar"
+    },
+    {
+      "path": "mods/NaNny-1.21.1-1.0.1.jar",
+      "size": 4729,
+      "sha256": "e9667ea0a7f43bf79b166dfd741ba35365056befc6663d9f21000216c101fd90",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/6EpIGT2g/versions/Oh0CqJhg/NaNny-1.21.1-1.0.1.jar"
+    },
+    {
+      "path": "mods/NaturesCompass-1.21.1-3.0.3-neoforge.jar",
+      "size": 216873,
+      "sha256": "6dd24f37f5d69a6f9803c00b7722f9f103647131c29415511fa01c6feced0848",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/AqEmYPpi/NaturesCompass-1.21.1-3.0.3-neoforge.jar"
+    },
+    {
+      "path": "mods/Necronomicon-NeoForge-1.6.0+1.21.jar",
+      "size": 29865,
+      "sha256": "63c3057fd28bf9e4a94ffe84f53dd20d9e7172b3e4afdf1b989213935d4aaf14",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/P1Kv5EAO/versions/4iO8Tbfj/Necronomicon-NeoForge-1.6.0%2B1.21.jar"
+    },
+    {
+      "path": "mods/Neruina-2.3.1-beta.1-neoforge+1.21.jar",
+      "size": 4517624,
+      "sha256": "bce8798ca1a10d115830ce5926d78f4d1ae0a5ba71d80bc14626527b7c97a5ed",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/1s5x833P/versions/FG1tIsmk/Neruina-2.3.1-beta.1-neoforge%2B1.21.jar"
+    },
+    {
+      "path": "mods/NetherChested-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 165609,
+      "sha256": "ada5ac4087025ce957342c0b3cdbd1c4343a8d22980a8f9c62cb044f7a485ea2",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/bHJp2GRg/versions/93cFQQBq/NetherChested-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar",
+      "size": 211972,
+      "sha256": "242267afa324352130adb2263a5667e421c6f4c573ad0dfe0565971255ea5a1e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/nPZr02ET/versions/O09BGtgh/netherportalfix-neoforge-1.21.1-21.1.1.jar"
+    },
+    {
+      "path": "mods/no-report-button-neoforge-1.6.1.jar",
+      "size": 16897,
+      "sha256": "9f5422d93143ecd37b7e2efae9f81cec690cdf15201cc40d83e612d0ae0a5e2b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9WJeSpTH/versions/yiGXW1qi/no-report-button-neoforge-1.6.1.jar"
+    },
+    {
+      "path": "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+      "size": 306668,
+      "sha256": "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
+    },
+    {
+      "path": "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+      "size": 60296,
+      "sha256": "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/nJBE6tif/noisium-neoforge-2.3.0%2Bmc1.21-1.21.1.jar"
+    },
+    {
+      "path": "mods/notenoughanimations-neoforge-1.9.3-mc1.21.jar",
+      "size": 449605,
+      "sha256": "ba40cc216164a687b1d223a84b0d61a3f67bd6573f1e56b7c8f996e613c0f9b1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/7ariADSH/notenoughanimations-neoforge-1.9.3-mc1.21.jar"
+    },
+    {
+      "path": "mods/oceansdelight-neoforge-1.0.3-1.21.jar",
+      "size": 108785,
+      "sha256": "3c8369ee78abcf7c51096ba901081b40ddee715e47c312674c48b1bdb969055c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/uYwpUE9A/oceansdelight-neoforge-1.0.3-1.21.jar"
+    },
+    {
+      "path": "mods/Oh-The-Biomes-Weve-Gone-NeoForge-2.4.1.jar",
+      "size": 20825617,
+      "sha256": "c754c1f26a43e6d22e6eb4910f23f96898c5072602caad6164c1b71ef3076230",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/NTi7d3Xc/versions/c1euAs7e/Oh-The-Biomes-Weve-Gone-NeoForge-2.4.1.jar"
+    },
+    {
+      "path": "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.14.jar",
+      "size": 125163,
+      "sha256": "2935dcb106694d2dd8ef551636b8f3b85c791ae17d1cc1efaae79f554d14562d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/g8NOG5OR/versions/GaPyECtl/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.14.jar"
+    },
+    {
+      "path": "mods/opacpvp-neoforge-1.0.0-1.21.1.jar",
+      "size": 8790,
+      "sha256": "84bf1bf6a5378ca949f97a1f48858b7eef0b9953e307f4e8582be86a4faecb23",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/xcparckV/versions/Kxr39gAB/opacpvp-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/open-parties-and-claims-neoforge-1.21.1-0.24.2.jar",
+      "size": 1243824,
+      "sha256": "f51494ee740c40cb93261b1fb013e85f647d7ac7d286fd709e572d91f5542cc6",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/yCdwske8/open-parties-and-claims-neoforge-1.21.1-0.24.2.jar"
+    },
+    {
+      "path": "mods/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 78482,
+      "sha256": "5f856c47156915fd13ff42917401e488212bb5e2df25fde41f6ec1b032e383db",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/XD7XOrAF/versions/PYRrjTaY/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/owo-lib-neoforge-0.12.15.1-beta.3+1.21.jar",
+      "size": 4800048,
+      "sha256": "64c8a6837c14a064acbc81020017ac41fda93503792168980f18422ebc6f61d8",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/HD3e3YKK/owo-lib-neoforge-0.12.15.1-beta.3%2B1.21.jar"
+    },
+    {
+      "path": "mods/packetfixer-neoforge-2.1.0-1.21-to-1.21.3.jar",
+      "size": 25748,
+      "sha256": "f5aa3f279a1c90f45a82ef522d1eb18f5f6b5fb930ca7d2ccfc243af9cbdeccd",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/893pfrXJ/packetfixer-neoforge-2.1.0-1.21-to-1.21.3.jar"
+    },
+    {
+      "path": "mods/particle_core-0.2.6+1.21+neoforge.jar",
+      "size": 95443,
+      "sha256": "15a8b462016414e0ed1650e7a6ed21997e32b07e1aa824f07a4a9073fd2b9302",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/o1Zk6Pde/particle_core-0.2.6%2B1.21%2Bneoforge.jar"
+    },
+    {
+      "path": "mods/Patchouli-1.21-88-NEOFORGE.jar",
+      "size": 646317,
+      "sha256": "f1ff6a72a12588102a49ed6cb11b22674925ce317cfaac879291a9ccf6bc9cdb",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/JYH0mWV2/Patchouli-1.21-88-NEOFORGE.jar"
+    },
+    {
+      "path": "mods/Paxi-1.21.1-NeoForge-5.1.3.jar",
+      "size": 102980,
+      "sha256": "4b60f8eb3b8b8880eff7c3ac825cde84394848eac3915ed61ade607cdd331ce7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/CU0PAyzb/versions/CLZfFbCx/Paxi-1.21.1-NeoForge-5.1.3.jar"
+    },
+    {
+      "path": "mods/PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 97094,
+      "sha256": "b49535698de9c7b5a879c8ec99175771d87d5261d5cc4c6152ba1fa51fc5676a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ZX66K16c/versions/5NZounJc/PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/piglinproliferation-1.21.1-2.0.11.jar",
+      "size": 2499464,
+      "sha256": "da3ec565ea7659b35fa12a603a157731b05d57f4df60b343820a7e424cddd36e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/iRE67WIn/versions/INufuf0B/piglinproliferation-1.21.1-2.0.11.jar"
+    },
+    {
+      "path": "mods/Ping-Wheel-1.10.2-neoforge-1.21.1.jar",
+      "size": 109055,
+      "sha256": "8643223a638a624b2d704f351171874a579bd0f82bb49dc82831febbf21a239f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/XMorsbA9/Ping-Wheel-1.10.2-neoforge-1.21.1.jar"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "size": 203149,
+      "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/polymorph-neoforge-1.0.10+1.21.1.jar",
+      "size": 174468,
+      "sha256": "a21753325e01e0526544127c8643744696fa930f2328c45032f32fc71893bed7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ac1c8Jlj/polymorph-neoforge-1.0.10%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/prickle-neoforge-1.21.1-21.1.8.jar",
+      "size": 83725,
+      "sha256": "31e1ab0fa1c47d9f5af0778fb53c288ece0f9be7a3da26f64485be4315848cf1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/u5HZtlyZ/prickle-neoforge-1.21.1-21.1.8.jar"
+    },
+    {
+      "path": "mods/ProPlacer-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 58660,
+      "sha256": "c4527352c81c7b13c6fac8097b4b88d47e5b3e2b8801023e366791ab09892e70",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/LhK0LkWd/versions/4CtETbgv/ProPlacer-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/PuzzlesLib-v21.1.36-1.21.1-NeoForge.jar",
+      "size": 1076281,
+      "sha256": "7be6db8633d27a928ab986fab52d4bb882e6b50d3087392fb6e1403d2d62edca",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/AcwAgaYA/PuzzlesLib-v21.1.36-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/Raided-1.21.1-0.1.4.2.jar",
+      "size": 131995,
+      "sha256": "6a0d2b287c03dcfbbe2baf671b2cabbaefbc59c95aeca28203548608175eb335",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9vaHfaHw/versions/iEY0ijR8/Raided-1.21.1-0.1.4.2.jar"
+    },
+    {
+      "path": "mods/randomenchantfix-neoforge-1.0.0-1.21.1.jar",
+      "size": 323935,
+      "sha256": "605699a9b3dbae8b88f8e96a513875ca16367d76d448407028cb350357736e2f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/70vOH2S4/versions/ZUWZluAk/randomenchantfix-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/recipeessentials-1.21-4.0.jar",
+      "size": 43950,
+      "sha256": "d07d9267afc4386c4985d68c53d957cad3e76a177457135241e57fd136a802a2",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/redirected-neoforge-1.0.0-1.21.1.jar",
+      "size": 217587,
+      "sha256": "bdaf4c3399b7436d3be7d79729d87ed707a964420dc58720e13fb2f4960c8b9e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/B9DLRbbX/redirected-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/reeses-sodium-options-neoforge-1.8.3+mc1.21.4.jar",
+      "size": 78451,
+      "sha256": "e00e960f9cae9ea411429fadaa48e2d778f8064667cf6aaee7ce88332813b0bf",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/xAiCe6w8/reeses-sodium-options-neoforge-1.8.3%2Bmc1.21.4.jar"
+    },
+    {
+      "path": "mods/repurposed_structures_farmers_delight_compat_v7.jar",
+      "size": 57233,
+      "sha256": "32868db0c8dbd116ec550347e3d402c7925c5c0c021cde785f56d6f0e6bd95e3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/P5wB88AS/versions/PKPVpBYy/repurposed_structures_farmers_delight_compat_v7.jar"
+    },
+    {
+      "path": "mods/repurposed_structures_friends_and_foes_compat_v8.jar",
+      "size": 75050,
+      "sha256": "604c9bb50d6e25d2a546bbf846b20fdc09e2bb3fbb71da6ef5ae5442d6680f37",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/UYd23ZmY/versions/EbNpV2X1/repurposed_structures_friends_and_foes_compat_v8.jar"
+    },
+    {
+      "path": "mods/repurposed_structures-7.5.15+1.21.1-neoforge.jar",
+      "size": 8239433,
+      "sha256": "412d1f108ecd69d72147fc6eb8f46699df29bb53da5146ce26bfcfa9b81fb8c7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/QDNS5oAT/versions/AaZFgB9v/repurposed_structures-7.5.15%2B1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "size": 341009,
+      "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+    },
+    {
+      "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "size": 484332,
+      "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar"
+    },
+    {
+      "path": "mods/ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 83035,
+      "sha256": "5aab7282d287a7de64d6be4e20f4c3b9c577add436ac89fd643b6ce9b4445738",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/YsFycamt/versions/xf3H2eJV/ResourcePackOverrides-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/revampedwolf-1.21.1-13.0.0.jar",
+      "size": 58092,
+      "sha256": "4522b288b140ac6b91f24f4cc7e9acc41f38332668a44e8ee99aa1ded940ef09",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AV4N1OZQ/versions/CgQqPROG/revampedwolf-1.21.1-13.0.0.jar"
+    },
+    {
+      "path": "mods/rightclickharvest-neoforge-4.5.3+1.21.1.jar",
+      "size": 287371,
+      "sha256": "5da01780cb3cb1bca05ede20784ea0567243181a49f55d0f0c74d17779716b4f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Cnejf5xM/versions/uSaO8tUd/rightclickharvest-neoforge-4.5.3%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/sawmill-1.21-1.5.18-neoforge.jar",
+      "size": 509898,
+      "sha256": "fd0c429a5886b775b770b73b769b495e312bcae2fc8b1a7a09792b84c9eb1b49",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/WRaRZdTd/versions/HzFhA6AW/sawmill-1.21-1.5.18-neoforge.jar"
+    },
+    {
+      "path": "mods/ScalableLux-0.1.0+beta.2+neoforge.1a07a27-all.jar",
+      "size": 175878,
+      "sha256": "67bdffbff76411407a6244d66f7b0a0d1e16687ddea3d678b4e0ec2cbac19d7e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/KWMX8X1a/ScalableLux-0.1.0%2Bbeta.2%2Bneoforge.1a07a27-all.jar"
+    },
+    {
+      "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "size": 77326,
+      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar"
+    },
+    {
+      "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar",
+      "size": 159206,
+      "sha256": "db5182afe9197044916d364b69cd70139457f92859b0bf4f4bb76c3f42360a65",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/e0bNACJD/versions/SPj5bJoM/SereneSeasons-neoforge-1.21.1-10.1.0.3.jar"
+    },
+    {
+      "path": "mods/serverbrowser-neoforge-1.4.0-1.21.1.jar",
+      "size": 60400,
+      "sha256": "5704bff8a726fd41d6d5d61831e1a9fd2bf729a9f2654900a8c92afddda7e328",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/REH0O240/versions/hIBfFFCi/serverbrowser-neoforge-1.4.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/simple_snowy_fix-neoforge-2.1.3.jar",
+      "size": 118169,
+      "sha256": "3600a145d168431ac5e0935512fc04a0a8866178185e043d1253e14d7d3a3571",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/3WP3HZRG/versions/2amaemJ5/simple_snowy_fix-neoforge-2.1.3.jar"
+    },
+    {
+      "path": "mods/SimpleDiscordRichPresence-neoforge-87.0.1-build.49+mc1.21.jar",
+      "size": 1205657,
+      "sha256": "b9fbc6a962000022ebf2c8fb6fe7a966c771431b7e2ec9432c11d692e852a2be",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/SCAopByd/versions/LYkR3nRP/SimpleDiscordRichPresence-neoforge-87.0.1-build.49%2Bmc1.21.jar"
+    },
+    {
+      "path": "mods/simplycataclysm-1.0.2+1.21.1+neoforge.jar",
+      "size": 272904,
+      "sha256": "eabcec8178fd05f24d1213d6649888fda6ba9df7b3b6cfebb5a719913b2a14a0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/iAWmQpER/versions/JcufHZkm/simplycataclysm-1.0.2%2B1.21.1%2Bneoforge.jar"
+    },
+    {
+      "path": "mods/simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "size": 16282660,
+      "sha256": "5e75bd66ea489079d60c9c1ed98762550fbc0bee88cd7af399f17bbeb56608c3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/nS0Yahr5/simplyswords-neoforge-1.70.2-1.21.1.jar"
+    },
+    {
+      "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
+      "size": 5512986,
+      "sha256": "fdac367da1c5243ac5225f00f831b786817452ee9fa6a7f4acd99ec819b0f2b7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/6avVoBVB/versions/Zb6dytvm/SimplyTooltips-neoforge-0.1.5.jar"
+    },
+    {
+      "path": "mods/SkeletonAIFix-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 43970,
+      "sha256": "fcf9287cd5d2790509ac6e7c354855601394fe93200f78acaee2750408fd6852",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/jn24bUJo/versions/hiIfEeM5/SkeletonAIFix-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/skinlayers3d-neoforge-1.7.5-mc1.21.jar",
+      "size": 482516,
+      "sha256": "9ae85bebeab87bb9363161829f5a22dfe9455227e49f7795f7bf80b952741f47",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/IRvSpWaX/skinlayers3d-neoforge-1.7.5-mc1.21.jar"
+    },
+    {
+      "path": "mods/smarterfarmers-1.21-2.2.2-neoforge.jar",
+      "size": 65704,
+      "sha256": "e119f3735e7d92fdc3ebd767df17782d253a832a15c4078b6ed9f8b447d68a58",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Bh6ZOMvp/versions/ap0Krk7X/smarterfarmers-1.21-2.2.2-neoforge.jar"
+    },
+    {
+      "path": "mods/smoothchunk-1.21-4.1.jar",
+      "size": 12852,
+      "sha256": "a79f06eaffe7e5b834620da3c2cdad782aeaf4f1f207d03f8b0228a20bab65e3",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/SnowRealMagic-1.21.1-NeoForge-12.1.0.jar",
+      "size": 3894289,
+      "sha256": "19b50900b0da511227f9495dd02080f9c5fe4999c5617b5fda19828d2623021c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/iJNje1E8/versions/f2CTNLeH/SnowRealMagic-1.21.1-NeoForge-12.1.0.jar"
+    },
+    {
+      "path": "mods/snowundertrees-1.21.1-1.4.10.jar",
+      "size": 28235,
+      "sha256": "70c65c0947a1be16747a67be4bdd72c683c16b4e5b9aba2bec5c5f088d08834b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Q3vyMuj2/versions/3Amtl9W2/snowundertrees-1.21.1-1.4.10.jar"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "size": 1162994,
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
+      "size": 299353,
+      "sha256": "d78002d50865db928fbf2c17c716ffcbbd6d33bff88aa1f0f3a04152a2665e25",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/XI0WLXdn/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar"
+    },
+    {
+      "path": "mods/sodiumextras-neoforge-1.0.8-1.21.1.jar",
+      "size": 276988,
+      "sha256": "2f9d6ab7f3d968b985f30c083b136466b84d54f4cc9d5f05394c39615aae2f8f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/vqqx0QiE/versions/qDEGbszS/sodiumextras-neoforge-1.0.8-1.21.1.jar"
+    },
+    {
+      "path": "mods/sodiumleafculling-neoforge-1.0.1-1.21.1.jar",
+      "size": 224869,
+      "sha256": "39c48261ae34a26fcfbf0b64303a5afcc205cb40bb70b88941fced268f600e12",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/M25bkObt/versions/aatWXjek/sodiumleafculling-neoforge-1.0.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar",
+      "size": 309122,
+      "sha256": "a6b9114615e2fff97e1a99fbf9fae17b87baacb26b69dde2f423867b5932bc02",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/lrsX3TMS/sodiumoptionsapi-neoforge-1.0.10-1.21.1.jar"
+    },
+    {
+      "path": "mods/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar",
+      "size": 180915,
+      "sha256": "fb8a70f4eecf40896c58853473593f43bdeecfeb4b3bc5215647561cd1d39ac3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Yg1VT27P/versions/9J41S04O/sodiumoptionsmodcompat-neoforge-1.0.0-1.21.1.jar"
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.4.12.jar",
+      "size": 199964,
+      "sha256": "6842e00bdaeba759910e5d7a23e14769f4d5cf6f9922cf4db1f873784fba1a3c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/xhIsCIPl/sound-physics-remastered-neoforge-1.21.1-1.4.12.jar"
+    },
+    {
+      "path": "mods/spark-1.10.124-neoforge.jar",
+      "size": 3642581,
+      "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar"
+    },
+    {
+      "path": "mods/sparsestructures-neoforge-1.21.1-3.0.jar",
+      "size": 117743,
+      "sha256": "5aca0b33c0c83154810bbdd8ddc0d3e6a3e4591577274e2d27c10de0b45f2a45",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/qwvI41y9/versions/MoJZpi20/sparsestructures-neoforge-1.21.1-3.0.jar"
+    },
+    {
+      "path": "mods/Stoneworks-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 1996861,
+      "sha256": "3fa6b2347bdf536e953162dc1e3cfc7cc47597c5132fba59e2d46c977a7e086f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FzyTKtVF/versions/9XTU6J5n/Stoneworks-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/Stony Cliffs FML v1.1.2.jar",
+      "size": 43941,
+      "sha256": "f07a2db60d1e3dea51bd640fae23277df64239a09b45e919be0a47a31bec72c3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/boFjx9eY/versions/GRs8dpYU/Stony%20Cliffs%20FML%20v1.1.2.jar"
+    },
+    {
+      "path": "mods/Structory_1.21.x_v1.3.10.jar",
+      "size": 1260786,
+      "sha256": "50669b8ad823cb5fe5c29ca7acb357b711e32068f29623e5a3e49b84cbfc0f47",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/l75DmOwI/Structory_1.21.x_v1.3.10.jar"
+    },
+    {
+      "path": "mods/Structory_Towers_1.21.x_v1.0.11.jar",
+      "size": 486375,
+      "sha256": "b834131f2b77aae72cfd78e6fd0d095cda048f38681b5e812cd2768f336eab32",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/j3FONRYr/versions/oteEZjc2/Structory_Towers_1.21.x_v1.0.11.jar"
+    },
+    {
+      "path": "mods/structure_layout_optimizer-neoforge-1.0.10.jar",
+      "size": 61751,
+      "sha256": "25e7fba00fb3a1469ebe91274d5fa279b04f76a671f8f0cd7c958a68687d454c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/Axad8miZ/structure_layout_optimizer-neoforge-1.0.10.jar"
+    },
+    {
+      "path": "mods/structureessentials-1.21.1-4.7.jar",
+      "size": 59891,
+      "sha256": "99a62462653c179f7be28a4fcf3dd806ffa51e5a79106db5af60b26be7f4d25d",
+      "policy": "sync"
+    },
+    {
+      "path": "mods/takesapillage-neoforge-mc1.21.1-1.0.6.jar",
+      "size": 4651166,
+      "sha256": "b8ad8f587a4621ffac23226e0d868569222ef159bc0eab63ad5d21a6583edd9f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/QOJOg1gE/versions/xTOPDtAN/takesapillage-neoforge-mc1.21.1-1.0.6.jar"
+    },
+    {
+      "path": "mods/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "size": 120365,
+      "sha256": "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+    },
+    {
+      "path": "mods/toms_storage-1.21-2.2.0.jar",
+      "size": 829300,
+      "sha256": "8e92ebb711cefe7e83cc670f09e18ffcab37641c1cc9b650131c252639444932",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/38X6wMDM/toms_storage-1.21-2.2.0.jar"
+    },
+    {
+      "path": "mods/toofast-1.21.0-0.4.3.5.jar",
+      "size": 3352,
+      "sha256": "2c410a81cc709cf334487d331f889f16dfa79fbfa70908fd524d85d40e68c396",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/w6JSkKSH/versions/pDkjMI8q/toofast-1.21.0-0.4.3.5.jar"
+    },
+    {
+      "path": "mods/TradingPost-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 122860,
+      "sha256": "93ec792c8a7564cfbc3d7252abb3b9e9cb066ab20f78a00e66cc8c88c2920acc",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/8pcjMDgj/versions/ldVC1ElB/TradingPost-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/txnilib-neoforge-1.0.24-1.21.1.jar",
+      "size": 6276522,
+      "sha256": "411e811a6a53a63c2716dbf71cd1167e3a98d000b884458759d6192720be3e18",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/M1CyD3Uu/txnilib-neoforge-1.0.24-1.21.1.jar"
+    },
+    {
+      "path": "mods/variantsandventures-neoforge-mc1.21.1-1.0.13.jar",
+      "size": 1748038,
+      "sha256": "f41ddd478d2b51253abc4ec0cc62e9022ce7547734c7afdeb0f79f0cf759c43e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/lNDRiXkY/versions/qDAkzc5p/variantsandventures-neoforge-mc1.21.1-1.0.13.jar"
+    },
+    {
+      "path": "mods/veinmining-neoforge-5.0.0-beta.2+1.21.jar",
+      "size": 221494,
+      "sha256": "f4678fcf057e3c1fae464403969fd217e7d413f044cd59d63ef287cdf0278713",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/bRAPbNyF/versions/bAYRag9u/veinmining-neoforge-5.0.0-beta.2%2B1.21.jar"
+    },
+    {
+      "path": "mods/villagernames-1.21.1-8.2.jar",
+      "size": 76821,
+      "sha256": "33d9e2436f76532afc70976289faa8ba02956b68e21ba66fab74fa1111136bd9",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/gqRXDo8B/versions/MTjxRIUz/villagernames-1.21.1-8.2.jar"
+    },
+    {
+      "path": "mods/villagesandpillages-neoforge-mc1.21.1-1.0.3.jar",
+      "size": 241257,
+      "sha256": "c87f37893eaa173dea7d80193da547dd3c282a0c6471265206bc2e669fdad2f6",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/klXONLDA/versions/3BGfKjMb/villagesandpillages-neoforge-mc1.21.1-1.0.3.jar"
+    },
+    {
+      "path": "mods/visuality-forge-2.0.5.jar",
+      "size": 112796,
+      "sha256": "1114a97483e662615e18f9c605055aba0b27b8ed86a4b17c74dfe744dd0f5233",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/z13R7Et1/versions/9331fSfU/visuality-forge-2.0.5.jar"
+    },
+    {
+      "path": "mods/VisualWorkbench-v21.1.0-1.21.1-NeoForge.jar",
+      "size": 81355,
+      "sha256": "08aa68b1b2324963576796b4dc0d4f374ea44ae88201d3c28673ddaa455b0638",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/e78502KA/VisualWorkbench-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
+      "size": 432269,
+      "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/uWr2aTW9/watut-neoforge-1.21.0-1.2.7.jar"
+    },
+    {
+      "path": "mods/waystones-neoforge-1.21.1-21.1.19.jar",
+      "size": 852829,
+      "sha256": "6f17265c893b65084e9c83f0f7a38bb5399fb486280d84221bb77d2abfb0adf4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/zKuhJ4Vo/waystones-neoforge-1.21.1-21.1.19.jar"
+    },
+    {
+      "path": "mods/wetland_whimsy-1.2.1-1.21.1.jar",
+      "size": 3074995,
+      "sha256": "08dfcd85e062c1eb4ce87cb095154bc2310fd37f7869e94554e302856b14573e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/PsS0ZPEe/versions/H1ZXg9zE/wetland_whimsy-1.2.1-1.21.1.jar"
+    },
+    {
+      "path": "mods/XaeroPlus-2.26.11+neoforge-1.21.1-WM1.39.9-MM25.2.6.jar",
+      "size": 4880824,
+      "sha256": "a3860add872294899fcbcb26d15f2892526713992df90d5460a10d0239396373",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/EnPUzSTg/versions/VCX5odiU/XaeroPlus-2.26.11%2Bneoforge-1.21.1-WM1.39.9-MM25.2.6.jar"
+    },
+    {
+      "path": "mods/Xaeros_Minimap_25.2.6_NeoForge_1.21.jar",
+      "size": 1690154,
+      "sha256": "a2c1d64e180044b4b91bf5d746dc1358e0e3862848ad3c8cd93a26516e5e22fa",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/jSwPt0Wh/Xaeros_Minimap_25.2.6_NeoForge_1.21.jar"
+    },
+    {
+      "path": "mods/XaerosWorldMap_1.39.9_NeoForge_1.21.jar",
+      "size": 943785,
+      "sha256": "4292559128644575b9bcdbe569df8b7d5842d1214b326cdae00cae2c5c5ee903",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/Lt2vbZZU/XaerosWorldMap_1.39.9_NeoForge_1.21.jar"
+    },
+    {
+      "path": "mods/xptome-1.21.1-2.4.jar",
+      "size": 28123,
+      "sha256": "9cc3fb2352f7024faacd081f4efe437bdb3e3af09ea4f2c0b2f8ca845de1125e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AnpW69o3/versions/IYlI91dy/xptome-1.21.1-2.4.jar"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.6.6+1.21.1-neoforge.jar",
+      "size": 1103081,
+      "sha256": "956e1f5c1987644c9e1305ff0a9751dfa948cbe47b20f144e94c5e1b303a418a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/ACDNgCDA/yet_another_config_lib_v3-3.6.6%2B1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/youre-in-grave-danger-neoforge-2.0.11.jar",
+      "size": 440901,
+      "sha256": "d604d80e47680c35e729f9472d3ff0ef4bb39bb6d5cf6aab45847213d3c761da",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/HnD1GX6e/versions/7xufEDM9/youre-in-grave-danger-neoforge-2.0.11.jar"
+    },
+    {
+      "path": "mods/YungsApi-1.21.1-NeoForge-5.1.5.jar",
+      "size": 385307,
+      "sha256": "c186cf23da2336d076d18381e672c76f4b603081c6e2292b69aff891eb7c63aa",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/r6h5nMGq/YungsApi-1.21.1-NeoForge-5.1.5.jar"
+    },
+    {
+      "path": "mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "size": 782160,
+      "sha256": "61816c3b7c9d92c6b44f93dce87ceb0a22827f20285d5d9c4d10d519d734de04",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/D6aZn0Em/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar"
+    },
+    {
+      "path": "mods/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+      "size": 398130,
+      "sha256": "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/I52NZ1qK/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar"
+    },
+    {
+      "path": "mods/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "size": 795839,
+      "sha256": "a0d57b78c7a1891796f342b1f09c214bc27bedf0a3a894f029dfdb2db9f813d0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/z9Ve58Ih/versions/P00i2hJn/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar"
+    },
+    {
+      "path": "mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "size": 493967,
+      "sha256": "5625930dfb3240820d6e4ecf55fff0c39f70ce782fad117a4d418251184c7be0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/Go3nbneL/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar"
+    },
+    {
+      "path": "mods/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "size": 609639,
+      "sha256": "5450a64a7036237f449496837e08f3e5b3aa1d7974a10df43944172def75d8ff",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+    },
+    {
+      "path": "mods/YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+      "size": 1025571,
+      "sha256": "cdcf8fe0e08c75261048d43c6ed4898972d23e096dd04a2524c136f06416ab02",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/yFjEcj2g/YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar"
+    },
+    {
+      "path": "mods/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "size": 461244,
+      "sha256": "a9cab2fc01538368862365691f7d215309801aed0b390351681b6b60a1db7b58",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/kidLKymU/versions/8U0dIfSM/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar"
+    },
+    {
+      "path": "mods/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+      "size": 174789,
+      "sha256": "888b1e6d1ada21982a75abfb4afb040c9bc2cc68777ec5fcd1199b978e3d4f8d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/AvedwcIe/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar"
+    },
+    {
+      "path": "mods/YungsBridges-1.21.1-NeoForge-5.1.1.jar",
+      "size": 136820,
+      "sha256": "bf93a85422a6b457358c3b56352641a97ec09cc37dec18b2cedcac2bd1ff9bec",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/urkCzBf6/YungsBridges-1.21.1-NeoForge-5.1.1.jar"
+    },
+    {
+      "path": "mods/YungsMenuTweaks-1.21.1-NeoForge-2.1.2.jar",
+      "size": 157761,
+      "sha256": "a6487691e22cb3405256453d2496ee74aae824ae865b0ec57654380686993a53",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Hcy2DFKF/versions/OB9hQTpQ/YungsMenuTweaks-1.21.1-NeoForge-2.1.2.jar"
+    },
+    {
+      "path": "options.txt",
+      "size": 13103,
+      "sha256": "65ac5213eb812a2552a5eac4a291bad662a4eefadd73bcff02966939b4d9f70a",
+      "policy": "initOnly"
+    },
+    {
+      "path": "resourcepacks/ArmorTrimsCompat_1.0.zip",
+      "size": 1943,
+      "sha256": "b40be44febd1763df6c5de0da3181e0e226076437a37f4062e0594f06811710b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/PhNI4al6/versions/QFPSDdxD/ArmorTrimsCompat_1.0.zip"
+    },
+    {
+      "path": "resourcepacks/Beautiful Enchanted Books - MC 1.21.X - 6.0.0.zip",
+      "size": 632001,
+      "sha256": "ca4e6bcd75e209c4a18e26c51503965b3617ce5c5f3892d7898fd201f17cd29a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/VDTtLGSV/versions/ANHulihN/Beautiful%20Enchanted%20Books%20-%20MC%201.21.X%20-%206.0.0.zip"
+    },
+    {
+      "path": "resourcepacks/BetterEndCities-Vanilla-1.21.zip",
+      "size": 1454098,
+      "sha256": "37577397d228e112eba127d1dace316b7da7e1348cb931b34958666305adfbee",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/Keq5OmV7/versions/V5uG06Jh/BetterEndCities-Vanilla-1.21.zip"
+    },
+    {
+      "path": "resourcepacks/Enchantment Descriptions Compat 1.1.zip",
+      "size": 104444,
+      "sha256": "b5f7caf4ee0ae04da954a279627f9d78f2e4cc3ae4c8bd7e7014a6fe94632b41",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/FHrgg7t3/versions/jS00h5VN/Enchantment%20Descriptions%20Compat%201.1.zip"
+    },
+    {
+      "path": "resourcepacks/Farmer's Delight Cutting Compat 1.0.zip",
+      "size": 16782,
+      "sha256": "e7444cde0a4df808545b1b89daab457516ff6d879ee969a98957c00c5f1923a3",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/oRZbVZzh/versions/uMHdDAIB/Farmer%27s%20Delight%20Cutting%20Compat%201.0.zip"
+    },
+    {
+      "path": "resourcepacks/Icon Xaero's 1.2 HF.zip",
+      "size": 20689432,
+      "sha256": "b5dab9f9e06dda3c4ba7453c8235a9e8d6474a4321119b515f635ab7162800f0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/LWGq2eg6/versions/FM1psiwn/Icon%20Xaero%27s%201.2%20HF.zip"
+    },
+    {
+      "path": "resourcepacks/Mandala's GUI - Dark Mode Compat 0.3.zip",
+      "size": 545914,
+      "sha256": "889d8ab9edaf44b86bd8c0c0a77c7b7b5a0fc96738fd9fb3b6202ce2d0248fdb",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/8vfIIrYM/versions/eRWE69oA/Mandala%27s%20GUI%20-%20Dark%20Mode%20Compat%200.3.zip"
+    },
+    {
+      "path": "resourcepacks/MandalasGUI+Darkmode_1.21.5.zip",
+      "size": 602527,
+      "sha256": "201a5a2040987701c972c8df02b6edcd2fbc372c4e593e9362e858e2e6b983c7",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/h6zxsNVF/versions/pUWEu0jV/MandalasGUI%2BDarkmode_1.21.5.zip"
+    },
+    {
+      "path": "resourcepacks/Re-Simple-Storage.zip",
+      "size": 40885,
+      "sha256": "36eff606d39fd0d8622cd6b7fafc821260d3ec64a10893791e5e692495b72d3a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/AFl4lkap/versions/Wt0naTC3/Re-Simple-Storage.zip"
+    },
+    {
+      "path": "resourcepacks/Scarecrow_Obliterator.zip",
+      "size": 19622,
+      "sha256": "5ba8f63dc84da829249049813403b343c40557b643af9c4b7e95268b380de32a",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/7GSwMeoa/versions/yvNAKoSJ/Scarecrow_Obliterator.zip"
+    },
+    {
+      "path": "resourcepacks/waystones_1.21.1.zip",
+      "size": 228331,
+      "sha256": "8bf91c6140d71038e0b36b46a12229cd767bea01b8db3d5daf27fc12634fc107",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/BcyGAwlg/versions/nkupeJrA/waystones_1.21.1.zip"
+    },
+    {
+      "path": "shaderpacks/1_EUPHORIA_PATCHES_ERROR_LOGS.txt",
+      "size": 3165,
+      "sha256": "c0c421c6149ff3a2668ac5f28df406b748f5f46462b4572414df0b9ea9a10f8d",
+      "policy": "sync"
+    }
+  ]
+}

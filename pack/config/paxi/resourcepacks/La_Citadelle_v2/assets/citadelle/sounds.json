@@ -1,0 +1,10 @@
+{
+  "cinematique": {
+    "sounds": [
+      {
+        "name": "citadelle:cinematique",
+        "stream": true
+      }
+    ]
+  }
+}

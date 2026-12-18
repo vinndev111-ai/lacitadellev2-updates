@@ -13,7 +13,7 @@ layout-meta {
 }
 
 menu_background {
-  image_path = [source:local]/config/fancymenu/assets/loading.png
+  image_path = [source:local]/config/fancymenu/assets/citadelle_radiant.gif
   slide = false
   repeat_texture = false
   background_type = image

@@ -1,7 +1,5 @@
 ["cheat mode"]
-	#Enable the cheat mode for players who have an operator status (/op).
-	enableCheatModeForOp = true
-	#Enable the cheat mode for players who are in the creative mode.
+	#Mode lecture des crafts uniquement en Survie (tous joueurs et OP), cheat actif uniquement en Creatif.
+	enableCheatModeForOp = false
 	enableCheatModeForCreative = true
-	#Enable the cheat mode for players who can use the "/give" command.
 	enableCheatModeForGive = false

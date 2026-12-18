@@ -13,13 +13,6 @@ layout-meta {
   [loading_requirement:fancymenu_loading_requirement_is_mod_loaded][requirement_mode:if][req_id:676470f1-7384-4023-adc3-5935bb064fec-1748657215984] = ftblibrary
 }
 
-menu_background {
-  image_path = [source:local]/config/fancymenu/assets/loading.png
-  slide = false
-  repeat_texture = false
-  background_type = image
-}
-
 customization {
   action = backgroundoptions
   keepaspectratio = false

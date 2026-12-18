@@ -1,4 +1,4 @@
-version:3955
+﻿version:3955
 ao:true
 biomeBlendRadius:2
 enableVsync:false
@@ -12,7 +12,7 @@ darknessEffectScale:1.0
 glintSpeed:0.5
 glintStrength:0.75
 prioritizeChunkUpdates:0
-fullscreen:false
+fullscreen:true
 gamma:1.0
 graphicsMode:1
 guiScale:3
@@ -51,7 +51,7 @@ narratorHotkey:true
 resourcePacks:[]
 incompatibleResourcePacks:[]
 lastServer:
-lang:en_us
+lang:fr_fr
 chatVisibility:0
 chatOpacity:1.0
 chatLineSpacing:0.0

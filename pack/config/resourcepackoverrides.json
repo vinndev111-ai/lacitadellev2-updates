@@ -18,7 +18,6 @@
     "file/NoBushyLeaves.zip",
     "file/Stay Clear [1.21.1].zip",
     "file/Armor Trims Compat 1.1.zip",
-    "file/Better_MC.zip",
     "file/Enchantment Descriptions Compat 1.2.zip",
     "mod/boatiview"
   ],
@@ -27,7 +26,7 @@
   },
   "pack_overrides": {
     "ffile/WDA-NoFlyingStructures-1.18.2-1.19.2.zip": {
-      "hidden": true 
+      "hidden": true
     },
     "file/WhenDungeonsArise-LootTweaks-1.21.1-2.1.64.zip": {
       "hidden": true
@@ -76,7 +75,7 @@
     },
     "file/Repurposed_Structures-VillagersPlus_v3.zip": {
       "hidden": true
-    },  
+    },
     "defaultresources": {
       "hidden": true
     },

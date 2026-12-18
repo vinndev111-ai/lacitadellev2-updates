@@ -1,4 +1,4 @@
-type = fancymenu_layout
+﻿type = fancymenu_layout
 
 layout-meta {
   identifier = title_screen
@@ -417,7 +417,7 @@ element {
 
 element {
   interactable = true
-  source = Modrinth &cdoes not have some certain mods & resource packs&f.%n%%n%&fDue to licensing issues, we cannot include them in the modpack,%n%&fso in order to play, you have to manually download them and their dependencies.%n%%n%• &eClick the Mod Link Category 1 and 2 Buttons below and put the downloaded mods under the "mods" folder%n%• &eClick the Resource Packs Link Button below and put them under the "resource packs" folder%n%%n%&cfrom your modpack instance. Make sure to restart the modpack afterwards.%n%%n%&7You can click the "Folder" button in the Modrinth launcher to access it!
+  source = Modrinth &cdoes not have some certain mods & resource packs&f.%n%%n%&fDue to licensing issues, we cannot include them in the modpack,%n%&fso in order to play, you have to manually download them and their dependencies.%n%%n%â€¢ &eClick the Mod Link Category 1 and 2 Buttons below and put the downloaded mods under the "mods" folder%n%â€¢ &eClick the Resource Packs Link Button below and put them under the "resource packs" folder%n%%n%&cfrom your modpack instance. Make sure to restart the modpack afterwards.%n%%n%&7You can click the "Folder" button in the Modrinth launcher to access it!
   source_mode = direct
   shadow = true
   scale = 1.0

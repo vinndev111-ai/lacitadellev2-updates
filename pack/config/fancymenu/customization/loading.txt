@@ -36,9 +36,9 @@ scroll_list_customization {
 }
 
 element {
-  bar_color = #F59E0BFF
+  bar_color = #A855F7FF
   bar_texture = [source:local]/config/fancymenu/assets/lunapixel.png
-  background_color = #0B0F1AE6
+  background_color = #090616D8
   background_texture = [source:local]/config/fancymenu/assets/blank.png
   direction = right
   progress_for_element_anchor = false
@@ -51,10 +51,10 @@ element {
   fade_in = false
   fade_in_speed = 1.0
   anchor_point = mid-centered
-  x = -125
-  y = -25
-  width = 250
-  height = 50
+  x = -140
+  y = 122
+  width = 280
+  height = 8
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
@@ -126,3 +126,36 @@ vanilla_button {
   nine_slice_slider_handle_border_y = 5
 }
 
+
+
+element {
+  source = [source:local]/config/fancymenu/assets/bettermc.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  image_tint = #FFFFFF
+  element_type = image
+  instance_identifier = c17ad311-a574-41d0-91a0-1a1c2d3e4f50-1736000000001
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 0.95
+  auto_sizing = false
+  auto_sizing_base_screen_width = 0
+  auto_sizing_base_screen_height = 0
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -135
+  y = -126
+  width = 270
+  height = 66
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = c17ad311-a574-41d0-91a0-1a1c2d3e4f50-1736000000002
+  [loading_requirement_container_meta:c17ad311-a574-41d0-91a0-1a1c2d3e4f50-1736000000002] = [groups:][instances:]
+}

@@ -92,15 +92,15 @@ element {
 }
 element {
   button_element_executable_block_identifier = 2300ac70-29b1-4e17-bb77-b3842a025939-1720269663589
-  [executable_action_instance:38427a6e-94f8-4412-8a7b-f90578506591-1720270592890][action_type:openlink] = https://www.bisecthosting.com/p/lunapixel
+  [executable_action_instance:38427a6e-94f8-4412-8a7b-f90578506591-1720270592890][action_type:opengui] = join_multiplayer_screen
   [executable_block:2300ac70-29b1-4e17-bb77-b3842a025939-1720269663589][type:generic] = [executables:38427a6e-94f8-4412-8a7b-f90578506591-1720270592890;]
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   nine_slice_border_x = 5
   nine_slice_border_y = 5
-  hoverlabel = 25% OFF with CODE: "LunaPixel"
-  description = Support The Studio
-  label = Bisect Server Hosting
+  hoverlabel = Se reconnecter à La Citadelle
+  description = Rejoindre La Citadelle v2
+  label = Multijoueur Citadelle
   navigatable = true
   widget_active_state_requirement_container_identifier = 206bfd1a-0c6b-45ef-8413-829529456e60-1733373187679
   [loading_requirement_container_meta:206bfd1a-0c6b-45ef-8413-829529456e60-1733373187679] = [groups:][instances:]
@@ -138,8 +138,7 @@ element {
   stretch_y = false
   stay_on_screen = true
   element_loading_requirement_container_identifier = c818aee6-48dc-4d55-8393-d8d9e822e370-1720269663589
-  [loading_requirement_container_meta:c818aee6-48dc-4d55-8393-d8d9e822e370-1720269663589] = [groups:][instances:81094250-6ccd-4c3d-b52b-710d2383cee4-1726464644850;]
-  [loading_requirement:fancymenu_loading_requirement_is_mod_loaded][requirement_mode:if_not][req_id:81094250-6ccd-4c3d-b52b-710d2383cee4-1726464644850] = essential
+  [loading_requirement_container_meta:c818aee6-48dc-4d55-8393-d8d9e822e370-1720269663589] = [groups:][instances:]
   enable_parallax = false
   parallax_intensity = 0.5
   invert_parallax = false
@@ -171,10 +170,10 @@ element {
   auto_sizing_base_screen_height = 0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -148
-  y = -123
-  width = 296
-  height = 126
+  x = -160
+  y = -112
+  width = 320
+  height = 78
   stretch_x = false
   stretch_y = false
   stay_on_screen = false
@@ -196,7 +195,7 @@ element {
   scale = 1.0
   shadow = true
   rotation = 20.0
-  base_color = #F59E0BFF
+  base_color = #38BDF8FF
   refresh = false
   bouncing = true
   element_type = splash_text
@@ -458,7 +457,7 @@ element {
 
 element {
   interactable = false
-  source = &6⚔ &lLa Citadelle v2 &7• &eNeoForge 1.21.1 &8— &bPvP-Fac Moddé
+  source = &d✦ &lLa Citadelle v2 &7• &fCréé par &d&lVINNFR &8— &bNeoForge 1.21.1
   source_mode = direct
   shadow = true
   scale = 1.0

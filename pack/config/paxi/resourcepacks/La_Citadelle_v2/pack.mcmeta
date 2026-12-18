@@ -1,6 +1,10 @@
 {
   "pack": {
     "pack_format": 34,
-    "description": "§6⚔ La Citadelle v2 §7— Pack Épuré Officiel"
+    "supported_formats": [
+      34,
+      48
+    ],
+    "description": "§d§lLa Citadelle v2 §8• §bVoid Astral\n§7Texture pack épuré & Dark UI"
   }
 }

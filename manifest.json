@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-18T20:54:25.587Z",
+  "generatedAt": "2026-12-18T21:18:50.913Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 780,
-  "totalBytes": 489624767,
-  "hostedFiles": 510,
-  "hostedBytes": 11793116,
+  "totalFiles": 1415,
+  "totalBytes": 488950104,
+  "hostedFiles": 1145,
+  "hostedBytes": 11118453,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -989,14 +989,14 @@
     },
     {
       "path": "config/fancymenu/assets/bettermc.png",
-      "size": 65726,
-      "sha256": "a76e71580856ee16bbd2e93e38040fc16369d218d6e8173cef9b46203cd7f9d6",
+      "size": 55842,
+      "sha256": "959d07316b8844bbe413a973d03f134a06c3d6265353b105f69315d75701a814",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/assets/blank.png",
-      "size": 4583,
-      "sha256": "5dec167595094a75feba45754991fd30049d5c51fc3956982fcfaaa13791c071",
+      "size": 94,
+      "sha256": "ba75efc0d1fb2233443b5403680d86a5549d6b0f1505573e3b00506c9c879f18",
       "policy": "sync"
     },
     {
@@ -1037,8 +1037,8 @@
     },
     {
       "path": "config/fancymenu/assets/lunapixel.png",
-      "size": 27033,
-      "sha256": "ea48f9ecd6cb88494d73f694883ecdfa629d0bd0592f61c6ad681d02cf06650b",
+      "size": 422,
+      "sha256": "db12cdb094b8964f1a5e0b28372386181f867df0bed3250ac3d32dc3cecf96e2",
       "policy": "sync"
     },
     {
@@ -1049,8 +1049,8 @@
     },
     {
       "path": "config/fancymenu/assets/minimal_logo.png",
-      "size": 65726,
-      "sha256": "a76e71580856ee16bbd2e93e38040fc16369d218d6e8173cef9b46203cd7f9d6",
+      "size": 55842,
+      "sha256": "959d07316b8844bbe413a973d03f134a06c3d6265353b105f69315d75701a814",
       "policy": "sync"
     },
     {
@@ -1103,8 +1103,8 @@
     },
     {
       "path": "config/fancymenu/customization/loading.txt",
-      "size": 4120,
-      "sha256": "3da5357fffd25cfbdbb44336a997074d1b034eccb5222b74df1c7dde125d78d3",
+      "size": 5259,
+      "sha256": "66fd8abb75f3203d1f448a014ce76211639770bf6a22bc44c386e6508d5f4fa3",
       "policy": "sync"
     },
     {
@@ -1133,8 +1133,8 @@
     },
     {
       "path": "config/fancymenu/customization/noftbquests.txt",
-      "size": 54638,
-      "sha256": "19b298d7795bb4ca49b1c9227b5c11012dff7dd567f80a2a3b665469c036b73d",
+      "size": 56042,
+      "sha256": "e059585a1fc1bda32e9d4aadb81f14c73a9cde9dc52f4ffacc5dfc386cb31ee6",
       "policy": "sync"
     },
     {
@@ -1145,8 +1145,8 @@
     },
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
-      "size": 49070,
-      "sha256": "f4d27507c09bf44c2af3ce0d3d5a3951bcd50f39d7739e7776fbf356e8aed2b6",
+      "size": 50279,
+      "sha256": "8821acb2504a11511245ca944d91479e2ba88424d9520e7818e1283e893b15b6",
       "policy": "sync"
     },
     {
@@ -2056,177 +2056,3987 @@
       "policy": "sync"
     },
     {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/citadellecore/textures/item/cle_bienvenue.png",
+      "size": 436,
+      "sha256": "6d4ac67a2d39f072059ca949a0fc8c85f561abdc57918134ff4df0f9d337623f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/citadellecore/textures/item/cle_cataclysm.png",
+      "size": 404,
+      "sha256": "128bd7652601da888bc7f2eae54e452a66beb80d52460b51d663d8b9b7f14fa3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/citadellecore/textures/item/cle_citadelle.png",
+      "size": 429,
+      "sha256": "07b53013445651761b13014b1ccb0755001cbd379aaf3c0854d786db1d03d4c7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/citadellecore/textures/item/cle_donjon.png",
+      "size": 425,
+      "sha256": "0dd3a39d7246ed73aee60532bb35e072b68d46c3de9aff9a287dde90d5681081",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/acacia_door_bottom.png",
+      "size": 400,
+      "sha256": "3116e9b023ec77fdeefb729008dc11c29962dcada9bfc46d0a2f9ba0f659a269",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/acacia_door_top.png",
+      "size": 411,
+      "sha256": "16de68cf05e2b520163cd215d42c26515a5ae10a765ff3605be716d35950e0e7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/acacia_leaves_waterlogged.png",
+      "size": 481,
+      "sha256": "c17cd36b492cf18760b39ab26a90682b24ca95b8664331e678e9ca62f24d4820",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/acacia_leaves.png",
+      "size": 474,
+      "sha256": "c6390a288c4b590ce75c2f2d8c22047e5428b8911cfba2f49e677e5e670a9b85",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/attached_melon_stem.png",
+      "size": 265,
+      "sha256": "95aa4ec8f3eca8d9ac4c7b38b690abccee9598163552bba14ac031bf8763f152",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/attached_pumpkin_stem.png",
+      "size": 1501,
+      "sha256": "f587bc3fb7b818828575da13cd5e604844e33583fcf6599404dabd634ce6b8fe",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/azalea_leaves_waterlogged.png",
+      "size": 480,
+      "sha256": "7dd17b53b51afa7722d05bd83ad612115dceabc337e6b1da63fe5ae1b32251d2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/azalea_leaves.png",
+      "size": 481,
+      "sha256": "f67ee96cbd2274bce5b25efe9003157b6117fcca0c3fa3e58103fd3008692c93",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/big_dripleaf_stem_full_tilt.png",
+      "size": 224,
+      "sha256": "a4e710278d638189da1b0d531277b99d8b224d0bc2342f6aaa6ee99a5e2e7c8d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/big_dripleaf_stem_partial_tilt.png",
+      "size": 239,
+      "sha256": "5d88d86c7f1774ce81c5a81827d6b8d8d02aedcb2a4a5718966e50816b9eac23",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/birch_leaves_waterlogged.png",
+      "size": 460,
+      "sha256": "d2adf2c59891536ec8beb6837142569768572cbfe879ab3171c7a4f1888cc742",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/birch_leaves.png",
+      "size": 450,
+      "sha256": "84744b437f10e03b8963efee3d5bcfe46e14a017c5da7a02708f9f54a85fe69b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/black_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "e681f6daad1aee5f6947c26e939023cd47917b0590a2449b6b4644b548a71898",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/black_stained_glass.png",
+      "size": 188,
+      "sha256": "692b69cc66817ca31da9a812eedd7098a776267f90bd69671af41e7c21993c16",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/blast_furnace_front_on.png",
+      "size": 369,
+      "sha256": "844befde6574d563088bea16868153a897dbf6a0b348968e0c772cd47c724101",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/blast_furnace_front_on.png.mcmeta",
+      "size": 70,
+      "sha256": "a1d4171d971c3a7b3202d9aa67062f643f579443a71cc92efe38f1acd8990f03",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/blast_furnace_particle.png",
+      "size": 247,
+      "sha256": "acbde30d4bc73e62b9f5ea871c78c3f50c4210d1833b8c22aab4a2af63b32e85",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/blue_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "39be8254030e91f6232bf86f95194ff6a95daf03a6685546bd3409b75fdf6bfd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/blue_stained_glass.png",
+      "size": 188,
+      "sha256": "1c201db1fe7a8bf2959d51161f3d1f57f2f8e4755a0069cf0d52001cb14cd6fd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/brown_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "4479be0f085ed9ba602ef5c465e27060315425dc594c91f1c324a8e5ae607463",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/brown_stained_glass.png",
+      "size": 188,
+      "sha256": "20a653d31b5b92e672adaead8ca21381d26721de5cf99e17b8958c302b962350",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/cherry_leaves_waterlogged.png",
+      "size": 672,
+      "sha256": "508be6e80810637f358b5fddf11857a1dd84f05f289e80bc35c52a29c1901e29",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/cherry_leaves.png",
+      "size": 677,
+      "sha256": "dedc3c032753dce7980a636400636a2cf128b3439c06bd7b4229a56b2eade673",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/chiseled_nether_bricks.png",
+      "size": 293,
+      "sha256": "f434309b38afdd919b013e85223a9bd173fdd7f46c13adf71541d3609ccdae3b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/coal_ore.png",
+      "size": 649,
+      "sha256": "3283bc0c986f93a8078d518135de0af140b59fc001364c89b14797c072e3538a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/coal_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/cobweb.png",
+      "size": 212,
+      "sha256": "093f9c0362ff0b63fd2294ed2ea43bcec6029b3be3ea29cbc0b2405941370280",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/command_block.png",
+      "size": 477,
+      "sha256": "709afc801701a452ee99120bdc6d1c76ffd8609ff88419428703ab735dc8c668",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/command_block.png.mcmeta",
+      "size": 70,
+      "sha256": "a1d4171d971c3a7b3202d9aa67062f643f579443a71cc92efe38f1acd8990f03",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/copper_ore.png",
+      "size": 279,
+      "sha256": "5644fbb865a7d763305cb4b97a331158ad69af63c46928514a22ad9b864644c7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/copper_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/cracked_nether_bricks.png",
+      "size": 299,
+      "sha256": "a8d1383d6e7e09509e11621712d31805ec624477980e2007aab7bf831da03cfb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/crimson_door_top.png",
+      "size": 503,
+      "sha256": "03280f5e993e21dd70aa28ce3d6566c72c37052d81927f832e8df46e02b7a334",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/crimson_trapdoor.png",
+      "size": 462,
+      "sha256": "2b51f3dc808bd15829396f76dd8ab6dfe470f33ef14a97c6e21c657689dee660",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/crying_obsidian.png",
+      "size": 1632,
+      "sha256": "d25d072e6f93340ca1a711833fa5686f9fa89d0b9c7ae7adafbefc836cebf6e2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/crying_obsidian.png.mcmeta",
+      "size": 73,
+      "sha256": "0dea4158ddb1f04265a6ee39a50ab27929f40c5631151218c6fe278e57fc943a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/cyan_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "810ba3a66c9ac89b32e1dfe68a5237e556172745e6a58421cf01b144409e9a3c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/cyan_stained_glass.png",
+      "size": 188,
+      "sha256": "8c8a1410fea2ec838438a88805be2655b0a5b23bf1c17aecee9997d093a24b59",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dark_oak_door_bottom.png",
+      "size": 405,
+      "sha256": "4622d1bed9fe7c4ad29cda86efa29d5d0821a1fc18526fdf816abed3d1176ec6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dark_oak_door_top.png",
+      "size": 425,
+      "sha256": "09fd06a24e26e5c735395413b387a2a22b2730e3959617a7db54f6dca4fee651",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dark_oak_leaves_waterlogged.png",
+      "size": 472,
+      "sha256": "fa4610baa5928999374a8c98412cd95962f40c45f65257abba1db387ccaa9b18",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dark_oak_leaves.png",
+      "size": 462,
+      "sha256": "3a2d10812b5eda3fd1eac83081262514a35f9b2a547eff9ab09d75c3bb6285cf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dark_oak_trapdoor.png",
+      "size": 369,
+      "sha256": "02ac1a2789889d377916e676f139fb15932df4ce0ffedc9625f32d25c138f8d0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_coal_ore.png",
+      "size": 415,
+      "sha256": "387b759a732c061362d79bc67b51e1ad3b6e26f74fb1670891013a5f0f9c51ea",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_coal_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_copper_ore.png",
+      "size": 290,
+      "sha256": "8a4a9af0220dc2a76392ebce0de90e0d8a208d524faa0a77d0febc2bc091df03",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_copper_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_diamond_ore.png",
+      "size": 443,
+      "sha256": "1bad37b7c5c83790c02afe9a73d2615ddbd6e320eec8b62aa8120d546383bfcc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_diamond_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_emerald_ore.png",
+      "size": 285,
+      "sha256": "1bc39642212bd868f5c3db370ef46133c5194e1b20df8109ef4a8d3a9660762b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_emerald_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_iron_ore.png",
+      "size": 615,
+      "sha256": "568f15b650a14ccc3add30b909211ea39cdaaeb64b842543f02ea6db22cbfbac",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_iron_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_lapis_ore.png",
+      "size": 627,
+      "sha256": "c01ec486e703b15f596f817dc15340036465e39f182395b23ed22bd0539fd7cf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_lapis_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_redstone_ore.png",
+      "size": 623,
+      "sha256": "53930f07915c11de79bfc60c8efc6947601ad894d4b9dc803013747d25116d8d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/deepslate_redstone_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_0.png",
+      "size": 223,
+      "sha256": "a20f010c91e4d2ca0ee93a9322734091428b931b39ac99f9aba38e000462a468",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_1.png",
+      "size": 236,
+      "sha256": "620ee8463b40752cc70ca6a285035fa5036da7cb73045343e3ea41bb467c1fda",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_2.png",
+      "size": 253,
+      "sha256": "30b714af5cdf7ea9a5f3325f298783e8653b69a8db5743a5c79e28c7b531ccef",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_3.png",
+      "size": 269,
+      "sha256": "1dcfe616bdc4a1a4d8cda56358ce78f7037a606c6fddfd6d37e6601ca91c9ec8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_4.png",
+      "size": 278,
+      "sha256": "581d2dfc06e54dbf13d4e6c2e0643d107451c03ceb68183598ce90433cf37bea",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_5.png",
+      "size": 294,
+      "sha256": "eab37939642337445c0891878cdcd92a6797099bfd9edfd6b3b1edc5480ab9cd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_6.png",
+      "size": 306,
+      "sha256": "8b3b6368c2d6d87b04d8e3ee8bca6fc6ba229f149348abf37b4a08fc316b9ecf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_7.png",
+      "size": 315,
+      "sha256": "ffa520c06320830e2d1e4e1ef614e9829579f4ce6033d9b1b1db15c71284df61",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_8.png",
+      "size": 314,
+      "sha256": "49cb384a6dfea76ba443f95e282eb8ecfdbaa22674becbd8e483a86943800b52",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/destroy_stage_9.png",
+      "size": 313,
+      "sha256": "92c76b05bc6aaaee785b600f0016e3122efc3712e700ce00b20944a157947c75",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/diamond_ore.png",
+      "size": 673,
+      "sha256": "23481795b04277e6725fc420154a1cc85313789971be09b1cc5207b516a1741c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/diamond_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dispenser_back.png",
+      "size": 573,
+      "sha256": "d1b0b002a5d9a3c57b696c55e27e769b968f113d288b88df8356795769f1affd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dispenser_side_l.png",
+      "size": 570,
+      "sha256": "ff59be768a2edda30361685b745e64c2feca6e23e1957ca4138bd2ed3c986280",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dispenser_side_r.png",
+      "size": 573,
+      "sha256": "3b254caf5b3b1a714b73c92f80bab7b45a77e0e61bb08c17ee92ab25f2e7a1cb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/dispenser_top.png",
+      "size": 286,
+      "sha256": "a43430ab074cefad407811d7b85c429f81a742081d1126346be4d129a492e9ef",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/e.png",
+      "size": 2805,
+      "sha256": "81584233dc229ef97dda7744e05e9980a95837f86d398bccd0a5b8969bf51c1b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/emerald_ore.png",
+      "size": 553,
+      "sha256": "110b2e8d673a2a35885393fe6b34a97c5c1b206d0af6886230c6e8ea0ce4f54f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/emerald_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_1.png",
+      "size": 18441,
+      "sha256": "4c9cb57ca0c0f4800bd0136523a36542daff0fb42bad56d6d17194975ef89c0e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_1.png.mcmeta",
+      "size": 362,
+      "sha256": "dfbdba8d2e51cb2fa6c4dde0f25560fce65ac8cf3acb5a701e27a3899b7fad55",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_2.png",
+      "size": 18441,
+      "sha256": "4c9cb57ca0c0f4800bd0136523a36542daff0fb42bad56d6d17194975ef89c0e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_2.png.mcmeta",
+      "size": 362,
+      "sha256": "2780054cec765e2d3043cdcd78838596992c3a6799c56f7e94abf4f7f0525878",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_3.png",
+      "size": 18441,
+      "sha256": "4c9cb57ca0c0f4800bd0136523a36542daff0fb42bad56d6d17194975ef89c0e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_3.png.mcmeta",
+      "size": 362,
+      "sha256": "269d65a3ed73477f05e045d06b8197a32774e0eaa45dd384335c6dd9d481df20",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_4.png",
+      "size": 18441,
+      "sha256": "4c9cb57ca0c0f4800bd0136523a36542daff0fb42bad56d6d17194975ef89c0e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye_4.png.mcmeta",
+      "size": 364,
+      "sha256": "fa7de8e823713cda1df67641b326d28a5d2a8e915192b81a01801580ffcec326",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye.png",
+      "size": 18441,
+      "sha256": "4c9cb57ca0c0f4800bd0136523a36542daff0fb42bad56d6d17194975ef89c0e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/end_portal_frame_eye.png.mcmeta",
+      "size": 363,
+      "sha256": "90dcc04a7745e0e971842371657c70e277c2e71f2a0e2f362d4f50e12ea6329c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_0.png",
+      "size": 6836,
+      "sha256": "5a10420137512f7e1e681b3aab53104c3ca7f0a7c850554325e9fac253d44908",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_0.png.mcmeta",
+      "size": 195,
+      "sha256": "ec672569eb2782a3d8c25b7f9f2194343eaed7923f793a91c076cd192ea761ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_1.png",
+      "size": 6895,
+      "sha256": "e788aa1d04c355e316b689f777b762a0087624709932ceb2b393e5c234093884",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_1.png.mcmeta",
+      "size": 195,
+      "sha256": "ec672569eb2782a3d8c25b7f9f2194343eaed7923f793a91c076cd192ea761ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_layer_0.png",
+      "size": 6862,
+      "sha256": "99f407f317f5e3e56807f5aac302aa648648b6e085b3295c1c6e0aaa74d8e0f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_layer_0.png.mcmeta",
+      "size": 195,
+      "sha256": "ec672569eb2782a3d8c25b7f9f2194343eaed7923f793a91c076cd192ea761ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_layer_1.png",
+      "size": 6921,
+      "sha256": "06f558b7849a15943de3cac54d9b1c80d2430df7ac248efe8704f84bebef4093",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/fire_layer_1.png.mcmeta",
+      "size": 195,
+      "sha256": "ec672569eb2782a3d8c25b7f9f2194343eaed7923f793a91c076cd192ea761ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/flowering_azalea_leaves_waterlogged.png",
+      "size": 550,
+      "sha256": "6843842bb443e03a431c912ee62ec71aaec351d9f8f7f57bff0af0e5cb55f166",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/flowering_azalea_leaves.png",
+      "size": 550,
+      "sha256": "2d3df5e2e99ac56baf32afd3cfa1372c069f8ed2e9c7b9df139e43c81a0d462c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/glowstone.png",
+      "size": 554,
+      "sha256": "b033f38feeb3d0f3cfe553929611fd5011d052221082b0d39b9ec395483ced7e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/glowstone.png.mcmeta",
+      "size": 73,
+      "sha256": "0dea4158ddb1f04265a6ee39a50ab27929f40c5631151218c6fe278e57fc943a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/grass_block_snow.png",
+      "size": 317,
+      "sha256": "f9785f2711c7282a023aced8f9590881e8232b6b5d08ccc27dc75fe69eba44af",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/grass.png",
+      "size": 332,
+      "sha256": "943596209330b8d7a8c06ab6f835e67243d2829436b9a814bb61d279f0953d8d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/gray_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "353b342e9a948a824a65ada3711babeed5d6c9ce5fb4533740f164c4dab44fa0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/gray_stained_glass.png",
+      "size": 188,
+      "sha256": "1f7f328bef15d9bb4c27a12a48c574b3a3e589f1d9ca094aa276e445a7343726",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/green_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "734974448d2c70dc23e014f7c47554f6f8ed83f2bfe30726f9750ccd6985d1e8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/green_stained_glass.png",
+      "size": 188,
+      "sha256": "7e4944eb4bbbb5188d3cd71c8f9f4766c98f5efb68164f139a06f9fd2d364812",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/hopper_inside_arrow.png",
+      "size": 290,
+      "sha256": "7628a957fb7680e82b8ab74c72b3e7fb759d0e84fdcd5d2c4d3c7aa39f032bb7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/hopper_outside_arrow.png",
+      "size": 400,
+      "sha256": "8d7549c7ad544add640352f93ccc2ed8ba00d3bd273c64f45b285fed2c340c07",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/iron_door_top.png",
+      "size": 420,
+      "sha256": "38f7b6f48b344f08f781d5b0007ba269cf97ed0d3879a80e64c477d8b67214f3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/iron_ore.png",
+      "size": 669,
+      "sha256": "551ad8f53c3a94bde7c18dc0ee2335f8c27d3839ccf00c65ef6caf087a485f50",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/iron_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/iron_trapdoor.png",
+      "size": 405,
+      "sha256": "50ccffd0607da55b2800215bed5f11c362b93f22de471dfe6131b10a4936d707",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/jungle_leaves_waterlogged.png",
+      "size": 516,
+      "sha256": "aace69fe99dd2f83356cfefc6eb39ad7bc6f852c23dc61818e6535719ab78f42",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/jungle_leaves.png",
+      "size": 520,
+      "sha256": "68a0c35db7800ff1b9a94b5b567951c446404dda1842d76f23e944ed033ae621",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/jungle_trapdoor.png",
+      "size": 508,
+      "sha256": "e0bd7b7ab5a45268baff5787bd7fdb4c6bb10c745898540e161ebeccbfb8d373",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lapis_ore.png",
+      "size": 691,
+      "sha256": "335ca32ba44f8604c41fede1279f507ef24520749803897f0e0f467529b407e7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lapis_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lava_flow.png",
+      "size": 3474,
+      "sha256": "23d1e69659a4db37e49df726dec13c288e31fab162f21e5a00a99313f9317f64",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lava_flow.png.mcmeta",
+      "size": 44,
+      "sha256": "d0d9fafbfc78a97c4f60cfd806bdd578237db07066abc98d08db896b1a7230a1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lava_still.png",
+      "size": 4962,
+      "sha256": "02fd098fab583b0224e212465ce3283c8a54be94d4ef46e6c252b25a5468f09d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lava_still.png.mcmeta",
+      "size": 426,
+      "sha256": "6a19bef21d66aac8fdcd8032751057733e321446b304d38f5ee8ba35efe99a1d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lever_base.png",
+      "size": 269,
+      "sha256": "36894a0b40539d4581e1da4c94d527a2e3bda4245763317a171ad41eb1c11426",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/light_blue_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "e5d470a0aaeb240b61a1b151d1f9ef208110a89678ade39266757439aaebbb18",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/light_blue_stained_glass.png",
+      "size": 189,
+      "sha256": "e11b7e2ae7a3a802a0eb0c4e47bfae9ef8209506eeeb3fb92cc1f51a2d585ffd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/light_gray_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "d511b11ee9f2062daf0821efb987b1dfeea0649e7d2c8bc149a649a1bfd95c58",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/light_gray_stained_glass.png",
+      "size": 189,
+      "sha256": "80fea7aa577c61c679f0f2fb76c7c75251d65d282e55747ea76e59ce38dcc4d9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lime_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "464e510fc879fecbe61ef20b9a644f44be5fda49eb1ca7106fa7e2db161298fa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/lime_stained_glass.png",
+      "size": 188,
+      "sha256": "2924da2c436b52d5bf9f6628aa2fe4a0178a27c93b5fc467ecb00c530d9e160e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/magenta_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "382d45a78a37853f262bfbee0493ba047d3fada201d1553fbb6087d2f66c638f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/magenta_stained_glass.png",
+      "size": 189,
+      "sha256": "34a8bde64c5a483b39e7d3b8b64d4d9b824258df2a853ef101aafd0163b938e3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/mangrove_leaves_waterlogged.png",
+      "size": 470,
+      "sha256": "bd9b535830a85a818791a95e4c9489469744a3d28c4da8a0fe8da5c183e6ee38",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/mangrove_leaves.png",
+      "size": 457,
+      "sha256": "13dc88e2dd4bf9c2fbfd83d93692ea564aed1b92d1dccedfabcb981d8739a617",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/melon_stem.png",
+      "size": 273,
+      "sha256": "a4e1f88cab0a5732cc012ceeb6756f07fd210c92e91e76f61bc644d4e1881a0f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/nether_bricks.png",
+      "size": 274,
+      "sha256": "04e48022e6e1c3cf9badce21fd3d947cc7706119b9be1f0bd2140404791365f3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/nether_quartz_ore.png",
+      "size": 498,
+      "sha256": "c10356055b4d4b60d3c9f858381f3394ff4be71dea5f3c3d99013f1633827c54",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/nether_quartz_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/netherrack.png",
+      "size": 509,
+      "sha256": "6431a9e235fa4cd60e2988f0948de8a7ffb959ab71b6eab35da8d0338aa1961e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/oak_door_top.png",
+      "size": 468,
+      "sha256": "a6be7f85ddfb4dd9376763fa1769c2c4437426b247edcb4750dc9c3289199df5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/oak_leaves_waterlogged.png",
+      "size": 477,
+      "sha256": "393103ec4e11d85b56034e8c1f9b7595c31b6b15b688f36bbfb569f0df918ca5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/oak_leaves.png",
+      "size": 467,
+      "sha256": "a388d89b84107acc9654c1f28d36e3dbe04d4245edab6cb16bdaa60373d1340d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/oak_log.png",
+      "size": 367,
+      "sha256": "09e4991749a53da42072b64d37f87471ee734d69a1d7ddafdd77063da5c48272",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/oak_trapdoor.png",
+      "size": 415,
+      "sha256": "cb0bc3ca826fc59382160dc4be50b2f45dd8361850811ac57c5cc34cea74544b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/orange_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "81db6a5f907eed6fc9add0b17ad6083ff5232ae0b6f1c17637b593af13fa81ca",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/orange_stained_glass.png",
+      "size": 188,
+      "sha256": "f1278c673f4f645bbe53d233268c0cf049ff2dec91f2279edacc6da9b0c11409",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/pink_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "d9c5d22fbb86cce75cf7dc5303e84f5638e3013320f3bfd5adb98650a5660f90",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/pink_stained_glass.png",
+      "size": 189,
+      "sha256": "f6efa55f967333b90c51b1362b52b436db03c0167870659b9ee2bb29c0d593bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/powder_snow.png",
+      "size": 213,
+      "sha256": "4282509134ffc54f6fe7e63b7ea9d931b62562d413eec93a490b1e98593c6d4c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/pumpkin_stem.png",
+      "size": 239,
+      "sha256": "74259eb98510df0a6c0018877cf73553651fefa6d1186361b6ad9d45c3bf868b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/purple_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "b87ffb257f68bcd749d0d4a503af894b697611f6238e0865e835ad328059ed9a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/purple_stained_glass.png",
+      "size": 188,
+      "sha256": "64bb97ae5fe2c222df92299d16f8c03ef3bd77f6fcbdda1771f289801cc53037",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/quartz_ore.png",
+      "size": 320,
+      "sha256": "3e00067abf4f4b0ac2729d5ea76237247946b1372d6ecd52b65a18fdbf0856d5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/red_stained_glass_pane_top.png",
+      "size": 152,
+      "sha256": "128a14471e4fa0a214b21400ee4321d8b4cf3658f695a35ac9a6f3727300ab88",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/red_stained_glass.png",
+      "size": 993,
+      "sha256": "87d6f96a98c9bd84e63e00175bb5908ea65ad5cb57c546d054e9bcaf6d3bfc41",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/redstone_dust_line0.png",
+      "size": 205,
+      "sha256": "3af96885b45ce300261b4591f7aedc09e3e14f46a0c1d152da34691e7438ddac",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/redstone_dust_line1.png",
+      "size": 205,
+      "sha256": "0c54680f4e3f057c19cc88e003fe1183146ff001ff93715c2d5da335bc7ccebc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/redstone_ore.png",
+      "size": 674,
+      "sha256": "ae4e430f55c7668d49aae62bc94ddf391b733ceb755b8d9bf7f9cf5f3cd9327f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/redstone_ore.png.mcmeta",
+      "size": 49,
+      "sha256": "90fb44a3511d279e0f59d80d82799e72ee6295ef29420184f76f218d4d3d653a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_bottom.png",
+      "size": 277,
+      "sha256": "c3d0496f4aaa2c92799c14f29de7d46e66868cca503864d9c4dc02b453904bdd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_bottom.png.mcmeta",
+      "size": 65,
+      "sha256": "c0ce4ed2208d5e93591b7993376233a828ba64303cb38239c957e0c74466ae51",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_side0.png",
+      "size": 11420,
+      "sha256": "fefdc05404048eae00b8bf8f48263c5e6ff767988f488535d4b88b65c5109a42",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_side0.png.mcmeta",
+      "size": 65,
+      "sha256": "c0ce4ed2208d5e93591b7993376233a828ba64303cb38239c957e0c74466ae51",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_side1.png",
+      "size": 670,
+      "sha256": "b94f5d95c2806b4c39985b2aa45361c920678a8cb1b8e8d8a2ff0d90d88de353",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_side2.png",
+      "size": 695,
+      "sha256": "0338c61171cb53be6e8b0c0f77825572122023fadb671f6ac48ba34afac75175",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_side3.png",
+      "size": 704,
+      "sha256": "fd0e9ffb9c4f9733efb4908228c8b038755c98deda6150034a9c414e53640569",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_side4.png",
+      "size": 710,
+      "sha256": "3d7d6ff5c39eeb0849cf53296e70400df8771a0f521eb4769c437c9a6eb9807c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_top_off.png",
+      "size": 5598,
+      "sha256": "9fcacf112403c2c0ab25b81a1438ef61181945c8b8f2e015cac55b59b8ddebc1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_top_off.png.mcmeta",
+      "size": 65,
+      "sha256": "c0ce4ed2208d5e93591b7993376233a828ba64303cb38239c957e0c74466ae51",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_top.png",
+      "size": 53111,
+      "sha256": "3ce895e63fafec92b8a0e8106925ad54fe1ac86e9dc3d43eff8d9ad7c1330afc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/respawn_anchor_top.png.mcmeta",
+      "size": 21,
+      "sha256": "802acdb8f55f30146d5ed18414b21ba35650d4e550f81825ea104131c12dc4fc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/snow.png",
+      "size": 258,
+      "sha256": "ef080976f5811d808c200f7780f35f4a604fc2a2bf7f5a0fc3360c1414c7476d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_campfire_log_lit.png",
+      "size": 1302,
+      "sha256": "6a8ceab676bb02c519f31823dd4eb9a022cbb91fa97d2889659c5655b4172fbd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_campfire_log_lit.png.mcmeta",
+      "size": 82,
+      "sha256": "4df0a0cf1fbc9319ebe93ad90d934f50e997a99216340d41ea95c175ec26bcba",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_campfire_log.png",
+      "size": 455,
+      "sha256": "bdc3fbc56ebb3bac2a3377e5b5b74f4e9e3339090ce446092b666a188f823ddf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_fire_0.png",
+      "size": 9897,
+      "sha256": "394da743dcad6ac3cef9b77b01bbc136e61a9943a8661a9d2454d91a7adbd8ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_fire_0.png.mcmeta",
+      "size": 356,
+      "sha256": "658d67c1b3206e23a401d04ec196512b72702b7b8c6fa0200c6c66250529bbbb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_fire_1.png",
+      "size": 9384,
+      "sha256": "3768e478f17c1114772e7ec7d0e8259d623267fe5071f174e5ea0a8bac4875af",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_fire_1.png.mcmeta",
+      "size": 21,
+      "sha256": "802acdb8f55f30146d5ed18414b21ba35650d4e550f81825ea104131c12dc4fc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_sand.png",
+      "size": 580,
+      "sha256": "60dbc12e233a5672beca9efe952d6bafb8e5dfebb69a865acf2b61d804bd01f0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/soul_soil.png",
+      "size": 473,
+      "sha256": "bc9ccc8803310ab1151c7fd314f743d190e18c7a98861fb1e754b5707abaf500",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/spruce_door_bottom.png",
+      "size": 611,
+      "sha256": "56e713120bace7a90df4ac1c3626fff8da66380de07f96726358a9fcb639b909",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/spruce_door_top.png",
+      "size": 516,
+      "sha256": "5a0f84065ad1b50f9a709db89ac21225fbc002fd142b9e070881e746e3f3b624",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/spruce_leaves_waterlogged.png",
+      "size": 436,
+      "sha256": "af4001481496a2dd3446117978084453efe5a15ab573e00d26cb343f4a3f6304",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/spruce_leaves.png",
+      "size": 440,
+      "sha256": "05b1b69f24354cab1025da77f8f16abc20e5dd1991705345bb86db32dddbd67b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/spruce_trapdoor.png",
+      "size": 511,
+      "sha256": "cfc600021c0981796afa30de2889cc25083bcece2b9b78c4aa72c88edf281f28",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_gravel_0.png",
+      "size": 277,
+      "sha256": "f9190f1adbf86f80a8955312ef809950f474d7cae0875e03f84305b96add6857",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_gravel_1.png",
+      "size": 277,
+      "sha256": "22860c38af4178d24fb0703a3951b4335c7bc3793f3abd5da21edf5dd388d2dd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_gravel_2.png",
+      "size": 276,
+      "sha256": "875117fb7ec93be5849f8648459b6bb852e049454781a385f8182833405413cd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_gravel_3.png",
+      "size": 275,
+      "sha256": "2003750b4cc4e8d2000690f8bce8d53403fc688ffc9a40294052c473b61714c3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_sand_0.png",
+      "size": 271,
+      "sha256": "60ce6d8968934c2a7b47559369bb971c956792c0bbeed4ed8147099051e1033b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_sand_1.png",
+      "size": 272,
+      "sha256": "ed33d21a002cd1d29519a2516b2820d3a0c66bb4a915fab62d57a01f2d799054",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_sand_2.png",
+      "size": 270,
+      "sha256": "d18b2bf5fa3b895db04caf348fc3c5dd77f1c0646df5849a5d04bb9616220827",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/suspicious_sand_3.png",
+      "size": 269,
+      "sha256": "6a8e741964b62b5605e1efc5401b3ddb7d9657170c8a2c3d550fa23c2c0c9f78",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/tall_grass_bottom.png",
+      "size": 383,
+      "sha256": "9d9decc50519c80ec42d4d16ec498f502886ba9c634edc898e068f3adc9393ad",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/tall_grass_top.png",
+      "size": 233,
+      "sha256": "d3f9b8f04b6aa791fa76c9abbf63131af140923456fa0212f300f8ae48b2e97f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/tripwire.png",
+      "size": 206,
+      "sha256": "756a341014d240731e8d3e29c9f7c95edae80369f30238f575800e73c9628b80",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/warped_door_bottom.png",
+      "size": 639,
+      "sha256": "d32aed396a99591b549f47421b831c2b1bec8f607c1c64575b48fd24ac6230ed",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/warped_door_top.png",
+      "size": 598,
+      "sha256": "71a548945a9d76b9529542fe0ac952e9814d832c9ca443a7994dbd2020e1896f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/warped_nylium_side.png",
+      "size": 322,
+      "sha256": "c7bfae5c8691d1f0c0d269e672b7e69c7431f57c218ebcd15b276aaca3704584",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/warped_trapdoor.png",
+      "size": 448,
+      "sha256": "a6276c13f99ac5131f59e38231e3954b92ed6ad07baee53f3ef8278d739e07e5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/water_flow.png",
+      "size": 8777,
+      "sha256": "7534a09399e12a8efdb95e7837ef0649860eb55de87232fa69bb84e266f1353f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/water_flow.png.mcmeta",
+      "size": 21,
+      "sha256": "802acdb8f55f30146d5ed18414b21ba35650d4e550f81825ea104131c12dc4fc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/water_overlay.png",
+      "size": 140,
+      "sha256": "b850230b812d3661235003fe74c8a4f2557b87976ab75765745b2060166d8f89",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/water_still.png",
+      "size": 4936,
+      "sha256": "116f94c8c83a388a514ea237fce2bcb040295990e37acf8bcf1897aa6936e727",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/water_still.png.mcmeta",
+      "size": 44,
+      "sha256": "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/white_stained_glass_pane_top.png",
+      "size": 145,
+      "sha256": "95dc2995895c74fab018fd7083cd34da0fbd1cf13bbc5046019165a740fffd7b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/block/white_stained_glass.png",
+      "size": 189,
+      "sha256": "ac3017f5e0b41ab941632c74ecce39ad80e29f7831a36677c275614736ff6856",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/colormap/foliage.png",
+      "size": 17620,
+      "sha256": "e65735b58a655f93c824b85af84c3e53a85cc8559d72c7a7373222a495a45bcb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/colormap/grass.png",
+      "size": 7287,
+      "sha256": "f7872138f41c7cfae38d26e30749d50f25cd33e79b4f966a102fe21eec65812b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/environment/end_sky.png",
+      "size": 47282,
+      "sha256": "ef262901721ffc80918d26177d097b0183ba5a02c169ec163127198f9f646a6b",
+      "policy": "sync"
+    },
+    {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/environment/sun.png",
-      "size": 4319,
-      "sha256": "2f39fcaf2655fbd29299df67c12f06944e79559d961c8894b674ceb8526d4bda",
+      "size": 12696,
+      "sha256": "ac72afe41d35954176c388b6e35c5ebb99690cc5ec33e0979ccf1932fd2eb96f",
       "policy": "sync"
     },
     {
-      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/boss_bar/purple_background.png",
-      "size": 122,
-      "sha256": "c1cc1457ccb4cd500de3b8f7ac14fd6dee6851bc55074e7c1796646ea67e6fb2",
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/anvil.png",
+      "size": 2868,
+      "sha256": "0cabb9fde627408ab095fc7858490b3a39bbb8eecd94a62ac3b2f2fb85a3cf24",
       "policy": "sync"
     },
     {
-      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/boss_bar/purple_progress.png",
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/beacon.png",
+      "size": 3501,
+      "sha256": "d53dc22aa218725c06c9375264f4d91b32ee4e38eae03b6d1a1a7aa5fd0cf003",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/blast_furnace.png",
+      "size": 1053,
+      "sha256": "88813d46883be0c325578a9d99465c9c670ea54b365a15a91330bf0c96971bfa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/brewing_stand.png",
+      "size": 6415,
+      "sha256": "d1a45957e4016d1cd3cc38a0c8392153765c2f6f617f3ff4713da32aea639b98",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/cartography_table.png",
+      "size": 2707,
+      "sha256": "b0215b1f81a1c4b6bf916cd3a84fc1bfb3154e4f4e4d88c8df3a4a0856f28cd9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/crafter.png",
+      "size": 929,
+      "sha256": "ddf1185f84ebb243938c53013faef145c91e0a44b850ebfec75a228e6bac5c90",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/crafting_table.png",
+      "size": 975,
+      "sha256": "508232fa34bf78c4e76bbecf267dd93a705d95f10602b75be97e91fe52e94ea4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/dispenser.png",
+      "size": 873,
+      "sha256": "efb0c2bce57bcf659b25f716b600a1fd08f1cc73cd82c504f7bcf2bd80c9493d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/enchanting_table.png",
+      "size": 2792,
+      "sha256": "22fafb2a216f18946147cd745bf66060ed5e3087ccf3b2a95b4c526ba80dde06",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/furnace.png",
+      "size": 1053,
+      "sha256": "88813d46883be0c325578a9d99465c9c670ea54b365a15a91330bf0c96971bfa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/generic_54.png",
+      "size": 1015,
+      "sha256": "079077eff856b952a3ee6b38a0fb95325d25377a3c3ef733515dcf18269fca74",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/grindstone.png",
+      "size": 2723,
+      "sha256": "93c7567a3950baeee93c2c311015408422ba3b7a2810f41f10bdba4ae140e236",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/hopper.png",
+      "size": 786,
+      "sha256": "a1c6f9d07a3106d1d6ed1032c2e7a13add57bead67ccf255ced9ac054d467e98",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/horse.png",
+      "size": 1052,
+      "sha256": "7c73d455c6bf99fc498da69fa839acb7cbc01859706684225bbe3c0fe0f0787c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/inventory.png",
+      "size": 1020,
+      "sha256": "af350e358766006006c57ec24788a8afa6e6884d3e7adabd6616f560d3148963",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/loom.png",
+      "size": 1024,
+      "sha256": "7feacec792b175096b9b8eae46b5fb17a57541b43c872ac05d5bfe69a2b23b88",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/shulker_box.png",
+      "size": 1015,
+      "sha256": "079077eff856b952a3ee6b38a0fb95325d25377a3c3ef733515dcf18269fca74",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/smithing.png",
+      "size": 1018,
+      "sha256": "b366ba807c4261e7c423fae98f7e40bc0d8653ebb36640b03b48e4e6df25d38d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/smoker.png",
+      "size": 1053,
+      "sha256": "88813d46883be0c325578a9d99465c9c670ea54b365a15a91330bf0c96971bfa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/stonecutter.png",
+      "size": 1084,
+      "sha256": "ed13e92b2b116dfac54c3cbbb9020794da69cd1a0f3ac3fecd2c1d512ea9fa8a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/villager.png",
+      "size": 1545,
+      "sha256": "b72c093113e48d51fa9529a081f646929262dfa391946d60a998f3835b8082df",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/container/villager2.png",
+      "size": 1763,
+      "sha256": "9de02689265b6adec77b423de605d311d38ee57e8c38fafca0d7ce59f9edfee0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/footer_separator.png",
+      "size": 81,
+      "sha256": "d809f63fa811bd494463de6242783471ea54aa84d46285e8b1a61f1622bffbb9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/header_separator.png",
+      "size": 80,
+      "sha256": "baf4ed75d5518012cb4b6b160edee9fa802ff97a89b150aa41438154baff0c81",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/inworld_menu_background.png",
+      "size": 198,
+      "sha256": "8a72e9b85d3ea0a20258278546c61477d4397958a3fd494cd4f4a256af4911ac",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/menu_background.png",
+      "size": 196,
+      "sha256": "c7b79e0c96d1e11c04d5471cec4aaeb69a41377096c8e2f8aa4d034e1ccddc82",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/recipe_book.png",
+      "size": 830,
+      "sha256": "637d1d3d9115a5d003616e16260b128e01a2b28e4e96bba22e47f686fdc38b94",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/anvil/error.png",
+      "size": 134,
+      "sha256": "486710f81448685487aa254e1565ebe80e2024682e9ef29627ed2c0aac1478e4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/anvil/text_field_disabled.png",
+      "size": 133,
+      "sha256": "edd4fe36306c2e5e10fddaddceb32a427c1dc8fc0aee067b48046ea3fa85408e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/anvil/text_field.png",
+      "size": 138,
+      "sha256": "fc1d4bf27495ae70f00651f3d5bc0450b4fa67962c1517d102d4644da204f741",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/beacon/button_disabled.png",
+      "size": 131,
+      "sha256": "b15ccd35cb5d13e491e3a19c92c3fdeed42ea6a436c174487ae6b38b53ab8d6a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/beacon/button_highlighted.png",
+      "size": 135,
+      "sha256": "218c6b346d0831e91669d8c9bc04a2e196136778c3c585a5153195daf19bee64",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/beacon/button_selected.png",
+      "size": 135,
+      "sha256": "faf84a2568b349c0d46551b650b17fe36fbcaec17044c34e0329bf111d2bf614",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/beacon/button.png",
+      "size": 135,
+      "sha256": "b3ea59420f0c8264920370f6bdaf9d51e517067f0741a13d7e368cb0b52025aa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/blast_furnace/burn_progress.png",
+      "size": 130,
+      "sha256": "dd2598c9ddfa8282a422fcdfe622b45e2f2a72234e285f1303e8cd315a749007",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/blast_furnace/lit_progress.png",
+      "size": 110,
+      "sha256": "21fcac84771cce59e386ac5cd053ab812567807b4a70fea71eac039e5d3dba1d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/brewing_stand/brew_progress.png",
+      "size": 120,
+      "sha256": "ffc29e173a4251ba90f060f6df91f9d45d6bfc5d80e039fddacd052ef7f3c715",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/brewing_stand/bubbles.png",
+      "size": 109,
+      "sha256": "28402afb0f1edb6fa8c92d779781ed58b6d5a5ceb37a3d7abcaa757d0561a529",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/brewing_stand/fuel_length.png",
+      "size": 88,
+      "sha256": "0d202ee585dfe3ac616aeb8f9ca721d1eff4239826614bd4aca1bcd6735745c2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/crafter/disabled_slot.png",
+      "size": 203,
+      "sha256": "abe274eac420de6563b54be7a695b57967d282241c08c8d61a9344a7fbad2ea9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/crafter/powered_redstone.png",
+      "size": 133,
+      "sha256": "b86abb420e1100ce21df9006d5e319623bd6c7e19aa86cedfa00a525673d4aa2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/crafter/unpowered_redstone.png",
+      "size": 133,
+      "sha256": "7b5aa64cef006d6606925c298665b733793a04bd34cc3b364cb2787fe6d533ff",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_disabled.png",
+      "size": 144,
+      "sha256": "f2de4ac2e8b06387c60fa02b0a9e34c26cfc6c3178ec3b14f4d69a243953a889",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot_highlighted.png",
+      "size": 148,
+      "sha256": "b8080b1b505b9d04273f30a7c53532251566cdf4fc186310af9fdd9fc259a959",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/enchanting_table/enchantment_slot.png",
+      "size": 145,
+      "sha256": "01db001a26d88b30dcc18fa85361c7c5800697e775bb41d166c445ce942fd7b2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/furnace/burn_progress.png",
+      "size": 130,
+      "sha256": "dd2598c9ddfa8282a422fcdfe622b45e2f2a72234e285f1303e8cd315a749007",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/furnace/lit_progress.png",
+      "size": 110,
+      "sha256": "21fcac84771cce59e386ac5cd053ab812567807b4a70fea71eac039e5d3dba1d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/grindstone/error.png",
+      "size": 134,
+      "sha256": "486710f81448685487aa254e1565ebe80e2024682e9ef29627ed2c0aac1478e4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/loom/error.png",
+      "size": 203,
+      "sha256": "44c416773c15990e8463c8a6d852ca75cb00a5ea24edeed794676e86e4c4d9c1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/loom/pattern_highlighted.png",
       "size": 107,
-      "sha256": "87901e50092d9111b62dc00f68f7dcc265822f7d18c80ca14119cfdfb7f53fcf",
+      "sha256": "b58349ff86bd884b98d9375d4d635db4054dd40b504847309a820d941aba5431",
       "policy": "sync"
     },
     {
-      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/boss_bar/yellow_background.png",
-      "size": 122,
-      "sha256": "e8ce33ae1994747a5e452b0767a99e5549308773b75a10c9a1c13b5b927f2621",
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/loom/pattern_selected.png",
+      "size": 107,
+      "sha256": "03de6d3fd1b4978b6b78cf7386ee66dfc74f166019d431fa3ba21cfcb865db96",
       "policy": "sync"
     },
     {
-      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/boss_bar/yellow_progress.png",
-      "size": 108,
-      "sha256": "7dbf04ce27373c37cca761d8495ece9a96b62514e016e53677ad05c11618e9bc",
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/loom/pattern.png",
+      "size": 107,
+      "sha256": "6f18c87120d0126ddcd2c35635c9e1706e86b3f852dce358828ab0e79d56d7c8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/loom/scroller_disabled.png",
+      "size": 101,
+      "sha256": "a31ca25abf0d8a680edb00e7a0e6099c7589c80a1d072ba5a019a0787f28b7cb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/loom/scroller.png",
+      "size": 113,
+      "sha256": "5c191504e020bbe18dc469fb3be0ce1624270bde01a0ac6b5d5719597171f153",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/slot.png",
+      "size": 109,
+      "sha256": "3d67fb343a6255a2b26bb600758f8f5e4d50f08acd94fe5222fd53393be4fdc9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/smithing/error.png",
+      "size": 134,
+      "sha256": "486710f81448685487aa254e1565ebe80e2024682e9ef29627ed2c0aac1478e4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/smoker/burn_progress.png",
+      "size": 130,
+      "sha256": "dd2598c9ddfa8282a422fcdfe622b45e2f2a72234e285f1303e8cd315a749007",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/smoker/lit_progress.png",
+      "size": 110,
+      "sha256": "21fcac84771cce59e386ac5cd053ab812567807b4a70fea71eac039e5d3dba1d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_highlighted.png",
+      "size": 111,
+      "sha256": "635db3ce50bca767db02fb8ee0512183e6429bb584c90abfbf64585f6f71f6c2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe_selected.png",
+      "size": 112,
+      "sha256": "1454ab8996178eeb761463e495fcb7a549d7be2be913746546722506f1973284",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/stonecutter/recipe.png",
+      "size": 112,
+      "sha256": "e1aba2ff69918bcfd7ed31faf72f9c8140b015c9a8e415c495e9bc0d3d96a444",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller_disabled.png",
+      "size": 101,
+      "sha256": "a31ca25abf0d8a680edb00e7a0e6099c7589c80a1d072ba5a019a0787f28b7cb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/stonecutter/scroller.png",
+      "size": 113,
+      "sha256": "5c191504e020bbe18dc469fb3be0ce1624270bde01a0ac6b5d5719597171f153",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/experience_bar_background.png",
+      "size": 112,
+      "sha256": "c2f946f4f7e8f8c2cd93f31026c53c79613ba44dd8a466f833de6767b3aeb72b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/experience_bar_current.png",
+      "size": 102,
+      "sha256": "ee19d9a71fa6fbbd3f7edeb68c16ed41c1c3c5ee2be297a20040fc651e01dbf1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/experience_bar_result.png",
+      "size": 102,
+      "sha256": "af35d53576fef72c2f56994446a202519670a780cdef9e7f35f58793beb1df4a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/out_of_stock.png",
+      "size": 135,
+      "sha256": "93dc396c84e468e0ac2033a6d40fad87b049aeeba63d809f88e551d82ffc6440",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/scroller_disabled.png",
+      "size": 101,
+      "sha256": "cb5f5876787d8ac555a92287c6605408f61780e0d9cd062d77b7a4f4068310bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/scroller.png",
+      "size": 113,
+      "sha256": "f6f3d9043caa396a8d7093f4a4c5f0c6014b91178fb2fa666330aaef3be2a644",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/trade_arrow_out_of_stock.png",
+      "size": 95,
+      "sha256": "832d0f1ef5eb54fb8ad02b67f0373b1f28c5214c18ab6a716da7c9b5c286bded",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/container/villager/trade_arrow.png",
+      "size": 96,
+      "sha256": "c888d6c17ef096d008bba5221440b5b25e67fec851af11f7b7779933a386d01a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/air_bursting.png",
+      "size": 124,
+      "sha256": "cb1912d3d48a7b9efbf13277c05ea45d44780ad06adb09fe5d971aab3e750604",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/air.png",
+      "size": 129,
+      "sha256": "49d98771bf153996b1ad7b9417acd980b58cccce3a20d9c2f0442f7bc17d51f3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_background.png",
+      "size": 90,
+      "sha256": "a7dd9f05b1e1ff08530507663c731e4c7772b64c71392219ae3cbdc3e08544b2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_full.png",
+      "size": 202,
+      "sha256": "ca8e9e0d5e38c0e3033d9c493decb2455b73c8b33e13d6d748708c3f4bb034f5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/crosshair_attack_indicator_progress.png",
+      "size": 176,
+      "sha256": "29b75ec241185ab2315f26bed9c288e2e208d7afc9079bb5eb697e48fa459e46",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/crosshair.png",
+      "size": 198,
+      "sha256": "730069b810b39a53942ee37f3f4aa26e3042e6413680bdf5cdfc711ba4ddd887",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/effect_background_ambient.png",
+      "size": 139,
+      "sha256": "7112612417254f111483afe548d42371d8d969781fe731b8c3abc1f2134292be",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/effect_background.png",
+      "size": 133,
+      "sha256": "546bcb2ef33ab1c187d7e1ef31c99d0c384748bb1e23c1648e51197765905c7c",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png",
-      "size": 122,
-      "sha256": "0d350bd890ff03762ec614ab6cbd2461618ad0d74e9f1755282ed3c088246035",
+      "size": 120,
+      "sha256": "9dc7b5b86ff13838052ec6086045f987f6aebaf903da102cb64a578187fa83ab",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png",
-      "size": 184,
-      "sha256": "8439072ae4dd9aeda744d6399bbb4d3609f96faaa2963f8ac2c8464e7ee267ad",
+      "size": 167,
+      "sha256": "3c50f89466f5efb1f57961bbcbd1f9f750f038ba647c827abffc6c980cddd658",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/food_empty_hunger.png",
+      "size": 114,
+      "sha256": "75dab6bf1ef4f3e441e82990dd089a977d9c7095ee068464edbd27809c560e31",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/food_empty.png",
+      "size": 113,
+      "sha256": "82c8ae2e6e347ae784d8ca7587617ccde2d67f832a6c5a2995fb0052f0a45e60",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/food_half_hunger.png",
+      "size": 208,
+      "sha256": "45e7ccba47f56d4c2af905a350a1a8ee5b9b82db4c5b45baed014429d6aa4ac4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full_blinking.png",
+      "size": 115,
+      "sha256": "b052942e6992f2d5554d092245004c29c7ed81473174cc48394c0f02c3b8632b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_full.png",
+      "size": 115,
+      "sha256": "b052942e6992f2d5554d092245004c29c7ed81473174cc48394c0f02c3b8632b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half_blinking.png",
+      "size": 114,
+      "sha256": "590f3fe3d3f69bffe1feed59c37ee41d40705c735f4fab70c69177bfc0fdc800",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_half.png",
+      "size": 114,
+      "sha256": "590f3fe3d3f69bffe1feed59c37ee41d40705c735f4fab70c69177bfc0fdc800",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full_blinking.png",
+      "size": 117,
+      "sha256": "a2f1bc2fba9d0d346fd5c169d3a96f66a7061fe603715b59674289780b6bc8ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_full.png",
+      "size": 117,
+      "sha256": "a2f1bc2fba9d0d346fd5c169d3a96f66a7061fe603715b59674289780b6bc8ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half_blinking.png",
+      "size": 121,
+      "sha256": "885d7fa1c7e9bd8749265d78dc441fd14d80e0cbd4f7095dd3ae0516f01c2b4b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/absorbing_hardcore_half.png",
+      "size": 121,
+      "sha256": "885d7fa1c7e9bd8749265d78dc441fd14d80e0cbd4f7095dd3ae0516f01c2b4b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/container_blinking.png",
+      "size": 110,
+      "sha256": "74b1b66fdb25190ebfbef0ffc9e152f6cfa85faa07c0284e2578c031b8e0fdca",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/container_hardcore_blinking.png",
+      "size": 110,
+      "sha256": "74b1b66fdb25190ebfbef0ffc9e152f6cfa85faa07c0284e2578c031b8e0fdca",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/container_hardcore.png",
+      "size": 108,
+      "sha256": "5dad1a14187bf035d1cd56a5477f162e8f3baadeccadcc20e11f58db5a26ac0f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/container.png",
+      "size": 108,
+      "sha256": "5dad1a14187bf035d1cd56a5477f162e8f3baadeccadcc20e11f58db5a26ac0f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_full_blinking.png",
+      "size": 146,
+      "sha256": "4df8a7390c6a298ada96b34f890dfa71f25483d569a28e8a9abe7a41b1b83672",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_full.png",
+      "size": 146,
+      "sha256": "4df8a7390c6a298ada96b34f890dfa71f25483d569a28e8a9abe7a41b1b83672",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_half_blinking.png",
+      "size": 135,
+      "sha256": "0c4a9bacc30e51ab378090a4955e2876e3390510c474aa6aa5884b40489e9f14",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_half.png",
+      "size": 135,
+      "sha256": "0c4a9bacc30e51ab378090a4955e2876e3390510c474aa6aa5884b40489e9f14",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full_blinking.png",
+      "size": 147,
+      "sha256": "ce32972a4faa07f34b204867a05493bbb567ab25656fc4bf68c664e5ae985a02",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_full.png",
+      "size": 147,
+      "sha256": "ce32972a4faa07f34b204867a05493bbb567ab25656fc4bf68c664e5ae985a02",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half_blinking.png",
+      "size": 136,
+      "sha256": "cbf5be9c7adaa728cf23d61922ead0b4d534317e3e4276eed5eec649ab6b4a47",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/frozen_hardcore_half.png",
+      "size": 136,
+      "sha256": "cbf5be9c7adaa728cf23d61922ead0b4d534317e3e4276eed5eec649ab6b4a47",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/full_blinking.png",
+      "size": 201,
+      "sha256": "1e6fe8ebb27fbe0e8aa168c8a95791952c961053241a77dca963f1ae332ef63c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/full.png",
+      "size": 192,
+      "sha256": "c7abf0e502c51802c2758ece1846025e229fb338c6ef8f6196ffeef607ae68ea",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/half_blinking.png",
+      "size": 182,
+      "sha256": "eeb7c3b4f64de6113f0d2eb3ce7ee50c327fd43fa1b7b950eca220f4b6c74f1d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/half.png",
+      "size": 180,
+      "sha256": "a487802df931294dd5b9c3da28764446d5ffd93de2c798ccde26b85580e3cd80",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full_blinking.png",
+      "size": 207,
+      "sha256": "25e1bd9d0cf401fc3e30f4b192205e75ce66a75484b9c5ce52384053f5608be9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_full.png",
+      "size": 196,
+      "sha256": "2671582930a6c5c242cd810187fa8617eaf6c8a38c66dae2a27c1d3245edad17",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half_blinking.png",
+      "size": 198,
+      "sha256": "f239e126a5b48a4ceab75c4f19f9649ccc2b74e62bd65d56e4aed1bdb5ecad3b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/hardcore_half.png",
+      "size": 188,
+      "sha256": "49305b5019990f2017831eb684aeaaa0cb4adde662a72f8d996af2e29ece5284",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full_blinking.png",
+      "size": 117,
+      "sha256": "f171cc405ad7a4c8ac03434153dcc27b010c0af34a5fcdb25e3960305b149749",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_full.png",
+      "size": 125,
+      "sha256": "ddf5f87cc68e5ea7a34e5ffc6f73508ab5d2b157b7944af2c1005c872562a90a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half_blinking.png",
+      "size": 116,
+      "sha256": "c69e12ed0091efe83064066afb447d1c28950f02b8f466a1280b2c06eba0789b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_half.png",
+      "size": 124,
+      "sha256": "4a37cb1b9ea296bebf20ae6b85bdcc27fd7768627b1bd00857f6f02a0ddc858f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full_blinking.png",
+      "size": 122,
+      "sha256": "d9c02e853caff61077e5bd78ab6c4a94211d94cb18763fc33627fc39fae94488",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_full.png",
+      "size": 128,
+      "sha256": "d80f3e87ec43cd089c8a0cecfbf4f4ac142351df847a2f3b35a34db91b11ef40",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half_blinking.png",
+      "size": 121,
+      "sha256": "84187d3a6d8bf29255af1124fb3c36db1ac222bbb0e619b65d507ae733ce6280",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/poisoned_hardcore_half.png",
+      "size": 122,
+      "sha256": "5f4ca40c108b5092a5c8106e1a6ef19c96cae07ba6531fee4c7478a69aa527a8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_container.png",
+      "size": 108,
+      "sha256": "5dad1a14187bf035d1cd56a5477f162e8f3baadeccadcc20e11f58db5a26ac0f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_full.png",
+      "size": 132,
+      "sha256": "b9f3bbe1967be4b7bdfc22451fe7bd36af7194cc631d0c0f744c9fb9154501c4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/vehicle_half.png",
+      "size": 121,
+      "sha256": "d6b35ac423f5f9f434f759dbd40c241035635a63d6c6bc075349ab7f98826d7e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_full_blinking.png",
+      "size": 125,
+      "sha256": "6663d0fa2ef887ee36d70fd072816fafabf010dfa685c6f0d4656ea582985e83",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_full.png",
+      "size": 143,
+      "sha256": "f05f52e7daef34dd4a2034d1dbb79fa2ef1da03cbb74862fa8738c6817918641",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_half_blinking.png",
+      "size": 122,
+      "sha256": "cb9f72fdf9752749fd9a61509ac33011d10cc748c0140f8b38e3220963980356",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_half.png",
+      "size": 132,
+      "sha256": "2d2448d52158bf0e4db9d8baa9285bf2ca419f7d297cbd16bc740d31c5931c57",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full_blinking.png",
+      "size": 128,
+      "sha256": "a2885bab443d763d45f13c9c16c3f1d70fb2dea3cdf02cd7af03ddbbc61f28e3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_full.png",
+      "size": 137,
+      "sha256": "fe8ef22ee5a0cd1a71fc3bd5f83916d453a1cfc569bc4c163cd970ac41ee5b33",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half_blinking.png",
+      "size": 122,
+      "sha256": "3b416aa26fbabb9aebeee9628515d32641611937fb0d10b2b9f8deb89089066e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/heart/withered_hardcore_half.png",
+      "size": 128,
+      "sha256": "1b17fce8cd7d4bd97c3af748301eb91e96856ac1a585e2b53945f304d87138b4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_background.png",
+      "size": 166,
+      "sha256": "c4f13fbe763e279cdb8323d987503978e49183a5d7e64a20744eed98a02439af",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/hotbar_attack_indicator_progress.png",
+      "size": 234,
+      "sha256": "0c1eb597527ee7affef79e4122aafea3095ca12f935817f302300e56389f6faf",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png",
-      "size": 131,
-      "sha256": "491ef4dc4f89a412d7dc5beee3a72fed7d00ba297219b0992619c1291e2a814b",
+      "size": 155,
+      "sha256": "694b9ec4b52bf4d83c0e065393222b8d611e1291d93979ff173a70c37b668784",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png",
-      "size": 121,
-      "sha256": "31d0cd9459342041b5451a132742f3596f9a3b34f00ca220623454499b3efbe8",
+      "size": 148,
+      "sha256": "ecb02e8be211686952e22e34303f4dfdb26f412baecc9f84bf963aeea36c444b",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png",
-      "size": 114,
-      "sha256": "f19c22aeba113d3afa6b40d1b904454f557f2cbd23ea4b55bc1c9d2281e63fad",
+      "size": 163,
+      "sha256": "1cce996a117a8e0ea43a2b4222726c6d6a3210c078e2c8ca2f819dcbfeec2443",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/hotbar.png",
-      "size": 188,
-      "sha256": "05b8a951e17b73281dfc6b00f134518eecf6b6a41da4d7788e40ec81c2bc2405",
+      "size": 222,
+      "sha256": "c2d09b19d8cebb4d6133c657fca03d40858a1d28ad44cd2c6e6a853b98691035",
       "policy": "sync"
     },
     {
-      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/toast/advancement.png",
-      "size": 209,
-      "sha256": "6fce58b6fb2133802349b90b4cb132052a24a27ecdc8aecf9660418011a990e3",
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/jump_bar_background.png",
+      "size": 251,
+      "sha256": "18b780a8b81182b8e957af348d971e63a2574fa4e397b9a38a92c9857ddcc1dd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/jump_bar_progress.png",
+      "size": 1383,
+      "sha256": "f99fe04557b20edd882dc86de6e0af84cab7d84c932f40978a5d2e8eab0ce1ea",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png",
+      "size": 106,
+      "sha256": "4583ad67be083584d075bd28dc125bb2554f65f6a3af1752e78760a7d5cabf9d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/hud/locator_bar_background.png.mcmeta",
+      "size": 226,
+      "sha256": "e48ea166b299a5c46ac88e9807ea01238fed54089e3db21c2580713bbf5ae105",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/draft_report.png",
+      "size": 228,
+      "sha256": "7fbdc1e14a8f0d8585ce29f1ac9a479a7a9701d1480a03094c1fb048c3003a46",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/ping_1.png",
+      "size": 156,
+      "sha256": "e5b2d1cb387fe7a861addcb688baadf844d6f0a0fe005a26a91a7648ef527987",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/ping_2.png",
+      "size": 164,
+      "sha256": "e3d41fef73be29a2abe288f93878845fa043ad2cfb82734ae7820a30892e4d71",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/ping_3.png",
+      "size": 177,
+      "sha256": "ee0d4e1e399520717f20406939bda0af2cbdffcff10022213f1de65b07609769",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/ping_4.png",
+      "size": 175,
+      "sha256": "84915bff9cc6bdbe28a106852dfe96be634d51d2ecc31a9ded47ed4e786aad01",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/ping_5.png",
+      "size": 144,
+      "sha256": "01ca0078fa743bd0bf961a2f14d4460557fecd785cfd76332aa1cbd6e45af2a1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/ping_unknown.png",
+      "size": 215,
+      "sha256": "38221e2acf3bb2c264df194305c24105d5918f6a75a5b06e2c0a9561d910f13d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/icon/search.png",
+      "size": 262,
+      "sha256": "31ef36abd137d87b864f61f780cb97c356ed15601eeb66e747956245e5755d35",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/tooltip/background.png",
+      "size": 230,
+      "sha256": "f1a7b761accaa82521262762a85dba442dd8df2a6d1556fe4abc9944cae0098b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/tooltip/background.png.mcmeta",
+      "size": 139,
+      "sha256": "d6173381abde98147b5d60cab39def8f1cb61c4128a8b3be1dec032b41b48991",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/tooltip/frame.png",
+      "size": 342,
+      "sha256": "d257444c94cc60afb0851ffa04e58058d37508410bfe398c6ab1addcb818a629",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/tooltip/frame.png.mcmeta",
+      "size": 170,
+      "sha256": "3935ea6cc0449a70cd5b1427625058945e9ede8be42bd3ab6c8ce0742dee1b83",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/button_disabled.png",
-      "size": 188,
-      "sha256": "99282aee3b75a687692cf34d7cec19f03b3be1af0f7ff654fd7ccc607081cac2",
+      "size": 153,
+      "sha256": "44bb69dc8f3c136d46de9d7f1f239b88cfb4ac6593cc1977002607f816277740",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta",
-      "size": 136,
-      "sha256": "d62948d65c6aa5e4f64917adf739d34f5ceabce74f8cf14480d3f7156c58e00d",
+      "size": 138,
+      "sha256": "68419f967ef77ff4de9dc09f620c262599b2aba45e714c0e83a66c1b319686d3",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png",
-      "size": 184,
-      "sha256": "25a7a167994fb74399c708abe8a87fe0dfc8cba144c29ccb224e38114fe3673b",
+      "size": 159,
+      "sha256": "a1a403c63105918fd2cb84f294edd47ae6303d7507f945426321d335cb6c729b",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta",
-      "size": 136,
-      "sha256": "b61206aae2becf758b9adb2cee4d6b78ec2cdefb341adfab6112385addda10b0",
+      "size": 138,
+      "sha256": "68419f967ef77ff4de9dc09f620c262599b2aba45e714c0e83a66c1b319686d3",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/button.png",
-      "size": 187,
-      "sha256": "3ddeea5147629f9208c526cb9e76d06e73b8d405d5b50ea71e6a1713f85c9f94",
+      "size": 157,
+      "sha256": "550c479c73aa9cf20dd7fa8fa563fe544deeecaa918bb5fdb84e471942609e63",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta",
+      "size": 138,
+      "sha256": "68419f967ef77ff4de9dc09f620c262599b2aba45e714c0e83a66c1b319686d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png",
+      "size": 132,
+      "sha256": "1ead31daa133a47ebcb2ed89b902d4c4d55afe42236a2f0c625b40f3d4ae6a8a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png",
+      "size": 199,
+      "sha256": "b1d72062b149c78b8a3d765c7cf7c884167796efe283a01a96f5f29841d9b703",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png",
+      "size": 199,
+      "sha256": "07cb70ff7163f620f98378d5d5dd02fed246d537a03fa6894947cd8e1fdbc443",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/checkbox.png",
+      "size": 132,
+      "sha256": "e5940c7e3cc622af91ccce6b6ea7fafd84388351916f5f7149c906911443d8da",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/scroller_background.png",
+      "size": 102,
+      "sha256": "fa2e8526d85a09c3c32a1e62ec839acd6b09daa0e8666671f21b5181cd284016",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/scroller_background.png.mcmeta",
       "size": 136,
-      "sha256": "b61206aae2becf758b9adb2cee4d6b78ec2cdefb341adfab6112385addda10b0",
+      "sha256": "9f78eb8fd5e7028d7fb539ef68e1ec1b3afa23233feb657894f9f522c1b36e2c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/scroller.png",
+      "size": 114,
+      "sha256": "00b1ef81f557c8b1cd0d4779091be67c01aa6f2c55c895e89991140b2fa79f67",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/scroller.png.mcmeta",
+      "size": 136,
+      "sha256": "9f78eb8fd5e7028d7fb539ef68e1ec1b3afa23233feb657894f9f522c1b36e2c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png",
+      "size": 123,
+      "sha256": "42364cc01fd5ce7ed53624c5841c06ddd50bb67bade37bb5b54b02fdbaf83e58",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta",
+      "size": 226,
+      "sha256": "a2571b8a5fcc98d952392ef09a7938044150f583d79ce4834b2e2a6dd7fa4bfc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider_handle.png",
+      "size": 123,
+      "sha256": "351518c4a2e39cca048e49f5705840131f1a256e8fc2795d59dfa27ea3d0a4cc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta",
+      "size": 226,
+      "sha256": "a2571b8a5fcc98d952392ef09a7938044150f583d79ce4834b2e2a6dd7fa4bfc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png",
+      "size": 155,
+      "sha256": "8aaa26fb879d08fd2271c68e33385a45e63b9dfa51714c3b85613c987d18e6e9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta",
+      "size": 138,
+      "sha256": "2090fd7fe51edfca5f9ff8a3d10075890daa93152949f9da731f0b6cd692276e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider.png",
+      "size": 150,
+      "sha256": "ece1a54448d75ef181dcb3fee2784bf73e7ffcca515181d85452109831053718",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta",
+      "size": 138,
+      "sha256": "2090fd7fe51edfca5f9ff8a3d10075890daa93152949f9da731f0b6cd692276e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png",
+      "size": 152,
+      "sha256": "6ab8b6e2f1d1ccaf88ab3c5efba6c0fe70b66afa80ef1e505f580de3aced450a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png.mcmeta",
+      "size": 138,
+      "sha256": "2090fd7fe51edfca5f9ff8a3d10075890daa93152949f9da731f0b6cd692276e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/text_field.png",
+      "size": 152,
+      "sha256": "42293278521af3b1df5796da6c641aeb32415126b568feb5f2609a87cdbb08b7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/sprites/widget/text_field.png.mcmeta",
+      "size": 138,
+      "sha256": "2090fd7fe51edfca5f9ff8a3d10075890daa93152949f9da731f0b6cd692276e",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/title/background/panorama_0.png",
-      "size": 418660,
-      "sha256": "3332a831d7b8f647343ecc57e36adac03de9ab084d834b8df26d0a0d80c6229f",
+      "size": 41816,
+      "sha256": "010f6316c569ae1816f3b35695ab0322c7c2610eb169e84e91a2b4887bd55874",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/title/background/panorama_1.png",
-      "size": 392050,
-      "sha256": "5aab84d3d7013c9a30fc7e491a836eccb29f07687e8504c287328f7c954bcfc5",
+      "size": 42289,
+      "sha256": "daf375eaeb673cb915c9e7557cea88a54e284523127e3a0dcf478316d8b3e04b",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/title/background/panorama_2.png",
-      "size": 418432,
-      "sha256": "650052a170b4a958f4a059b70e1eefd56874addb3873db1096f50e440cd1de4b",
+      "size": 41904,
+      "sha256": "fdded9827b6ec21c1d88aa3bbbc43f38f8e072fe7733978868da67746e7cc3cd",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/title/background/panorama_3.png",
-      "size": 392406,
-      "sha256": "227dba23fc81c7739e6330eefb117874a616b1bbfa657de0c357be03a1adc475",
+      "size": 42811,
+      "sha256": "d6925eea89eb5fcdb2bcd308c222062ca36155ed6852457bde5557cac0caadb7",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/title/background/panorama_4.png",
-      "size": 1492,
-      "sha256": "bd7ed8d254280efc81684b93dcb35f15b17fbc31ccdb07711e82bb1787e39134",
+      "size": 47759,
+      "sha256": "64f9463fc8d127aec83c457f967a2ad0b2c61f7012617e0940de3c9898584d8c",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/title/background/panorama_5.png",
-      "size": 1492,
-      "sha256": "33c571f16f058b6391fefd5ffbe184cc905eb167d0de7f811813731a07d8fbc0",
+      "size": 47545,
+      "sha256": "34a2ab68fb006d24cbbdc00c144d7d4cb43c3c96c237defdf7ff62863226be08",
       "policy": "sync"
     },
     {
-      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/title/background/panorama_overlay.png",
-      "size": 161,
-      "sha256": "8da4e50471603e7506f6a22f2d2468527b6e084aaced8752dcf95a5bd5bf57ea",
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/gui/widgets.png",
+      "size": 688,
+      "sha256": "754ee2f8a7b3037c73c5af3108cfd52c271aaf15f41ce9c74a4be63a4580fa0a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/apple.png",
+      "size": 310,
+      "sha256": "6e1cbf633facbc7a5b575fcd9e33660ffc9506f421dfa43011935bec188490cb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/apple.png.mcmeta",
+      "size": 73,
+      "sha256": "e6b3806b0d2638b597afe056bf354a9222d7c03326b05d01250860963e0aaf5f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/bow_pulling_0.png",
+      "size": 403,
+      "sha256": "9a2bf632e2afd050eeed37043b337406af6dfcbc47e168725a1097775c0e5096",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/bow_pulling_1.png",
+      "size": 413,
+      "sha256": "31a46e4e6c3c2b83ad4cdae328c87da37d0c8ed83c011e2937a250a0a7b5756c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/bow_pulling_2.png",
+      "size": 385,
+      "sha256": "15f90085478fb448cc17754e5ce1bdb3e849f6cebe237055e6849098303cea3b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/bow.png",
+      "size": 352,
+      "sha256": "9b97eefc40f31d319cc13ade8e8509394cb76122f060a132b9d279a45aa47f0f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/broken_elytra.png",
+      "size": 558,
+      "sha256": "d9c554391248d89002ad707f8ddd2057fc4a2428c73a68406895a6b7c49623b4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/copper_ingot.png",
+      "size": 2618,
+      "sha256": "dd4f9ddddb866ca57bee9868dde8e8851e052958045ab7ac765221b2a8517aa3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/copper_ingot.png.mcmeta",
+      "size": 321,
+      "sha256": "0bb371dee481ce5e9b5b44477c33a4503d097ab4bad5aa968291e91a290b6d32",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/crossbow_arrow.png",
+      "size": 476,
+      "sha256": "7bfc42bd57257d3e9b6739978f46386b801b3db7712ec95fdfd397edcea49929",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/crossbow_pulling_0.png",
+      "size": 520,
+      "sha256": "128d2a5594b3c8e950eda59b64fc7d9686a9b04f26d957b9058dd6d741c39e44",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/crossbow_pulling_1.png",
+      "size": 503,
+      "sha256": "aa522b854ef733211a56a5999cad802fbafa7013f3062fb8e9b05c56ff379c23",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/crossbow_pulling_2.png",
+      "size": 463,
+      "sha256": "e15747ef8164716c4d7e18b4caff7101d750649b618e655d6a92ec3dfb3cd726",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/crossbow_standby.png",
+      "size": 505,
+      "sha256": "6116a12ef19a9444043da07b7a706aa6b0e8143ff6e3a392c4c6cd5afd30e2e3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/dark_oak_boat.png",
+      "size": 446,
+      "sha256": "3e775ff69448c6ac503cd7be98c6cfa9ba138ad6105e8e72b85ee8920a1589e3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/dazzler.png",
+      "size": 965,
+      "sha256": "858a8e1f534ab517278b4bd02d240531853907769c59ce031c632f6aabbbb624",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond_axe.png",
+      "size": 340,
+      "sha256": "a54ec02167b242e579614cb16380910cf730e9b3e38e1a91304a32820709b912",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond_boots.png",
+      "size": 233,
+      "sha256": "20b82416f65339e37298185132cb19cf121d4bebecc74df89ffa57fdcd88d4c9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond_chestplate.png",
+      "size": 359,
+      "sha256": "870e49cc642b229371a87cd575d24bea01468b62894aac2ef9820441a59f8dce",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond_helmet.png",
+      "size": 263,
+      "sha256": "d3f77dd32d64e5e766cfcebb0d0b43c8fa1278a8ac5f7a98f49f9866fb26dae0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond_leggings.png",
+      "size": 239,
+      "sha256": "b76b8c7146ea1c3038e53d7c32479fe5331b5089ea6809e9c00ad5cffa12209a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond_pickaxe.png",
+      "size": 265,
+      "sha256": "47557ff0f9a3a0605f017b018a28ae867ba522251bfdb2ad45c3219fbbf1641a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond_sword.png",
+      "size": 328,
+      "sha256": "fdbe4a5204804a5938e3736d544a045b2179252700a277d2d932658b4f53e42f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond.png",
+      "size": 510,
+      "sha256": "29d84641c21c7663aa3e563308b85910c700baa571da1839231e725421469695",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/diamond.png.mcmeta",
+      "size": 47,
+      "sha256": "20a0d900f22443cd6816b07e2f6ab56a33e00759fb121420c0694020fca61e0c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/echo_shard.png",
+      "size": 359,
+      "sha256": "903fa5e9de11b3ee5fc6bc916cebef7d55cc5cf74d4808d91882c005aaa1af03",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/echo_shard.png.mcmeta",
+      "size": 47,
+      "sha256": "ca12bdb5b731a77a31f1ede28d6d8fa1ab95c35df761bab00d241a0368f3d562",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/elytra.png",
+      "size": 501,
+      "sha256": "9e5e2dc196917875aa1d0147b111af96a93bd38a319bdb8743c1999e890e54e4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/end_crystal.png",
+      "size": 1152,
+      "sha256": "157193a367a1fc7af9d8d309994ce955a7c7180a6956e4e5e98ac4f0a429dd91",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/ender_eye.png",
+      "size": 1528,
+      "sha256": "62234a2c03f707ebd2e55111f67f3aeec2571ef06aba83dd415c8013590f0af3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/ender_eye.png.mcmeta",
+      "size": 334,
+      "sha256": "50f42b200fe41becb52f0aeb47515795b9aa68d6409ff56f7ff06ec67c573a89",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/ender_pearl.png",
+      "size": 1693,
+      "sha256": "849588d2067592207dad6a074b216b1b0240cbca23d6a01c5b7e806d737651d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/ender_pearl.png.mcmeta",
+      "size": 312,
+      "sha256": "d652aa9eb5b05856ed352d9a71eec5f371b4b494c7735be6744fe62a54f18b3d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/experience_bottle.png",
+      "size": 304,
+      "sha256": "943d202395ccdd3bb23cd54a10576d1f66e7bc17f4d2acd88e7d739e3d16a80a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/fire_charge.png",
+      "size": 603,
+      "sha256": "cf7fd4c4dad17055f6699658dd181656bf62b12f4ebbd57e011685e3bd1b4d5e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/fire_charge.png.mcmeta",
+      "size": 47,
+      "sha256": "ca12bdb5b731a77a31f1ede28d6d8fa1ab95c35df761bab00d241a0368f3d562",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/glow_ink_sac.png",
+      "size": 527,
+      "sha256": "cfbcfea4fd49057788451db110b15b83c37624534f40b54d5429d2eab447c782",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/glow_ink_sac.png.mcmeta",
+      "size": 47,
+      "sha256": "20a0d900f22443cd6816b07e2f6ab56a33e00759fb121420c0694020fca61e0c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/glowstone_dust.png",
+      "size": 420,
+      "sha256": "2747b12db543a6f3f5efea5e49323ef222330d71a9e915042225a4f05c742f8d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/glowstone_dust.png.mcmeta",
+      "size": 47,
+      "sha256": "ca12bdb5b731a77a31f1ede28d6d8fa1ab95c35df761bab00d241a0368f3d562",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/heart_of_the_sea.png",
+      "size": 6712,
+      "sha256": "939e996c07e728982593af3ba2ebcff843c5f1fac1e9c7bbd03b94e931961db1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/heart_of_the_sea.png.mcmeta",
+      "size": 329,
+      "sha256": "f2034c0e6a3e4845fa6c7be662f58b1793080b96a0139e5f35e0d2e9d1c24b54",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/iron_axe.png",
+      "size": 371,
+      "sha256": "7e39bd67f9b07b9d31b5ffa50912f78418879363ec9cbfe5f3849c7d1fba6563",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/iron_door.png",
+      "size": 258,
+      "sha256": "d9d2714ae87ff95005df46cee479c01a5207603f11dfe2a33b79703cb44ff8f7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/iron_hoe.png",
+      "size": 325,
+      "sha256": "75e8a96b6dc78291daac2fc4cd976bbf510ce4379280f7f755bcac09da6f8229",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/iron_ingot.png",
+      "size": 2341,
+      "sha256": "10ce3cbda3240e95c0f0f1a22c6a4241f71e373ed31c3d1b3b93821ca0190854",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/iron_ingot.png.mcmeta",
+      "size": 76,
+      "sha256": "1d0c068e1b2536b7fed068083b79975ccdf05937de634ba29c96f1277b337c1e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/iron_pickaxe.png",
+      "size": 286,
+      "sha256": "15154ec2373cb8c95ad65ea7bf247c6f24dff6bd3d5d1c4df8d0a3ae3945537e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/iron_sword.png",
+      "size": 326,
+      "sha256": "10cb9948a1c1732855117331d6c9a5839249e5cec3a2970b3483fbbd9434fefe",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/jungle_boat.png",
+      "size": 437,
+      "sha256": "ab5a1dd4194396f46b2d4709533868218706309edc4ebd03fa3cb7d62c84644d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/jungle_door.png",
+      "size": 215,
+      "sha256": "74aa6427ad24a4e42ccd0aa03d66def842f0cfa2c10e69c31f764f2508e993c6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/mangrove_boat.png",
+      "size": 484,
+      "sha256": "19b886d741c6d9b7c2c5f939e878d08237d277e97ffe4e67c0a121edf908ae0c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/netherite_axe.png",
+      "size": 349,
+      "sha256": "3a66cba2f3295c6773aec8fe8ef759f232b8f282033ca22f128b3722fec6f505",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/netherite_pickaxe.png",
+      "size": 295,
+      "sha256": "bc12b417a09ab2cd4188f9f272d4d0c6d2d97e0365e7bf91b73d280d14180d4d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/netherite_sword.png",
+      "size": 386,
+      "sha256": "0f6a56e7125e145e93fae23e5b55d1e056705f4cfe642839a2764e95f8531051",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/oak_boat.png",
+      "size": 445,
+      "sha256": "206eece440576fb6bf642f2f0e8961cf348b5670d3375215dbe16edded84e7dd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/phantom_membrane.png",
+      "size": 1290,
+      "sha256": "20f005e2929a9153b7ee97a82c8d3dda14a45a4049166ab3755107132d0b9177",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/powder_snow_bucket.png.mcmeta",
+      "size": 70,
+      "sha256": "0d496ec3cee704c343ab0bd9c7ef5ea81690e6e68c298f879e37ae0bc5725358",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/redstone.png",
+      "size": 389,
+      "sha256": "d4e84f4b2d713989f770c71c90cc409cd262fafafa31d5fc67624a263645113d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/redstone.png.mcmeta",
+      "size": 47,
+      "sha256": "ca12bdb5b731a77a31f1ede28d6d8fa1ab95c35df761bab00d241a0368f3d562",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/slime_ball.png",
+      "size": 535,
+      "sha256": "5bff8a4adfe9d0b37e9cef6844cf9de5c72f3663a0e55b3021d2b5c84bccb2eb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/slime_ball.png.mcmeta",
+      "size": 47,
+      "sha256": "20a0d900f22443cd6816b07e2f6ab56a33e00759fb121420c0694020fca61e0c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/soul_campfire.png",
+      "size": 1465,
+      "sha256": "b2cb2b0c693a03748c992981d7ffd36c85d898cc5415079fe143e188039f3690",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/soul_campfire.png.mcmeta",
+      "size": 44,
+      "sha256": "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/spectral_arrow.png",
+      "size": 406,
+      "sha256": "1849c1614beb5afd0cdd50d1f45e54dc9e727f59149464a4347a3ac0d53dc4c8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/spectral_arrow.png.mcmeta",
+      "size": 53,
+      "sha256": "9b461a7a89a8fc34d55afd5a38e9dbd0775fd264a1eb8f9df0799934cced01f9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/spruce_boat.png",
+      "size": 438,
+      "sha256": "dd8443fb8d8a9e62d42d19461529be04e034b0e5108be5b4d8f301b1b64c3a15",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/spruce_door.png",
+      "size": 254,
+      "sha256": "f99495f398398147dd2150ac31c8d8bb7096de1637a85932edb300bd3dd2f6b2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/stone_axe.png",
+      "size": 377,
+      "sha256": "d823e9e2ae576add81e1f9d4bae1d99763a3d924d7af8c249e7a781cbd62c8cb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/stone_pickaxe.png",
+      "size": 283,
+      "sha256": "ed28c9f8ef59eacfdf8a3f46d58c2df93e94e6f5f5ae4846ad03668569dab8d1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/stone_sword.png",
+      "size": 372,
+      "sha256": "8ae0bd9573f504d26fe16a5aaa355145c63e29cdedff016dff6144f73b3c3bb7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/tall_grass.png",
+      "size": 327,
+      "sha256": "954f9acd42422dc086285c214b9b6670bddb4f7fedb1237a4a99488ca42fa34b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/tipped_arrow_base.png",
+      "size": 155,
+      "sha256": "351ce843de15f759bd30f62de7843b100db113bee7ea97a697e0c4f02d87e0f3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/tipped_arrow_head.png",
+      "size": 1065,
+      "sha256": "b9318db3ec65c76486ab6ca2a74bc52a0628969c8d01c6813dd98280598d4f24",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/tipped_arrow_head.png.mcmeta",
+      "size": 65,
+      "sha256": "c0ce4ed2208d5e93591b7993376233a828ba64303cb38239c957e0c74466ae51",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/totem_of_undying.png",
+      "size": 435,
+      "sha256": "02426194116557e2291849157f6ab61a161c86bd3e047b5127fcd0faf60c8d86",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/transparent.png",
+      "size": 139,
+      "sha256": "7694413e6875b0a1982b7eefe6fcc82201a6e1d44351bdf7560529e6d5976aa9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/tropical_fish_bucket.png",
+      "size": 357,
+      "sha256": "d684beb66ceb6ab35fe972d71644c979e5549b987e82ff8cf3ec59f799a13cfb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/tropical_fish_bucket.png.mcmeta",
+      "size": 47,
+      "sha256": "20a0d900f22443cd6816b07e2f6ab56a33e00759fb121420c0694020fca61e0c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/water_bucket.png",
+      "size": 410,
+      "sha256": "8cd0acab3d1166767c5faca6ec6ac97480e4a10ed4b3253a7f9f9818c37440b3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/water_bucket.png.mcmeta",
+      "size": 47,
+      "sha256": "20a0d900f22443cd6816b07e2f6ab56a33e00759fb121420c0694020fca61e0c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/wooden_axe.png",
+      "size": 372,
+      "sha256": "8e44e350e668a064870be4e4a1173458aa0064e2e30d15c509a2509abcfaa493",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/wooden_pickaxe.png",
+      "size": 285,
+      "sha256": "b181cd7b83557983b4754c0cff1ad8a254734406038218522ee82967a5587166",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/item/wooden_sword.png",
+      "size": 410,
+      "sha256": "5179ea419d84de367a76a6d3429c67da39c3481ce9615447ba20f2addba08d1d",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/misc/enchanted_glint_entity.png",
-      "size": 7740,
-      "sha256": "36e6cd512c4765d393bc1c7d65e0e737f990ad620dcb5b5a234662a740049b21",
+      "size": 24261,
+      "sha256": "d2065d010b105d65b9863c5a9fa969106b4dc661fb85aceb143e0d1e4c64add4",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/misc/enchanted_glint_item.png",
-      "size": 7740,
-      "sha256": "36e6cd512c4765d393bc1c7d65e0e737f990ad620dcb5b5a234662a740049b21",
+      "size": 25269,
+      "sha256": "f46a0afe9fc4f2680f5c7184aba5225532a7e069e8f3a6b4a3ceaa9c56392a9c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/misc/enchanted_item_glint.png",
+      "size": 25269,
+      "sha256": "f46a0afe9fc4f2680f5c7184aba5225532a7e069e8f3a6b4a3ceaa9c56392a9c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/absorption.png",
+      "size": 484,
+      "sha256": "66bec8a385e6bc1ec13c8c70edcf726978f23ed6b785e3ebef768ea60fc14dc6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/bad_omen.png",
+      "size": 311,
+      "sha256": "520de52db5873240488ebf60cc32d391528773d53c9bab7b18ce6029c0794e99",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/blindness.png",
+      "size": 337,
+      "sha256": "710231af41145fe5637bad43b44d35e3586116f37af350220bb403b74b32e951",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/conduit_power.png",
+      "size": 302,
+      "sha256": "db7e039dbcfe93aed79043bb301a97fe8c19927216700097dc42e56794f430bf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/dolphins_grace.png",
+      "size": 205,
+      "sha256": "7769a1c1b3b88df0d3bce3dc1bebbab2c168cc7c136708ff47fcab692596d155",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/fire_resistance.png",
+      "size": 11063,
+      "sha256": "69c31b0aabffb54e4cc387ba5664ca57608cc8d07fbd07c473d33c28f92d2151",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/fres.png",
+      "size": 390,
+      "sha256": "f1f36319fa67a0da79be1a095d5fa977a8cb1cee7bd9a241e7691f160e212197",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/glowing.png",
+      "size": 314,
+      "sha256": "6cd6ccf2d1d8be3e7e9a207184af2ac45f5f5ec45109cce87062ec70aa010c21",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/haste.png",
+      "size": 232,
+      "sha256": "d51607e9167de0afce2e8ebf16b2aee3a5ca5b62f813e03f50678e0c4de6456e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/health_boost.png",
+      "size": 319,
+      "sha256": "3be3ed9a820ad4a793bba8fd9c0d54f822939e06c2745e360a6d265a2cee2e00",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/hero_of_the_village.png",
+      "size": 247,
+      "sha256": "24e9387cdbaa151bc839ad78c509b4c0830bd52a486e86925a0c25dd3227b18e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/hunger.png",
+      "size": 311,
+      "sha256": "c8a43881c8a0a571354bdfab4b67b2f2791ca9d39119ecc8e634cdecfc1c059d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/instant_damage.png",
+      "size": 197,
+      "sha256": "fd315b4ac7b03eab34e505c35b64d539334f67f6591c58e2c0f048a339ddab95",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/instant_health.png",
+      "size": 210,
+      "sha256": "b5eae45e29df37b7439f2aebfe9c70c157b73a4d10e4cbd56dec0e2e6fb21c55",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/invisibility.png",
+      "size": 250,
+      "sha256": "030bd25475b50dc27ffbb6946533b0ad7912332841b4e5c13dfbabd75627fbf6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/jump_boost.png",
+      "size": 289,
+      "sha256": "3f68d674815a281eccb9049ef6af6b3da499379edcb2aef349aa7fdaaff1aeec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/levitation.png",
+      "size": 294,
+      "sha256": "161483523ecd1a5f51fb49135cc196658337dfe0f81c2129471024e5de113f5b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/luck.png",
+      "size": 219,
+      "sha256": "f4768db36e9d9c9aa5245ee8d24473e99ddb9f5a7e3408a1d78793b0c36e451a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/mining_fatigue.png",
+      "size": 216,
+      "sha256": "c0f7f7864c3a56cb815eeb5632c886b6f1e8b2ca952341f3585483bd1dc8250a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/nausea.png",
+      "size": 395,
+      "sha256": "b4bd529e0a3330a3565f3e3cfad68c7bcf34475f632b1a2e1cdf7ab6adba25cf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/night_vision.png",
+      "size": 276,
+      "sha256": "1becf03263afbea3aa8615f9bdba5af86f8e73577c430e8a25d6c4fcbfc9d0b3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/poison.png",
+      "size": 11117,
+      "sha256": "97e9b447f83684d0c16f82e7bfbfe8f6878967a1320a939c2d6fe75cab0a06b2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/regeneration.png",
+      "size": 14806,
+      "sha256": "6d0e14f3313d3efc237a7f9839f4f67d086358f2a80dd2466f7c86d86bcaf95d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/resistance.png",
+      "size": 333,
+      "sha256": "84f6c23db4324a14552986e9ad2e47aae00b8480dabdaf08f45746d7bf9be8f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/saturation.png",
+      "size": 337,
+      "sha256": "206c85aaa2e09d920be2146be124af067d1c5e1b491030dca6afc2c89c2504c0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/slow_falling.png",
+      "size": 229,
+      "sha256": "6746da9162b794204304b314cffdf58a565d182e16d2b98b0b39e6bb1d35004a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/slowness.png",
+      "size": 11068,
+      "sha256": "6e2b7e3d2f975b8f19a0666fdd01910107c12491a352b30b396dd81e1ffa3b6c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/speed.png",
+      "size": 14522,
+      "sha256": "5bff3136636d291d0852e4934665b1b570c9c2d56bf084b9507d9048b3332464",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/strength.png",
+      "size": 12842,
+      "sha256": "01777c2e425af03dade28f810d4cd891efd933beb8a085f964d1c71fb0afd794",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/strength2.png",
+      "size": 234,
+      "sha256": "2c9b7f5142bf648dc6a556e0297a250dd3704fa558b7f6b308ec8cff8180fc50",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/unluck.png",
+      "size": 214,
+      "sha256": "76238c3dd20499d96af0b84e90a3eb5e9026b74b617cc167c01bf5eaa00e5ad5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/water_breathing.png",
+      "size": 318,
+      "sha256": "aca71bb909882ea11faeaf2c89713efc0b2ef446ac0eca7d237dd54a1aaba5be",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/weakness.png",
+      "size": 217,
+      "sha256": "7455687b36162839ed96867d631dd5a85e267e13b585de7bebe2be0948248f64",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/mob_effect/wither.png",
+      "size": 370,
+      "sha256": "c19851eec31e86d6cf05fcae91101580ad189c9dcf0582d77ac3680458f5e1ad",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_0.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_1.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_10.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_11.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_2.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_3.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_4.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_5.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_6.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_7.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_8.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/big_smoke_9.png",
+      "size": 81,
+      "sha256": "5e89879184510e91e477d41c61bd86a0e9209e9ecc17909a7b0ee20427950cbc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/damage.png",
+      "size": 203,
+      "sha256": "5d712148748a7487dcd5ddc9493d46c361ca59c8ba2ab7688ab7cf08f7ca7f29",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_0.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_1.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_2.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_3.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_4.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_5.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_6.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/effect_7.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/enchanted_hit.png",
+      "size": 104,
+      "sha256": "705ba7e4b77bf168d826a6fb525c897c98d256980434e613be34928261fc030d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_1.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_10.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_11.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_12.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_13.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_14.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_15.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_2.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_3.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_4.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_5.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_6.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_7.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_8.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/explosion_9.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_0.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_1.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_2.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_3.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_4.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_5.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_6.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/generic_7.png",
+      "size": 1670,
+      "sha256": "ea1ffed0f4dafe7908b0f35c51c31076661dc00d189098a2b349fe709d5e51bb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glint.png",
+      "size": 121,
+      "sha256": "4641130a08a1631d53b7cdcda50f305ae63deca435f7459a42c7c4cdcf2cfa77",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_0.png",
+      "size": 237,
+      "sha256": "afcedc7efcffd41fa3415f07cea43643bbea5eb1066c9636c85685cd7dacd8a1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_1.png",
+      "size": 238,
+      "sha256": "f234172ac04dd95740be949345b14fa91ecd934129785198a187d7505120efdd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_2.png",
+      "size": 237,
+      "sha256": "afcedc7efcffd41fa3415f07cea43643bbea5eb1066c9636c85685cd7dacd8a1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_3.png",
+      "size": 237,
+      "sha256": "afcedc7efcffd41fa3415f07cea43643bbea5eb1066c9636c85685cd7dacd8a1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_4.png",
+      "size": 238,
+      "sha256": "f234172ac04dd95740be949345b14fa91ecd934129785198a187d7505120efdd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_5.png",
+      "size": 238,
+      "sha256": "f234172ac04dd95740be949345b14fa91ecd934129785198a187d7505120efdd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_6.png",
+      "size": 237,
+      "sha256": "afcedc7efcffd41fa3415f07cea43643bbea5eb1066c9636c85685cd7dacd8a1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/glitter_7.png",
+      "size": 238,
+      "sha256": "f234172ac04dd95740be949345b14fa91ecd934129785198a187d7505120efdd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/lava.png",
+      "size": 115,
+      "sha256": "2a01d0a53de286c7acb0417183c492424b278050687d4573d218226ad3b7392f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_a.png",
+      "size": 1027,
+      "sha256": "2956125ba7b8a5b66a3d5d123fe0dcdf5733317cc94f1183d3a0b057d00f7aeb",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_b.png",
+      "size": 1019,
+      "sha256": "399d1ebc46b7f2a912ed1669a422437f347d91e0bd0530a8436454ff8065579d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_c.png",
+      "size": 1007,
+      "sha256": "fe9029ec9f995b6a5e9e31505ce4b3789b74b536d5d2cd05fabf706c0c0daa23",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_d.png",
+      "size": 1022,
+      "sha256": "43c4be8a1601f32cd4309cdc9c8823e6484bb4979272b782512b0ba5812008fa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_e.png",
+      "size": 1026,
+      "sha256": "4b8bdd41b48bcc85ad711967b6e582ed2509f2671c9e7806b4e5bfaca31383ab",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_f.png",
+      "size": 996,
+      "sha256": "4a6d54e0f95dcc1792d24cacea5231634375de8f91170c116dbb0aded93e8120",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_g.png",
+      "size": 1021,
+      "sha256": "c8dc0e6fafee86e2250ef3be2068f612e0ba1e64cb4e3221ed5bcd970f36fd7f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_h.png",
+      "size": 1023,
+      "sha256": "0bcddc7224c2b16ae9b92e4bc872d7d18d1b5979674f6cf64ecf0d91bcc283d8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_i.png",
+      "size": 999,
+      "sha256": "c42958a0113e0ae50b4d9d47564640467a04a0ae691043a78c4fd271b83b4d35",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_j.png",
+      "size": 1000,
+      "sha256": "0ac84d207b717abce893811321a94148ad45cafd7419f4f3af336086bb7d5498",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_k.png",
+      "size": 1024,
+      "sha256": "3c30868ce388bb992cf487d4123f08d28b03daa1287e2313079cff7a3a3364be",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_l.png",
+      "size": 1019,
+      "sha256": "cd0bb8f109ffd6381b6f79a5503bb9075a607a655cca0ce0f73ae814a70c0b7e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_m.png",
+      "size": 1025,
+      "sha256": "04d1e16676096c0477a5b7764fd512de3472854016e84e20ffc93bc911b09f4b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_n.png",
+      "size": 1018,
+      "sha256": "5280c0ef3b0c8bad441ef4d3f0f777fee6a8bd55d40acc08fa8934188d79b433",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_o.png",
+      "size": 1023,
+      "sha256": "763f31ef279b3ca12f6559aba8578a0e51ff67e3936d6640440f0ee2c5c7cef5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_p.png",
+      "size": 1026,
+      "sha256": "208d0fa886663ea43f1fda42a453243ac7f80be7a9652258f9b2a6437e92b8c1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_q.png",
+      "size": 1029,
+      "sha256": "4a973b1f983d8bc28ed1d85475cd92ceab4e94e28484e195b4fead80b8922a10",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sga_z.png",
+      "size": 1011,
+      "sha256": "f71badb4543fa60f49bafcd8aa897429b80e0f702aa461d2351ef8c02315b455",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/soul_1.png",
+      "size": 154,
+      "sha256": "15a1451fe915b2dc100212faabddb89a3641539b67e9ef38eaf0ae671688f1c0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_0.png",
+      "size": 96,
+      "sha256": "d9c5e2a40b8c6fadee2037713a536ff82214e52b02384a5b38b890eddef539a0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_1.png",
+      "size": 104,
+      "sha256": "9c766cd39ec5a2e4b74ef1f828fdd87439e9ef64b1776c5ac30ec2134c9d5279",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_2.png",
+      "size": 112,
+      "sha256": "deeb534a177b53f17ae8dc3172030544e6ef1ca009bb6722d3b2d3f866b40ca5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_3.png",
+      "size": 113,
+      "sha256": "1c5657bc4a1c75ec57aa88b464720b00152cd2f7895fceed3a4ceee432338da0",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_4.png",
+      "size": 115,
+      "sha256": "b83c7fb13fd8a5ba7883f852e5983760722b2b11b870986f77d52edbd624d0bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_5.png",
+      "size": 115,
+      "sha256": "b83c7fb13fd8a5ba7883f852e5983760722b2b11b870986f77d52edbd624d0bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_6.png",
+      "size": 115,
+      "sha256": "b83c7fb13fd8a5ba7883f852e5983760722b2b11b870986f77d52edbd624d0bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/spell_7.png",
+      "size": 115,
+      "sha256": "b83c7fb13fd8a5ba7883f852e5983760722b2b11b870986f77d52edbd624d0bd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/splash_0.png",
+      "size": 88,
+      "sha256": "99feeecb053314274356495aa079a111f6a6c290d179cbd8843e8fd3313dc98c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/splash_1.png",
+      "size": 88,
+      "sha256": "e80d7a0d495599ffbced8fc015a54d5e7767f1610d69700305495e1094bb683f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/splash_2.png",
+      "size": 75,
+      "sha256": "7386dd3ab4ddcec298d11f940e632aa9ab903e791fbae765eb39a8645512a22b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/splash_3.png",
+      "size": 78,
+      "sha256": "783ddcf46bd29f3c4119a251ef9963a48f63a524b75d92625330169524f2807d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_0.png",
+      "size": 205,
+      "sha256": "2eae28fc06227218ff6e0bf43981a06dae855f41c22bcd23250f47c9b1b59119",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_1.png",
+      "size": 224,
+      "sha256": "f049688f66fd09050c79c50bb7f67cc22d3d5b840a502fb7adc426b9e6adb190",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_2.png",
+      "size": 242,
+      "sha256": "63f370b17554dc91044a5a7d276c0d6af94fbba426fdc7527597d1b73fae27fd",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_3.png",
+      "size": 288,
+      "sha256": "9635be3f81877cd9ca8549dbd82a01990d265eaff008400a8b5a9ed716aa6a8b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_4.png",
+      "size": 221,
+      "sha256": "eb64856e1b6dfcf0146b2998a2a8845d668a013ce951b8b9ecd405421fb3a730",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_5.png",
+      "size": 219,
+      "sha256": "f1f7531799ba5e917004b5ae134271fad0c63103350409d0966ed5c4705789ed",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_6.png",
+      "size": 217,
+      "sha256": "a65bd0a5bf1075fb86892dbfa7490b22bb15ba0dfa70a1ed23f921b2ac60db4b",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/particle/sweep_7.png",
+      "size": 179,
+      "sha256": "6025f30f1355a9953e7ab805371bd71af57b2dede520155a5f90fa071d5db187",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/amethyst.png",
+      "size": 106,
+      "sha256": "d125afae1d42d849d7ec00c2abd9b1a59db1f3b3f609b91babf3b537f0f3b06d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/copper.png",
+      "size": 106,
+      "sha256": "57209047cdbdb8858f3fb862f51e2766392bb8e8c7f2cc84c1b4c1f0469923ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/diamond_darker.png",
+      "size": 106,
+      "sha256": "842957b75ae796cc9104c21df43bee8dcac789fc1fc424dbcc1a5f9cfae566ae",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/diamond.png",
+      "size": 107,
+      "sha256": "179193e9d3fa7b86cf33e6b14e58c496cc2588c60904081c74588b31241d244e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/emerald.png",
+      "size": 106,
+      "sha256": "a81fac91b474b5dc25b1d64ae029e8873ed6b56c6653a4daa66b6460336c1689",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/iron_darker.png",
+      "size": 106,
+      "sha256": "6ac8d2416439deeba1b09c39b7780ec54e663eab0c70c5e540ff4406e8244d41",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/iron.png",
+      "size": 107,
+      "sha256": "5d6e4a4ccb39b5b1d3fff43674299bd5a3ff3ab48550d03eaa22ccb99e4281d3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/lapis.png",
+      "size": 106,
+      "sha256": "c608fd279994693245e7c9105119a50f1c1421b55aa1f13f17885d104e4a8ad7",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/netherite_darker.png",
+      "size": 106,
+      "sha256": "b0012ead4a00a468acd4f02b783f4afd9bb8f4224468bb347aa4d197657b41f4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/netherite.png",
+      "size": 106,
+      "sha256": "991ccfd9d286c29700e63bf9045618b69b9377336874693d77d66584a5916b1d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/quartz.png",
+      "size": 107,
+      "sha256": "7a98bb1daf99a97d6388d14f0fca518dbc05e96a0555498c3a8a5b40c40e0426",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/redstone.png",
+      "size": 106,
+      "sha256": "37f27a7ecfb0379b655648ceda74de1012b3f8c093993aa42f89cb877bc29e7f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/color_palettes/trim_palette.png",
+      "size": 85,
+      "sha256": "8d6b9ff85b11cf5edbc47449a3065fff39a958f74eca0f78f5ef38914d06af5a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/items/boots_trim.png",
+      "size": 112,
+      "sha256": "dbd4412ccef75b1198f89673f91af91e1f38553153e605a069872d517a61f7f5",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/items/chestplate_trim.png",
+      "size": 144,
+      "sha256": "3fe7af89fdab35cd44462ab45c67ee8ae141a0ac7a8163a8d126c7d04e11fad9",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/items/helmet_trim.png",
+      "size": 105,
+      "sha256": "39298bbd23e049bd4e637e2954d4ffd85548e4ef7f0adf2b6ee71aa802d8a287",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/items/leggings_trim.png",
+      "size": 100,
+      "sha256": "9e90ef9e3f03d550dc5ea1e2f969489df463ce4e6967da808921393951bfb062",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/coast_leggings.png",
+      "size": 161,
+      "sha256": "58621b943d898573bb6b0173e7240a8a764ab8e21b5a2ef1c1973807222f40fa",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/coast.png",
+      "size": 207,
+      "sha256": "68c4986e3c57ce0e98aa26550e0b3a0774d096e15381130efe6d52b642256c41",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/dune_leggings.png",
+      "size": 168,
+      "sha256": "c333f78bbcd251331eeec65c745be40064697b0fd7b1d2a24b08c375fe191a61",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/dune.png",
+      "size": 281,
+      "sha256": "b6580c93e8635aaed0527b71b7ba1329a147b289d4ef0d2a43445d157cdad2fc",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/eye_leggings.png",
+      "size": 177,
+      "sha256": "deecf47328a6bed420f107f2903a5c3f8bbac87d6c7ead96f1a8e8e490881961",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/eye.png",
+      "size": 235,
+      "sha256": "bc69ace7d9258440c921e75c51bb70c49d2c2358a05aaa25ffba17b097dbf067",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/host_leggings.png",
+      "size": 164,
+      "sha256": "c6dffe027a742116cca6f3699b8d3f782274603d4eb1538e3c99c33c716a0d9c",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/host.png",
+      "size": 225,
+      "sha256": "f71a4dee74c2a56c44645408cb6800956240d512b906d328abff6f4f9c77358e",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/raiser_leggings.png",
+      "size": 174,
+      "sha256": "1d13505159e2798f6fda5e6382c5af13de81fb9ab1caf012884386953048d601",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/raiser.png",
+      "size": 252,
+      "sha256": "a8f085bb4c8a1fdeae018ba37474063565aad69af13384d8904d9cd21cdfddac",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/rib_leggings.png",
+      "size": 135,
+      "sha256": "4915fc9f8ccd47f6fe241ec3f8d05f293ccee399b50a7521fce8a04b70281ece",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/rib.png",
+      "size": 203,
+      "sha256": "a8d145d393c4b3ed5d2f94fd0d3ee9e67e51eadfb88390bddd98221ac86c6fa4",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/sentry_leggings.png",
+      "size": 142,
+      "sha256": "fc93144b9f686c0dc1473291cdb30d3982d3819794bebb27dcaa7856d231a2af",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/sentry.png",
+      "size": 219,
+      "sha256": "5613446a969cd1a7f6dc097cb61a9290941c6d964fd0b341120169037c4ee252",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/shaper_leggings.png",
+      "size": 155,
+      "sha256": "cd17a140f0faaf670e5cd4d0ec99103ed7bc5c0c9a2d2ad441c8954c739e346d",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/shaper.png",
+      "size": 222,
+      "sha256": "a81cef173f8fcf2d46cf288acc2302987328afc3192776035db55cd3498ebe90",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/silence_leggings.png",
+      "size": 294,
+      "sha256": "20931a3f30bc476269ced0ab6f3fcb43972cf6774b67dd8a5ba5c1026b4764d2",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/silence.png",
+      "size": 545,
+      "sha256": "324cefc8aa28b1d13579610a544070ead00eb4e59645c3e41caad6de917bbc41",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/snout_leggings.png",
+      "size": 148,
+      "sha256": "7e2dfde8e8f836ed4d3e92c731024dd4d3636e6191dc7007a4db82e516f7800f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/snout.png",
+      "size": 261,
+      "sha256": "2cd229b5f4be40875abb63de7c9701be70affc3827f3ea3d8289fce27fb48ce8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/spire_leggings.png",
+      "size": 166,
+      "sha256": "cf63917b724473b14754ba20809a1410cf8dbdca3c46ed3d5a81b950fce81a91",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/spire.png",
+      "size": 240,
+      "sha256": "0dbc10261c4c385756895a1c4d524616a83dc0cb97bc802f3756c71b887f03ae",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/tide_leggings.png",
+      "size": 181,
+      "sha256": "0fd04cde21e29536712c918e009e7b4e81ae3180da90b9e5b8d2e948c04acec3",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/tide.png",
+      "size": 258,
+      "sha256": "3f78404e3be49d38e8f6621fd39891c041bb801f75e9ddc6c602f57d4b4b1499",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/vex_leggings.png",
+      "size": 131,
+      "sha256": "82df8e7b4ab40a8a498988b48cfed4798a6c6d85e9de603cc304acfd725120f6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/vex.png",
+      "size": 250,
+      "sha256": "4471cc5b3a864b41496550502e36e39c69189413ac3e40f1df7c5fb3b757dea6",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/ward_leggings.png",
+      "size": 189,
+      "sha256": "f0332c69392b7d45b11c993291be28b0cbb762283e5c850f126a56507c7a65bf",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/ward.png",
+      "size": 269,
+      "sha256": "150c1702b582a669abb5d6814fdf6fedf8d831967cc01ba5ef94a96d4e4c4f6f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/wayfinder_leggings.png",
+      "size": 184,
+      "sha256": "3c52ea2f9de99126fb72f3d6798f0ecde5f7cc748803410d8322d749f65862ec",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/wayfinder.png",
+      "size": 237,
+      "sha256": "0cedc3a0fce47ae919566f50aed8104e4be258a61e559b2ae35d531e9e708ff8",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/wild_leggings.png",
+      "size": 165,
+      "sha256": "e6e567951695fae207ef2288cbbb7849364bb66b9fdf5e4db913bfdcea1451f1",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/La_Citadelle_v2/assets/minecraft/textures/trims/models/armor/wild.png",
+      "size": 248,
+      "sha256": "725c868ae63d9e92234c216026945f6c14419da7b2248c03162d98301bc68bcd",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/pack.mcmeta",
-      "size": 120,
-      "sha256": "d1f797fde89420ce90b85251eb6a602f2c32ed936d112fd4a63cc23dc38b9df2",
+      "size": 204,
+      "sha256": "744d930acbfbc4d54a8b1cb18093ae2041251951e7a6716e78b04f5bc75b68bd",
       "policy": "sync"
     },
     {
       "path": "config/paxi/resourcepacks/La_Citadelle_v2/pack.png",
-      "size": 16841,
-      "sha256": "71ec146cbcf9791e5eebbbb61f295b6a7ea4e42feadeef221d934d0b843a21ab",
+      "size": 39210,
+      "sha256": "e9acb5d950ec32ce882aaef1f52b9d1777b7f77c88d598ae94d9bbfb3c25a186",
       "policy": "sync"
     },
     {
@@ -3257,8 +7067,8 @@
     },
     {
       "path": "mods/citadellecore-1.0.0.jar",
-      "size": 90189,
-      "sha256": "d3979473093978450a1c51aab7bc0a3c0d954eeb3974925da3dee464479291ba",
+      "size": 101953,
+      "sha256": "a412196fcb0d0ceb79677fbe66f7b44de9e86365a94050e783f685f59731d39c",
       "policy": "sync"
     },
     {

@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-18T18:33:55.362Z",
+  "generatedAt": "2026-12-18T19:36:17.354Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -11,9 +11,9 @@
     "maxRamMb": 12288
   },
   "totalFiles": 754,
-  "totalBytes": 444514503,
+  "totalBytes": 441133497,
   "hostedFiles": 490,
-  "hostedBytes": 37150038,
+  "hostedBytes": 33769032,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -233,8 +233,8 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "size": 410,
-      "sha256": "64596ba49173bfca798db42f9f612df81b0e48c7a8f24fef93a7408ffafe0aca",
+      "size": 151,
+      "sha256": "98009a360537a3af7cfcfb6c7b9c4751a0271149ef0167bc18cf9fc78a945e84",
       "policy": "sync"
     },
     {
@@ -395,8 +395,8 @@
     },
     {
       "path": "config/bhmenu-client.toml",
-      "size": 2089,
-      "sha256": "1d0093d419679e4604e4704f950a1723b85dfcc683409aa863e8d4549bafcd7f",
+      "size": 530,
+      "sha256": "f32924d5186fcea6bd0f85ce87e943cea6b40e1476453687e66d6ce7a16de3b8",
       "policy": "sync"
     },
     {
@@ -971,14 +971,14 @@
     },
     {
       "path": "config/fancymenu/assets/16x16.png",
-      "size": 1197,
-      "sha256": "107d8ccb014813d7d389d9b881e250b5557e122748803e937a3c138c4523c393",
+      "size": 753,
+      "sha256": "5bf2b220f50e5c61bb824dc35ff25cac9b1dd8a3f2fb8157349e2e1c02e16f33",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/assets/32x32.png",
-      "size": 3105,
-      "sha256": "342471349c295c462ffcad22e554f8df6c7a07ab54f814a236e36ed55c3a11d3",
+      "size": 1713,
+      "sha256": "d54a9c2b9200cf190a7d265ea0059db2d9381720d2d286829d49c671e90ccb9a",
       "policy": "sync"
     },
     {
@@ -989,8 +989,8 @@
     },
     {
       "path": "config/fancymenu/assets/bettermc.png",
-      "size": 488786,
-      "sha256": "1994d3e80ad7acea8bf3f061cde2f420f685bcf6927d1c35c832a625ad8467dd",
+      "size": 65726,
+      "sha256": "a76e71580856ee16bbd2e93e38040fc16369d218d6e8173cef9b46203cd7f9d6",
       "policy": "sync"
     },
     {
@@ -1019,20 +1019,20 @@
     },
     {
       "path": "config/fancymenu/assets/loading.png",
-      "size": 4433503,
-      "sha256": "237408d7816d003a28a263c14e0d1641699c66bf4116e7cec0a75918bb352816",
+      "size": 2026991,
+      "sha256": "cfa4ba3fe7e02499bc17b1a00cedf7c72abff15edc901b975764b27bd3829de5",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/assets/logo.png",
-      "size": 1492,
-      "sha256": "a802cc397efb3f0dd891748d26e025984633f82bf05e6469cae924281a2c4896",
+      "size": 9287,
+      "sha256": "b98dd8efc530b2803c46762c18d5c290afafc8fa6127aa8a6979b33a0b22e2c4",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/assets/lunapixel.png",
-      "size": 351420,
-      "sha256": "67ea9f2228d5918dc2c2b381c20766b5ecfa536f5709b51617b8a1c2fd1df9b9",
+      "size": 27033,
+      "sha256": "ea48f9ecd6cb88494d73f694883ecdfa629d0bd0592f61c6ad681d02cf06650b",
       "policy": "sync"
     },
     {
@@ -1043,8 +1043,8 @@
     },
     {
       "path": "config/fancymenu/assets/minimal_logo.png",
-      "size": 292269,
-      "sha256": "68da9818b5c7e92e6509f8265f389bac9e351a71516be3ce2ab00ba2a8acb071",
+      "size": 65726,
+      "sha256": "a76e71580856ee16bbd2e93e38040fc16369d218d6e8173cef9b46203cd7f9d6",
       "policy": "sync"
     },
     {
@@ -1073,8 +1073,8 @@
     },
     {
       "path": "config/fancymenu/config.txt",
-      "size": 1731,
-      "sha256": "fdf0cb3a0545b43ae8897a930245295946e63653d98619c9c6783f3a2039aaea",
+      "size": 1740,
+      "sha256": "5eb4bfdbe429bc3a00a797ae2b666c6859106a984668b0d30d69f02efff1e8c1",
       "policy": "sync"
     },
     {
@@ -1098,13 +1098,13 @@
     {
       "path": "config/fancymenu/customization/loading.txt",
       "size": 4110,
-      "sha256": "d71a8065bf42b884fc29f0da4008e356003b9a459552445c7441143978edca7d",
+      "sha256": "b208468b90e5fbf8c30c5b910e9f2cb4aa71d9d5cd39accdbc888ad425dc7177",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/customization/luna_screen.txt",
-      "size": 11221,
-      "sha256": "8c60b8ae99c99e8c0fe4109d06f7f2ea46a63be36cc28f1872c445922f740d13",
+      "size": 11239,
+      "sha256": "e8b2e4093638a07d28ba976a55cd4437304f86d5c6b672e098c1c2baecf625d0",
       "policy": "sync"
     },
     {
@@ -1115,20 +1115,20 @@
     },
     {
       "path": "config/fancymenu/customization/multi.txt",
-      "size": 14345,
-      "sha256": "5148f65e5bdd68f1beac9987610737cf6cef4bc20a5c72e581ce6ff3b35dcb8b",
+      "size": 14344,
+      "sha256": "4955e5e7b88d92d0e1409a8ebc7e29c5db9adfbc948e3b4ccef058c2dac5d4ee",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/customization/multiplayer.txt",
-      "size": 1965,
-      "sha256": "cc34e7abf08dcaf7956d552993ad24fc75f68893dcab3ffbea84a8a2d4c3965e",
+      "size": 1964,
+      "sha256": "30c65b4fb87863cea2ba4ac2d433f94415b47f42df3cf16299336ca9cc9f81c7",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/customization/noftbquests.txt",
-      "size": 54602,
-      "sha256": "41fc4de6957b92664bef3e077f481fd1113c59f680d402db1f5a91b4f85c6829",
+      "size": 54638,
+      "sha256": "19b298d7795bb4ca49b1c9227b5c11012dff7dd567f80a2a3b665469c036b73d",
       "policy": "sync"
     },
     {
@@ -1139,8 +1139,8 @@
     },
     {
       "path": "config/fancymenu/customization/title_screen_layout.txt",
-      "size": 48927,
-      "sha256": "f8049877ad93ce65483264ecc9301331dabe21d31884cd4fe00e7eead9a77dd0",
+      "size": 49224,
+      "sha256": "f19a2eecd3b96b67cee13053e6e5e10c2b4ffe01840e14f9796c8aa07e529bb4",
       "policy": "sync"
     },
     {
@@ -1205,20 +1205,20 @@
     },
     {
       "path": "config/fancymenu/minecraftwindow/icons/icon16x16.png",
-      "size": 2613,
-      "sha256": "044b6e09f6fb66ce876ce5476c55ce9445479c099af7d844584bbcea93598d5b",
+      "size": 753,
+      "sha256": "5bf2b220f50e5c61bb824dc35ff25cac9b1dd8a3f2fb8157349e2e1c02e16f33",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/minecraftwindow/icons/icon32x32.png",
-      "size": 4802,
-      "sha256": "576794a582acb68f6ea80d70b4ff72effb50c473ff5ac471561bcfef6b9f2a32",
+      "size": 1713,
+      "sha256": "d54a9c2b9200cf190a7d265ea0059db2d9381720d2d286829d49c671e90ccb9a",
       "policy": "sync"
     },
     {
       "path": "config/fancymenu/options.txt",
-      "size": 2134,
-      "sha256": "4a4bf8d11b8785b10c46c2a4ebe73d97372c916faa86c171f5042918d70ccdfb",
+      "size": 2080,
+      "sha256": "c10af1f0d813c2dbf46834e9ebfc5ccf3d7e4871aef477e5f70dc15fa8c78586",
       "policy": "sync"
     },
     {

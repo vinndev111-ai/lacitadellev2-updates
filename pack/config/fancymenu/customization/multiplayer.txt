@@ -52,7 +52,7 @@ vanilla_button {
   stay_on_screen = false
   element_loading_requirement_container_identifier = 6c62376e-f9e7-4a24-a664-f8253fabd74e-1717234161145
   [loading_requirement_container_meta:6c62376e-f9e7-4a24-a664-f8253fabd74e-1717234161145] = [groups:][instances:]
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
   nine_slice_slider_handle = false
   nine_slice_slider_handle_border_x = 5

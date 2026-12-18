@@ -13,6 +13,13 @@ layout-meta {
   [loading_requirement:fancymenu_loading_requirement_is_mod_loaded][requirement_mode:if][req_id:676470f1-7384-4023-adc3-5935bb064fec-1748657215984] = ftblibrary
 }
 
+menu_background {
+  image_path = [source:local]/config/fancymenu/assets/loading.png
+  slide = false
+  repeat_texture = false
+  background_type = image
+}
+
 customization {
   action = backgroundoptions
   keepaspectratio = false
@@ -88,8 +95,8 @@ element {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
+  is_hidden = true
 }
-
 element {
   button_element_executable_block_identifier = 2300ac70-29b1-4e17-bb77-b3842a025939-1720269663589
   [executable_action_instance:38427a6e-94f8-4412-8a7b-f90578506591-1720270592890][action_type:openlink] = https://www.bisecthosting.com/p/lunapixel
@@ -148,8 +155,8 @@ element {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
+  is_hidden = true
 }
-
 element {
   source = [source:local]/config/fancymenu/assets/bettermc.png
   repeat_texture = false
@@ -191,12 +198,12 @@ element {
 }
 
 element {
-  source = null
-  source_mode = vanilla
+  source = PvP-Factions Moddé • Donjons & Quêtes!
+  source_mode = direct
   scale = 1.0
   shadow = true
   rotation = 20.0
-  base_color = #FFFF00FF
+  base_color = #F59E0BFF
   refresh = false
   bouncing = true
   element_type = splash_text
@@ -289,8 +296,8 @@ element {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
+  is_hidden = true
 }
-
 element {
   source = [source:local]/config/fancymenu/assets/discord.png
   repeat_texture = false
@@ -330,8 +337,8 @@ element {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
+  is_hidden = true
 }
-
 element {
   source = [source:local]/config/fancymenu/assets/performance.png
   repeat_texture = false
@@ -371,8 +378,8 @@ element {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
+  is_hidden = true
 }
-
 element {
   source = [source:local]/config/fancymenu/assets/info.png
   repeat_texture = false
@@ -412,6 +419,7 @@ element {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
+  is_hidden = true
 }
 
 element {
@@ -457,7 +465,7 @@ element {
 
 element {
   interactable = false
-  source = Better MC Neoforge 1.21.1 {"placeholder":"mpuc:current-modpack-version"}
+  source = &6⚔ &lLa Citadelle v2 &7• &eNeoForge 1.21.1 &8— &bPvP-Fac Moddé
   source_mode = direct
   shadow = true
   scale = 1.0
@@ -495,7 +503,7 @@ element {
   anchor_point = bottom-left
   x = 0
   y = -13
-  width = 168
+  width = 320
   height = 13
   stretch_x = false
   stretch_y = false
@@ -1025,7 +1033,7 @@ vanilla_button {
   load_once_per_session = false
   in_editor_color = #FFC800FF
   layer_hidden_in_editor = false
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 

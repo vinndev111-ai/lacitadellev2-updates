@@ -100,8 +100,8 @@ element {
   stay_on_screen = false
   element_loading_requirement_container_identifier = e95ac710-98e0-49dd-a8ca-d6214ba1e473-1715521013871
   [loading_requirement_container_meta:e95ac710-98e0-49dd-a8ca-d6214ba1e473-1715521013871] = [groups:][instances:]
+  is_hidden = true
 }
-
 vanilla_button {
   button_element_executable_block_identifier = e1f8f39c-7434-42c1-a1f7-e7b5be4d7d20-1715521013866
   [executable_block:e1f8f39c-7434-42c1-a1f7-e7b5be4d7d20-1715521013866][type:generic] = [executables:]

@@ -36,9 +36,9 @@ scroll_list_customization {
 }
 
 element {
-  bar_color = #5295FFFF
+  bar_color = #F59E0BFF
   bar_texture = [source:local]/config/fancymenu/assets/lunapixel.png
-  background_color = #ABC8F7FF
+  background_color = #0B0F1AE6
   background_texture = [source:local]/config/fancymenu/assets/blank.png
   direction = right
   progress_for_element_anchor = false

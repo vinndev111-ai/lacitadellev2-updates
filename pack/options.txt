@@ -281,11 +281,14 @@ key_key.cataclysm.ability:key.keyboard.x
 key_key.cataclysm.helmet_ability:key.keyboard.c
 key_key.cataclysm.chestplate_ability:key.keyboard.y
 key_key.cataclysm.boots_ability:key.keyboard.v
-key_key.deeperdarker.boost:key.keyboard.b
+key_key.deeperdarker.boost:key.keyboard.unknown
 key_key.deeperdarker.transmit:key.keyboard.v
 key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.unknown
-key_key.backpack:key.keyboard.b
+key_key.backpack:key.keyboard.unknown
+key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
+key_key.citadellecore.toggle_guide:key.keyboard.k
+key_key.citadellecore.next_guide:key.keyboard.n
 key_componentviewer.keybind.config:key.keyboard.j
 key_ping-wheel.key.ping-location:key.keyboard.r
 key_ping-wheel.key.open-settings:key.keyboard.unknown

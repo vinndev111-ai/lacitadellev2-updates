@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-18T21:45:19.345Z",
+  "generatedAt": "2026-12-19T11:03:15.866Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 740,
-  "totalBytes": 488291069,
+  "totalFiles": 746,
+  "totalBytes": 601925611,
   "hostedFiles": 479,
-  "hostedBytes": 31999060,
+  "hostedBytes": 32004778,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -3022,6 +3022,13 @@
       "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/KsfI4QsR/caelus-neoforge-7.0.1%2B1.21.1.jar"
     },
     {
+      "path": "mods/car-neoforge-1.21.1-1.0.46.jar",
+      "size": 2687652,
+      "sha256": "31fd3e6e3cfeeb21dd0b6cd94d2625893b3873dbc81b5460f98023b6611cade8",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/DCPUF5Rv/versions/pdJf8Ces/car-neoforge-1.21.1-1.0.46.jar"
+    },
+    {
       "path": "mods/carryon-neoforge-1.21.1-2.2.2.11.jar",
       "size": 347647,
       "sha256": "b18c734fb574c05c78dd33c4cd4c152e55efc8aecc0b6de876cc21be3c147f7f",
@@ -3071,8 +3078,8 @@
     },
     {
       "path": "mods/citadellecore-1.0.0.jar",
-      "size": 111385,
-      "sha256": "9d2c8ffe131cb950718dfc2ba83edc4680092d5592d85b075f390e87f71f84fc",
+      "size": 117103,
+      "sha256": "329b6b35f90496b3c92ed991fadc6eaaea7165fd3e7bc3dbe1bf8c2a26899c43",
       "policy": "sync"
     },
     {
@@ -3191,6 +3198,13 @@
       "sha256": "fc52a603e543a9d84078baf48d623291bf2ef09563552549b16eedadfb8a64ad",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/5e0SOZrJ/CrashAssistant-neoforge-1.21.1-1.9.2.jar"
+    },
+    {
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+      "size": 1245678,
+      "sha256": "680848c9288935d4458524b98bff0114dd46827e0938734dcb64190bb1b204cf",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar"
     },
     {
       "path": "mods/cristellib-neoforge-1.2.8.jar",
@@ -4481,6 +4495,13 @@
       "policy": "sync"
     },
     {
+      "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+      "size": 68563537,
+      "sha256": "b7e1ce718ae38d62fa20d50708038265128350c1f9b363c21ca084613c8d6ce1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
+    },
+    {
       "path": "mods/takesapillage-neoforge-mc1.21.1-1.0.6.jar",
       "size": 4651166,
       "sha256": "b8ad8f587a4621ffac23226e0d868569222ef159bc0eab63ad5d21a6583edd9f",
@@ -4563,6 +4584,27 @@
       "sha256": "08aa68b1b2324963576796b4dc0d4f374ea44ae88201d3c28673ddaa455b0638",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/e78502KA/VisualWorkbench-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v2.1.21.jar",
+      "size": 255211,
+      "sha256": "e082373523d1ab4ef9af35238a51d1ab02c86b019f4900f4c75b7f26beccd52d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/NYGiq0Rg/waterframes-NEOFORGE-mc1.21.1-v2.1.21.jar"
+    },
+    {
+      "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
+      "size": 3830072,
+      "sha256": "95c2841103b4d1e0c222f29b49d9500c0d5306772aa18c6eb11925be6ff7507e",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/P0w3IrnX/versions/rDtJujm2/watermedia_youtube_plugin-2.1.2.jar"
+    },
+    {
+      "path": "mods/watermedia-2.1.37.jar",
+      "size": 37046674,
+      "sha256": "cdd8e1b50e4dee0892c5ed02724cea6b1a74d2b718c7e974c9cfc0efa8c10389",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/fB0LmHnR/watermedia-2.1.37.jar"
     },
     {
       "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",

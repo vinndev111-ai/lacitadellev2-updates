@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-19T17:51:35.449Z",
+  "generatedAt": "2026-12-19T18:06:38.508Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 746,
-  "totalBytes": 601964837,
-  "hostedFiles": 479,
-  "hostedBytes": 32044004,
+  "totalFiles": 753,
+  "totalBytes": 605393811,
+  "hostedFiles": 481,
+  "hostedBytes": 33193699,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -2033,8 +2033,14 @@
     },
     {
       "path": "config/paxi/resourcepack_load_order.json",
-      "size": 54,
-      "sha256": "7942452a29979d460b4e796187d7b7040dc42fc565ebaf9e289f6de6a1648ff8",
+      "size": 96,
+      "sha256": "2638c9abac226df774022f5613223587d57988e28696235520a95cb173f3692f",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
+      "size": 742790,
+      "sha256": "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e",
       "policy": "sync"
     },
     {
@@ -3001,6 +3007,13 @@
       "url": "https://cdn.modrinth.com/data/QENxoXyf/versions/dulSIFJs/blended-compat-1.1.1.jar"
     },
     {
+      "path": "mods/blur-neoforge-6.3.1+1.21.1.jar",
+      "size": 211164,
+      "sha256": "292f8a8f7bd29589634b574a9e61f9a08f4ed9417d39f32f5b55b2ac6c22156b",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/xONakKZi/blur-neoforge-6.3.1%2B1.21.1.jar"
+    },
+    {
       "path": "mods/boatiview-neoforge-0.0.6-1.21.1.jar",
       "size": 52795,
       "sha256": "c08f1c2188ab79b4f4085a72d98796d3c59fc3f836c6ce1f3755ea5b8928c77c",
@@ -3020,6 +3033,13 @@
       "sha256": "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/KsfI4QsR/caelus-neoforge-7.0.1%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/CameraOverhaul-v2.0.0-neoforge+mc[1.20.6-1.21.1].jar",
+      "size": 133262,
+      "sha256": "b31f0a63860d1e6719bb9c5c7e898db141e9f16e2393b05d07b23bb8ea577ffc",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/QjWWhHGW/CameraOverhaul-v2.0.0-neoforge%2Bmc%5B1.20.6-1.21.1%5D.jar"
     },
     {
       "path": "mods/car-neoforge-1.21.1-1.0.46.jar",
@@ -3896,6 +3916,13 @@
       "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/JibtQYn5/mes-1.3.5-1.21.jar"
     },
     {
+      "path": "mods/midnightlib-neoforge-1.10.1+1.21.1.jar",
+      "size": 65542,
+      "sha256": "e599a0f4659e761cb910194db1a0deb67e3387b6fff9c9a949aafd417a7049a0",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/BnYxyl21/midnightlib-neoforge-1.10.1%2B1.21.1.jar"
+    },
+    {
       "path": "mods/miningspeedtooltips-neoforge-1.0.0-1.21.1.jar",
       "size": 450128,
       "sha256": "4b2688ce540cb09eabba0420ff956155b1c1f69159302aeb3b96f7a656d3e6ab",
@@ -4363,6 +4390,13 @@
       "policy": "sync"
     },
     {
+      "path": "mods/smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
+      "size": 62900,
+      "sha256": "c1187b545097df22c528e9339902ab3631bea2da2b94f7b1569faabbc548d041",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/ydZic5r4/versions/tnvwgXE6/smoothswapping-0.9.3.2-1.21.1-neoforge.jar"
+    },
+    {
       "path": "mods/SnowRealMagic-1.21.1-NeoForge-12.1.0.jar",
       "size": 3894289,
       "sha256": "19b50900b0da511227f9495dd02080f9c5fe4999c5617b5fda19828d2623021c",
@@ -4493,6 +4527,13 @@
       "size": 59891,
       "sha256": "99a62462653c179f7be28a4fcf3dd806ffa51e5a79106db5af60b26be7f4d25d",
       "policy": "sync"
+    },
+    {
+      "path": "mods/SubtleEffects-neoforge-1.21.1-1.11.0.jar",
+      "size": 1806411,
+      "sha256": "2dab79ccb162a29b6b89d160184d31ae443d7888c6aa2c2a943213f24f674225",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/f9d2scQa/SubtleEffects-neoforge-1.21.1-1.11.0.jar"
     },
     {
       "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
@@ -4756,6 +4797,12 @@
       "path": "shaderpacks/1_EUPHORIA_PATCHES_ERROR_LOGS.txt",
       "size": 3165,
       "sha256": "c0c421c6149ff3a2668ac5f28df406b748f5f46462b4572414df0b9ea9a10f8d",
+      "policy": "sync"
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "size": 406863,
+      "sha256": "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206",
       "policy": "sync"
     }
   ]

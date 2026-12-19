@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-19T18:06:38.508Z",
+  "generatedAt": "2026-12-19T20:57:22.385Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 753,
-  "totalBytes": 605393811,
-  "hostedFiles": 481,
-  "hostedBytes": 33193699,
+  "totalFiles": 754,
+  "totalBytes": 605468158,
+  "hostedFiles": 482,
+  "hostedBytes": 33268046,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -1987,6 +1987,12 @@
       "path": "config/paxi/datapacks/BetterEndCities-Vanilla-1.21.zip",
       "size": 1454098,
       "sha256": "37577397d228e112eba127d1dace316b7da7e1348cb931b34958666305adfbee",
+      "policy": "sync"
+    },
+    {
+      "path": "config/paxi/datapacks/Citadelle_Cuivre_Recettes.zip",
+      "size": 74347,
+      "sha256": "5121f66402fcdf07346585e2bd6fa40fe5a3d95a7cb09360a96a41d7a9bddb90",
       "policy": "sync"
     },
     {

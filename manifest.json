@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-19T20:57:22.385Z",
+  "generatedAt": "2026-12-20T10:55:40.276Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 754,
-  "totalBytes": 605468158,
+  "totalFiles": 761,
+  "totalBytes": 619668028,
   "hostedFiles": 482,
-  "hostedBytes": 33268046,
+  "hostedBytes": 33270793,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -1991,8 +1991,8 @@
     },
     {
       "path": "config/paxi/datapacks/Citadelle_Cuivre_Recettes.zip",
-      "size": 74347,
-      "sha256": "5121f66402fcdf07346585e2bd6fa40fe5a3d95a7cb09360a96a41d7a9bddb90",
+      "size": 77094,
+      "sha256": "28f4e3a2a08b8c15ec61480b984b03eb6d6f9cd9490cef0139634a67f556b671",
       "policy": "sync"
     },
     {
@@ -2776,6 +2776,13 @@
       "policy": "sync"
     },
     {
+      "path": "mods/[1.21.1] SecurityCraft v1.10.jar",
+      "size": 4809883,
+      "sha256": "ed98e1ad30360ec36d58962ce9d3891e2e6c1a3c68ed07f9545040b9ced85ede",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/v8jzRtAt/versions/KjoxFOBo/%5B1.21.1%5D%20SecurityCraft%20v1.10.jar"
+    },
+    {
       "path": "mods/accessories_cclayer-9.3.1-beta.28+1.21.1-neoforge.jar",
       "size": 468241,
       "sha256": "055e4ca4474ed4730b5f0d1d30f0fa052655bc70e7a3e9a9af08c24a5bc7107a",
@@ -3039,6 +3046,13 @@
       "sha256": "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/KsfI4QsR/caelus-neoforge-7.0.1%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/camera-neoforge-1.21.1-1.0.22.jar",
+      "size": 307439,
+      "sha256": "9df29ae6f40e1aa9a7abdb9811403b3c00045fa7a5c59eba34f476d4b5d99499",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/oiuNWinn/versions/VKavoCru/camera-neoforge-1.21.1-1.0.22.jar"
     },
     {
       "path": "mods/CameraOverhaul-v2.0.0-neoforge+mc[1.20.6-1.21.1].jar",
@@ -3621,6 +3635,13 @@
       "policy": "sync"
     },
     {
+      "path": "mods/grapplemod-neoforge-1.21.1-1.21.1-v13.jar",
+      "size": 591075,
+      "sha256": "f6d7a2f0984bc4fe216a19fbdda448219bace341e303018cbf9ace9743c39829",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/hGWjTxOA/versions/a6eWmkUI/grapplemod-neoforge-1.21.1-1.21.1-v13.jar"
+    },
+    {
       "path": "mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
       "size": 7132842,
       "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
@@ -3661,6 +3682,13 @@
       "sha256": "5ad6c69140f04d802b206ccc95c3ce5ffa69c18f4562669cb86161372964feec",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/paIuk6sO/ImmediatelyFast-NeoForge-1.6.5%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
+      "size": 2543237,
+      "sha256": "27c8e60eb1b86eeb12ab916af0d057a08cb64df5cc4a38616a370b42c00a311d",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/xO17G766/immersive_aircraft-neoforge-1.7.0%2B1.21.1.jar"
     },
     {
       "path": "mods/immersivearmorhud-neoforge-1.0.1-1.21.1.jar",
@@ -3990,6 +4018,13 @@
       "sha256": "2b149d01e883f119104e6a65e0c387040990f351ba9361a0f14ba6643483b14e",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/P2hiyNDT/mowziesmobs-1.21.1-1.7.5.jar"
+    },
+    {
+      "path": "mods/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+      "size": 1346730,
+      "sha256": "1e20340a6642dcd6e43399292825f8cd84a079e0b917e36cf7341e787b626a4f",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/derP0ten/versions/dauEcrnZ/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar"
     },
     {
       "path": "mods/mvs-4.3.0-1.21.jar",
@@ -4383,6 +4418,13 @@
       "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/IRvSpWaX/skinlayers3d-neoforge-1.7.5-mc1.21.jar"
     },
     {
+      "path": "mods/smallships-neoforge-1.21.1-2.0.2.jar",
+      "size": 2815793,
+      "sha256": "aed11c65cd44a62309f52528727f83d05f74cced5cd93951692972273c340796",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/rGWEHQrP/versions/2iLK0Wz6/smallships-neoforge-1.21.1-2.0.2.jar"
+    },
+    {
       "path": "mods/smarterfarmers-1.21-2.2.2-neoforge.jar",
       "size": 65704,
       "sha256": "e119f3735e7d92fdc3ebd767df17782d253a832a15c4078b6ed9f8b447d68a58",
@@ -4471,6 +4513,13 @@
       "sha256": "eb604fb5475a85da66385bbf75f062fdfba2cc98a2fb41a845e306273f815934",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/QSOgsVqQ/sophisticatedcore-1.21.1-1.4.70.2131.jar"
+    },
+    {
+      "path": "mods/sophisticatedstorage-1.21.1-1.5.70.1941.jar",
+      "size": 1782966,
+      "sha256": "f07e07c13efa7f14d48d35ff7fef75a2e6c0c4aa5be6e29cf29defd7a7fbfac1",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/TBCcySpf/sophisticatedstorage-1.21.1-1.5.70.1941.jar"
     },
     {
       "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.4.12.jar",

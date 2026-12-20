@@ -1,0 +1,18 @@
+{
+  "startingItem": "Nothing",
+  "newPlayersGetStartingItem": false,
+  "includeSpawnersInMasher": false,
+  "enableStructurePreview": true,
+  "allowBulldozerToCreateDrops": true,
+  "allowWaterInNonOverworldDimensions": true,
+  "includeMineshaftChest": false,
+  "playBuildingSound": true,
+  "starterHouseOptions": {
+    "addBed": true,
+    "addCraftingTable": true,
+    "addFurnace": true,
+    "addChests": true,
+    "addChestContents": false,
+    "addMineshaft": false
+  }
+}

@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-20T21:01:25.471Z",
+  "generatedAt": "2026-12-20T21:15:54.787Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -871,7 +871,7 @@
       "path": "config/embeddium-options.json",
       "size": 789,
       "sha256": "684b185eb4f55d5d79a5e61c0de83ae7088f84de7310199be92e8737acaf55ff",
-      "policy": "sync"
+      "policy": "initOnly"
     },
     {
       "path": "config/emi_loot_config.toml",
@@ -1513,7 +1513,7 @@
       "path": "config/iris.properties",
       "size": 280,
       "sha256": "2939a0e851de575e304c3277c7995800a57485a14eddbc92b0a0c255cc35dbc4",
-      "policy": "sync"
+      "policy": "initOnly"
     },
     {
       "path": "config/jade/hide-blocks.json",
@@ -2281,19 +2281,19 @@
       "path": "config/sodium-options.json",
       "size": 721,
       "sha256": "37c9c9129a277203ff274e7b6ad07f127e5940239d6d8f40e9c351d314efb207",
-      "policy": "sync"
+      "policy": "initOnly"
     },
     {
       "path": "config/sodiumdynamiclights-client.toml",
       "size": 650,
       "sha256": "dd5477a40c73cc0afef9ce712eeeda64c412aac364ae458578c8648da9c62004",
-      "policy": "sync"
+      "policy": "initOnly"
     },
     {
       "path": "config/sodiumextras-client.toml",
       "size": 5087,
       "sha256": "ddd8950d7d4c21a8bb2761a196ffb397a2d3b65fe293aa0938b7a381b196cdee",
-      "policy": "sync"
+      "policy": "initOnly"
     },
     {
       "path": "config/sound_physics_remastered/allowed_sounds.properties",

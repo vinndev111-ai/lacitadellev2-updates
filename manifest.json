@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-22T19:53:27.626Z",
+  "generatedAt": "2026-12-22T20:25:37.083Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 762,
-  "totalBytes": 628736918,
-  "hostedFiles": 482,
-  "hostedBytes": 33341122,
+  "totalFiles": 764,
+  "totalBytes": 628749715,
+  "hostedFiles": 484,
+  "hostedBytes": 33353919,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -2227,6 +2227,18 @@
       "path": "config/simple_snowy_fix_common.json",
       "size": 42,
       "sha256": "017a059c3994d538129686a331a107714ba52c8852597da72f168780cb1c2f69",
+      "policy": "sync"
+    },
+    {
+      "path": "config/simplyswords/compatibility.toml",
+      "size": 11923,
+      "sha256": "ef1de648f444b15ada2300bed5465a2e726ce304cca52c7d6760336ccb0ac62a",
+      "policy": "sync"
+    },
+    {
+      "path": "config/simplyswords/general.toml",
+      "size": 874,
+      "sha256": "1e39c979ae4b721148260e1c75996c18602302c51e46d74fb2427ac11ad3208f",
       "policy": "sync"
     },
     {

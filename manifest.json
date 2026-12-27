@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-27T12:54:52.853Z",
+  "generatedAt": "2026-12-27T13:12:03.500Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 771,
-  "totalBytes": 696321759,
+  "totalFiles": 770,
+  "totalBytes": 695390920,
   "hostedFiles": 484,
-  "hostedBytes": 33485641,
+  "hostedBytes": 33487001,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -2977,13 +2977,6 @@
       "url": "https://cdn.modrinth.com/data/KJhXPbHQ/versions/JmD5TALt/bcc-21.1.3%2Bmc1.21.1.jar"
     },
     {
-      "path": "mods/beautify-neoforge-1.21.1-2.0.2.jar",
-      "size": 932199,
-      "sha256": "30fe272345eb016408d9144a7d33795a8bff0f33f68d9ab71805d0088b818f26",
-      "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/9BPuv4vL/versions/xVfv1ket/beautify-neoforge-1.21.1-2.0.2.jar"
-    },
-    {
       "path": "mods/bedrockoid-0.1.3.jar",
       "size": 355023,
       "sha256": "f66123f3a037c6c20dbc50abb3b9a23078fdacabb4a8a38a0a83e805ca02e53e",
@@ -3137,8 +3130,8 @@
     },
     {
       "path": "mods/citadellecore-1.0.0.jar",
-      "size": 358439,
-      "sha256": "9ea939ed6e0254ae5ddced78cbc8bda14474f60d324bfc4810eaf4a5e8b5c5fa",
+      "size": 359799,
+      "sha256": "0d9db8789990107b2c9ee72393f3eef1ca4cad0cc25fcf44192f840674c4c7a4",
       "policy": "sync"
     },
     {

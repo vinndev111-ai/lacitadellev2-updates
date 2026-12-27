@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-27T12:39:49.947Z",
+  "generatedAt": "2026-12-27T12:51:40.893Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 766,
-  "totalBytes": 692741700,
+  "totalFiles": 771,
+  "totalBytes": 696318227,
   "hostedFiles": 484,
-  "hostedBytes": 33476525,
+  "hostedBytes": 33482109,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -2977,6 +2977,13 @@
       "url": "https://cdn.modrinth.com/data/KJhXPbHQ/versions/JmD5TALt/bcc-21.1.3%2Bmc1.21.1.jar"
     },
     {
+      "path": "mods/beautify-neoforge-1.21.1-2.0.2.jar",
+      "size": 932199,
+      "sha256": "30fe272345eb016408d9144a7d33795a8bff0f33f68d9ab71805d0088b818f26",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/9BPuv4vL/versions/xVfv1ket/beautify-neoforge-1.21.1-2.0.2.jar"
+    },
+    {
       "path": "mods/bedrockoid-0.1.3.jar",
       "size": 355023,
       "sha256": "f66123f3a037c6c20dbc50abb3b9a23078fdacabb4a8a38a0a83e805ca02e53e",
@@ -3130,8 +3137,8 @@
     },
     {
       "path": "mods/citadellecore-1.0.0.jar",
-      "size": 349323,
-      "sha256": "2b029602fb725968c86e684d7c880e84a16bf5a6f7a0552ec6de266a31b6d80a",
+      "size": 354907,
+      "sha256": "ed34e09b6ece1acb74eace41d4fd5075f3975bd69a6ef42a0d99b83eba102055",
       "policy": "sync"
     },
     {
@@ -3954,6 +3961,34 @@
       "sha256": "12d776816bc7b756a336df1b8a8523afbf4932b311d05704656ec57fc7fd442b",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/jorDmSKv/versions/wuc5gqR2/MagnumTorch-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+      "size": 661387,
+      "sha256": "070b817d3282760d9789b22ce13779613c8b558e02012fd5884d343175d88fd9",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/aQ7rY7ng/mcw-bridges-3.1.2-mc1.21.1neoforge.jar"
+    },
+    {
+      "path": "mods/mcw-lights-1.1.5-mc1.21.1neoforge.jar",
+      "size": 525744,
+      "sha256": "b27cd68a7673874b0f6d765bdef2a022666cc07ca0e5057209a16d1a535da9e4",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/w4an97C2/versions/5U2kQZIL/mcw-lights-1.1.5-mc1.21.1neoforge.jar"
+    },
+    {
+      "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+      "size": 673871,
+      "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar"
+    },
+    {
+      "path": "mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar",
+      "size": 777742,
+      "sha256": "f04b51518f75c8a7d5fe1be5589dbcb8a7b0d4f67373ca903578804d971b1286",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/VRLhWB91/versions/tlymsxUG/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.jar"
     },
     {
       "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",

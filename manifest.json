@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-23T20:48:58.323Z",
+  "generatedAt": "2026-12-27T10:18:25.830Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,10 +10,10 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 764,
-  "totalBytes": 628751126,
+  "totalFiles": 766,
+  "totalBytes": 692685755,
   "hostedFiles": 484,
-  "hostedBytes": 33355330,
+  "hostedBytes": 33420580,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -3130,8 +3130,8 @@
     },
     {
       "path": "mods/citadellecore-1.0.0.jar",
-      "size": 228128,
-      "sha256": "86c57437ba22c833572a9521d5872bc579b1e65fa01597b743de62f0ec63535f",
+      "size": 293378,
+      "sha256": "09cb7a3951ab7314bbb6062c56aa072aeb51f59fd0b0acd09cd255e463e30cb0",
       "policy": "sync"
     },
     {
@@ -3277,6 +3277,13 @@
       "sha256": "9b01eb578d8ba1e6fd463e7cc5fad33c484e5cef1ffd9ed77ef9c02424c40801",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/Dk6su9JN/versions/5P5tLHSh/CutThrough-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "size": 3906057,
+      "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar"
     },
     {
       "path": "mods/DeleteWorldsToTrash-v21.1.0-1.21.1-NeoForge.jar",
@@ -3459,6 +3466,13 @@
       "sha256": "e8d476317092af79b79cc77005ca746481c30d71d123bcf5e21158a5036275fe",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/s6R4jmL8/versions/5T4HbjOc/EternalNether-v21.1.1-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar",
+      "size": 59963322,
+      "sha256": "3ab07895244d3eb28ec9beed75abf1418eadbb2006d312c5c5928f186295cdda",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/XvcfUGfB/versions/nKBrKgEI/eternalstarlight-0.9.2-hotfix%2B1.21.1-neoforge.jar"
     },
     {
       "path": "mods/EuphoriaPatcher-1.6.4-r5.5.1-neoforge.jar",

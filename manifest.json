@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-28T14:28:42.673Z",
+  "generatedAt": "2026-12-28T15:21:14.973Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -11,9 +11,9 @@
     "maxRamMb": 12288
   },
   "totalFiles": 778,
-  "totalBytes": 782904467,
+  "totalBytes": 782904707,
   "hostedFiles": 484,
-  "hostedBytes": 33579854,
+  "hostedBytes": 33580094,
   "files": [
     {
       "path": "config/accessories.json5",
@@ -3144,8 +3144,8 @@
     },
     {
       "path": "mods/citadellecore-1.0.0.jar",
-      "size": 452604,
-      "sha256": "94bb78f89ceccb3737098aaebff7ebd3ab88a70eea3ae6e6acd43afd1108a0c6",
+      "size": 452844,
+      "sha256": "af4b998ba9014a8fc9e0ebae21ad94f943d4769f461d3b61f319bab70e00388b",
       "policy": "sync"
     },
     {

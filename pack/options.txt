@@ -287,6 +287,7 @@ key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.unknown
 key_key.backpack:key.keyboard.unknown
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
+key_key.emotecraft.fastchoose:key.keyboard.f10
 key_key.citadellecore.toggle_guide:key.keyboard.k
 key_key.citadellecore.next_guide:key.keyboard.n
 key_componentviewer.keybind.config:key.keyboard.j

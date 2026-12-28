@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-28T13:24:37.599Z",
+  "generatedAt": "2026-12-28T13:26:59.459Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,8 +10,8 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 770,
-  "totalBytes": 695473163,
+  "totalFiles": 771,
+  "totalBytes": 695548967,
   "hostedFiles": 484,
   "hostedBytes": 33569244,
   "files": [
@@ -2898,6 +2898,13 @@
       "sha256": "01f88c1e453dc1fcd8c99e7983bddd01809779392b355766255dec32dd44948c",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/ulloLmqG/versions/QB6CceI5/another_furniture-neoforge-4.0.0.jar"
+    },
+    {
+      "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "size": 75804,
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar"
     },
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",

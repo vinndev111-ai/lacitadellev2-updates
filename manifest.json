@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-28T13:29:38.583Z",
+  "generatedAt": "2026-12-28T13:48:21.455Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -11,7 +11,7 @@
     "maxRamMb": 12288
   },
   "totalFiles": 778,
-  "totalBytes": 782893919,
+  "totalBytes": 782893857,
   "hostedFiles": 484,
   "hostedBytes": 33569244,
   "files": [
@@ -3433,11 +3433,11 @@
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/hQ2X894I/EasyMagic-v21.1.0-1.21.1-NeoForge.jar"
     },
     {
-      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
-      "size": 861829,
-      "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43",
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.11-neoforge.jar",
+      "size": 861767,
+      "sha256": "4dd4ca5e7d67d887b906daeb9cb730049ac3aa03e911e58957f9c40850dc845d",
       "policy": "sync",
-      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/NfeUCEf8/emotecraft-for-MC1.21.1-2.4.11-neoforge.jar"
     },
     {
       "path": "mods/enchdesc-neoforge-1.21.1-21.1.7.jar",

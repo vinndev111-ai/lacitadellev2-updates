@@ -2,7 +2,7 @@
   "packId": "lacitadellev2",
   "packName": "La Citadelle v2",
   "packVersion": "1.0.0",
-  "generatedAt": "2026-12-28T13:26:59.459Z",
+  "generatedAt": "2026-12-28T13:29:38.583Z",
   "minecraftVersion": "1.21.1",
   "neoforgeVersion": "21.1.197",
   "launcherDefaults": {
@@ -10,8 +10,8 @@
     "minRamMb": 4096,
     "maxRamMb": 12288
   },
-  "totalFiles": 771,
-  "totalBytes": 695548967,
+  "totalFiles": 778,
+  "totalBytes": 782893919,
   "hostedFiles": 484,
   "hostedBytes": 33569244,
   "files": [
@@ -2886,6 +2886,13 @@
       "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/PCNyL6v4/alternate_current-mc1.21-1.9.0.jar"
     },
     {
+      "path": "mods/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar",
+      "size": 85233801,
+      "sha256": "e4796083071d36cd05774530d5c4791d28eb6b933d0d198899ca1df1da543594",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/T5hbW7m4/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar"
+    },
+    {
       "path": "mods/amendments-1.21-1.2.24-neoforge.jar",
       "size": 844009,
       "sha256": "1cd3a309e1c950378e4cc244cfb8c3e65d552f26aabf3e182c06e933b1d99b1b",
@@ -3426,6 +3433,13 @@
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/hQ2X894I/EasyMagic-v21.1.0-1.21.1-NeoForge.jar"
     },
     {
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "size": 861829,
+      "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+    },
+    {
       "path": "mods/enchdesc-neoforge-1.21.1-21.1.7.jar",
       "size": 78694,
       "sha256": "05d351aae33f9bf1dc3ef9aa80b6fcf85c9fd3b125df79dca13e27a2ec205169",
@@ -3466,6 +3480,13 @@
       "sha256": "6780825619cdf9b9c9cd650735d15ca8f504329f4e0bf05d6926af942ada2315",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/DIIgdJzf/versions/irMqtqYp/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar"
+    },
+    {
+      "path": "mods/EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
+      "size": 35691,
+      "sha256": "b25b8544cdedeff991ffa42f8d983e32462beefc69e984d4bec54a0975d9b21c",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/CYSUVOdj/versions/efoMHHTh/EquipmentCompare-1.21.1-neoforge-1.3.13.jar"
     },
     {
       "path": "mods/EternalNether-v21.1.1-1.21.1-NeoForge.jar",
@@ -3787,6 +3808,13 @@
       "url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/8Ph8BKRh/jamlib-neoforge-1.3.5%2B1.21.1.jar"
     },
     {
+      "path": "mods/jeed-1.21-2.3.6-neoforge.jar",
+      "size": 166848,
+      "sha256": "5b31eaada6fd284455243897f9e6a679a760986b53c34afe1d8b48d3a53a3293",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/EO27GKs1/versions/v3C29Jz9/jeed-1.21-2.3.6-neoforge.jar"
+    },
+    {
       "path": "mods/jei-1.21.1-neoforge-19.21.2.313.jar",
       "size": 1450209,
       "sha256": "10438f30ed6701f5757316ffb0bb1b3af45c46f2ba95795af0254101ad8ae1e1",
@@ -3806,6 +3834,13 @@
       "sha256": "5c398d29797fea30f43b195c0e74e9fcab5b028291400f5ce54871d7c3c7dcda",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/kB56GtWA/versions/jkUvORyF/JustEnoughProfessions-neoforge-1.21.1-4.0.4.jar"
+    },
+    {
+      "path": "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar",
+      "size": 301921,
+      "sha256": "5f7073a3412817bad8bd035318d7d192e8d1d33d96d4ae18f00ecacad02f1f35",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/pTW8XhMJ/JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar"
     },
     {
       "path": "mods/justzoom_neoforge_2.1.0_MC_1.21.1.jar",
@@ -4226,6 +4261,13 @@
       "sha256": "f5aa3f279a1c90f45a82ef522d1eb18f5f6b5fb930ca7d2ccfc243af9cbdeccd",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/893pfrXJ/packetfixer-neoforge-2.1.0-1.21-to-1.21.3.jar"
+    },
+    {
+      "path": "mods/Paraglider-neoforge-21.1.5.jar",
+      "size": 658184,
+      "sha256": "2f084b728383d9de7e9c652c3a92cad086e0b38f131b61f8900d25ba18734e44",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/esqWA0aQ/versions/tkTruHIA/Paraglider-neoforge-21.1.5.jar"
     },
     {
       "path": "mods/particle_core-0.2.6+1.21+neoforge.jar",
@@ -4692,6 +4734,13 @@
       "sha256": "2c410a81cc709cf334487d331f889f16dfa79fbfa70908fd524d85d40e68c396",
       "policy": "sync",
       "url": "https://cdn.modrinth.com/data/w6JSkKSH/versions/pDkjMI8q/toofast-1.21.0-0.4.3.5.jar"
+    },
+    {
+      "path": "mods/trade-cycling-neoforge-1.21.1-1.0.23.jar",
+      "size": 86678,
+      "sha256": "c2a407326ccfeaa06f1f6424a48e1bca391754edc77dc76a0ba2c8ace5158c93",
+      "policy": "sync",
+      "url": "https://cdn.modrinth.com/data/qpPoAL6m/versions/9dxmi65z/trade-cycling-neoforge-1.21.1-1.0.23.jar"
     },
     {
       "path": "mods/TradingPost-v21.1.0-1.21.1-NeoForge.jar",
